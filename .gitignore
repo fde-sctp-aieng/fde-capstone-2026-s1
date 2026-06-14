@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+*.key
+*_secret*
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+# Eval outputs you don't want versioned (optional)
+evals/runs/
+
+# Instructor-only — never commit
+setup/students.csv
+**/_PRODUCTION_DO_NOT_DISTRIBUTE*

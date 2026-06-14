@@ -1,0 +1,627 @@
+claim_id,claimant_name,town,incident_date,type,nature
+CLM-2025-00014,nurul kok hua,Clementi,2025-04-15,motor,pedestrian
+CLM-2025-00231,Yi Kok Arjun,Bedok,8 Oct 25,motor,rear-end
+CLM 2025-00449,Ng Kok Yi,Clementi,04/12/2025,motor,multi-veh
+CLM-2025-00600,Hong, Teo, Kok,Pasir Ris,06/12/2025,motor,single-veh
+CLM-2025-00588,Hua Jun Yeo,Ang Mo Kio,26/03/2025,motor,single-veh
+ CLM-2025-00358 ,Chua  Hui  Hong,Pasir Ris,2025-08-08,liability,single-veh
+CLM-2025-00386,Hua Kok Lim,Bedok,27 Oct 25,motor,multi-veh
+CLM_2025_00143,CHUA BOON SAN,Woodlands,2025-09-25,motor,junction
+CLM-2025-00319,sarah hui san,Geylang,12/03/2025,motor,single-veh
+CLM-2025-00266,Lian, Nurul, Boon,Jurong West,7 Aug 25,liability,rear-end
+ CLM-2025-00360 ,Lian, Wong, Boon,Tampines,27 Aug 25,motor,junction
+CLM-2025-00376,yeo jun san,Ang Mo Kio,2025-02-05,liability,carpark
+CLM 2025-00471,San, Nurul, Jun,Woodlands,08/01/2025,motor,single-veh
+CLM 2025-00310,Siti Kok Lian,Pasir Ris,13 Feb 25,liability,carpark
+ CLM-2025-00106 ,Kavya Li San,Geylang,2025-12-17,liability,rear-end
+CLM-2025-00624,yeo hui ming,Pasir Ris,2025-02-19,liability,pedestrian
+clm-2025-00365,Yeo  Jun  Hong,Jurong West,15/01/2025,liability,single-veh
+CLM-2025-00117,CHUA HUI HONG,Tampines,2025-10-01,motor,junction
+CLM-2025-00369,Hong Jun Yeo,AMK,28/05/2025,liability,rear-end
+CLM-2025-00560,Ong  Wei  Teng,Woodlands,5 Feb 25,motor,pedestrian
+CLM-2025-00541,Hua Kok Siti,Geylang,15/09/2025,motor,carpark
+CLM-2025-00373,KOH BOON TENG,Jurong West,2025-02-12,motor,junction
+clm-2025-00470,Teng, Sim, Li,Geylang,14/08/2025,motor,carpark
+CLM-2025-00184,Yeo Hui Yi,AMK,2025-03-19,motor,rear-end
+CLM-2025-00509,Hong Wei Tan,Ang Mo Kio,2025-05-09,motor,junction
+ CLM-2025-00114 ,Yi Kok Lee,Woodlands,5 Aug 25,liability,carpark
+CLM-2025-00584,Yi Mei Faridah,Ang Mo Kio,6 Mar 25,motor,junction
+CLM-2025-00445,Yeo Hui San,Pasir Ris,2025-09-12,motor,carpark
+CLM 2025-00024,NURUL HUI MING,Woodlands,2025-06-19,liability,single-veh
+CLM 2025-00260,Arjun Beng Hong,Geylang,2025-08-20,motor,junction
+CLM-2025-00345,Lim  Hui  Lian,Ang Mo Kio,2025-09-06,motor,rear-end
+clm-2025-00575,Goh  Mei  Hua,Woodlands,08/05/2025,motor,multi-veh
+CLM-2025-00329,Ravi Mei Yi,Tampines,28 Oct 25,motor,multi-veh
+CLM-2025-00451,David Wei Yi,Clementi,06/12/2025,motor,single-veh
+CLM-2025-00494,PRIYA BOON LIAN,Woodlands,09/12/2025,motor,junction
+clm-2025-00460,Koh Boon Hua,Pasir Ris,06/11/2025,liability,single-veh
+CLM-2025-00228,Ong Jun Hong,Pasir Ris,27/05/2025,motor,carpark
+clm-2025-00328,Ravi Mei Yi,Geylang,14 Jan 25,liability,carpark
+CLM-2025-00250,ARJUN KOK LIAN,Woodlands,21 Oct 25,motor,multi-veh
+CLM-2025-00397,FARIDAH JUN HUA,Pasir Ris,2025-08-27,motor,pedestrian
+CLM 2025-00167,Ming Boon Yeo,Geylang,3 Feb 25,liability,carpark
+clm-2025-00529,SIM BOON SAN,Pasir Ris,2025-05-12,motor,single-veh
+clm-2025-00615,lee boon san,Bedok,2025-07-26,motor,multi-veh
+ CLM-2025-00077 ,DAVID BOON LIAN,Tampines,1 Feb 25,liability,single-veh
+CLM 2025-00602,Yi, Ong, Mei,Bedok,2 Feb 25,motor,junction
+CLM-2025-00531,Yeo Mei Yi,Clementi,28/07/2025,liability,junction
+clm-2025-00456,Wong Boon Ming,Ang Mo Kio,5 Aug 25,motor,multi-veh
+CLM-2025-00263,David  Boon  Teng,Geylang,07/12/2025,liability,multi-veh
+CLM-2025-00124,ng mei yi,Clementi,14/01/2025,motor,single-veh
+CLM-2025-00540,San, Lim, Wei,Woodlands,26/04/2025,liability,pedestrian
+clm-2025-00395,Hua Hui Ong,Tampines,21 Mar 25,motor,single-veh
+clm-2025-00151,SITI LI SAN,Ang Mo Kio,23 Jan 25,liability,single-veh
+CLM-2025-00391,Sarah Wei Ming,Jurong West,18/11/2025,motor,carpark
+CLM-2025-00286,tan li hua,Clementi,17/10/2025,liability,pedestrian
+CLM-2025-00109,FARIDAH MEI MING,Jurong West,7 Jan 25,motor,junction
+CLM-2025-00074,Hong Beng Siti,Tampines,14 Oct 25,motor,junction
+CLM-2025-00425,Arjun  Li  Hua,Jurong West,2025-10-26,liability,carpark
+CLM-2025-00112,Koh Boon Hong,Tampines,26 Apr 25,motor,junction
+CLM-2025-00001,Nurul  Beng  Hua,Jurong West,01/02/2025,motor,multi-veh
+CLM-2025-00546,San, David, Mei,Bedok,20/09/2025,motor,multi-veh
+CLM-2025-00023,Nurul Hui Ming,Bedok,2025-09-01,motor,single-veh
+CLM-2025-00176,Wong  Mei  San,Jurong West,05/11/2025,liability,rear-end
+CLM 2025-00131,Teng Mei Sarah,Woodlands,13 Oct 25,motor,single-veh
+CLM-2025-00253,goh li ming,Jurong West,2025-04-25,motor,rear-end
+CLM-2025-00343,San, Arjun, Mei,AMK,2025-11-13,liability,single-veh
+CLM-2025-00595,yeo li san,Tampines,10 Apr 25,motor,single-veh
+CLM 2025-00454,Lian, Priya, Jun,Tampines,16 Mar 25,motor,junction
+CLM-2025-00408,wong kok lian,Ang Mo Kio,8 Aug 25,motor,pedestrian
+CLM-2025-00245,PRIYA JUN SAN,Geylang,2025-08-26,liability,multi-veh
+CLM-2025-00141,Yi Beng Ravi,Woodlands,24 Apr 25,motor,carpark
+CLM-2025-00089,nurul beng teng,AMK,27 Aug 25,motor,pedestrian
+clm-2025-00374,Wong Wei Ming,Ang Mo Kio,20 Jan 25,motor,multi-veh
+clm-2025-00081,KOH JUN SAN,Geylang,19/10/2025,motor,rear-end
+CLM_2025_00019,koh hui hua,Ang Mo Kio,2025-08-12,motor,single-veh
+CLM-2025-00267,Sarah Li Ming,Tampines,25/05/2025,motor,junction
+clm-2025-00209,Yi Li Ong,Jurong West,27 Oct 25,motor,multi-veh
+CLM_2025_00037,Lian Boon Lim,Clementi,12/01/2025,motor,multi-veh
+CLM-2025-00363,San, Faridah, Boon,Geylang,2025-08-13,motor,rear-end
+CLM-2025-00321,arjun boon san,Tampines,26 Jan 25,motor,rear-end
+CLM-2025-00480,Yi, Yeo, Wei,Bedok,2025-11-10,motor,carpark
+CLM 2025-00212,David Hui Ming,Bedok,23/10/2025,motor,pedestrian
+CLM 2025-00486,sim beng yi,Ang Mo Kio,2025-08-13,motor,single-veh
+CLM_2025_00045,Teng, Priya, Kok,Clementi,11/10/2025,liability,rear-end
+CLM-2025-00612,Siti Boon Teng,Tampines,17/12/2025,motor,pedestrian
+CLM-2025-00467,David Wei San,Ang Mo Kio,06/07/2025,liability,junction
+ CLM-2025-00326 ,San Boon Arjun,Clementi,18/08/2025,motor,single-veh
+CLM_2025_00195,koh mei hua,AMK,2025-05-01,motor,carpark
+CLM-2025-00598,David  Mei  Lian,Clementi,04/05/2025,motor,junction
+clm-2025-00012,Yi, Koh, Beng,Clementi,16 Jan 25,motor,multi-veh
+CLM-2025-00427,FARIDAH WEI SAN,Clementi,2025-03-26,motor,single-veh
+clm-2025-00478,Koh  Kok  Teng,Geylang,2025-06-04,motor,junction
+CLM-2025-00214,TAN LI HONG,Clementi,13 Feb 25,motor,carpark
+CLM-2025-00566,Yi, Yeo, Jun,Bedok,15 Oct 25,motor,single-veh
+CLM-2025-00606,Hua Li Tan,Geylang,22 Feb 25,liability,rear-end
+CLM-2025-00423,Lian Mei Chua,Woodlands,05/06/2025,motor,rear-end
+clm-2025-00511,GOH BENG LIAN,Ang Mo Kio,3 Jan 25,motor,junction
+CLM-2025-00450,Yi Kok Ng,Ang Mo Kio,12 Mar 25,motor,junction
+CLM-2025-00185,Yi, Yeo, Hui,Clementi,23 Aug 25,motor,single-veh
+clm-2025-00026,Goh Boon Hong,Bedok,2025-01-10,motor,pedestrian
+ CLM-2025-00441 ,Koh  Li  Yi,Ang Mo Kio,23 Feb 25,liability,carpark
+CLM-2025-00465,Ming, Hafiz, Mei,Ang Mo Kio,8 Feb 25,motor,junction
+clm-2025-00211,chua jun hua,AMK,16/05/2025,motor,junction
+ CLM-2025-00225 ,nurul boon san,Pasir Ris,2025-07-19,motor,multi-veh
+CLM_2025_00436,NG BENG TENG,AMK,15 Feb 25,motor,rear-end
+clm-2025-00372,koh boon teng,Ang Mo Kio,03/09/2025,liability,junction
+CLM-2025-00197,Ong Mei San,AMK,4 Oct 25,liability,multi-veh
+clm-2025-00318,San, Sarah, Hui,Geylang,2025-10-28,motor,pedestrian
+CLM_2025_00487,NURUL MEI HUA,Woodlands,15 Mar 25,motor,multi-veh
+CLM-2025-00247,WONG MEI TENG,AMK,2025-04-01,motor,rear-end
+ CLM-2025-00287 ,Teo  Jun  Yi,Bedok,2025-07-13,motor,multi-veh
+CLM 2025-00536,Nurul Kok Ming,Jurong West,15 Feb 25,motor,junction
+clm-2025-00317,Hong, Ravi, Boon,Clementi,05/01/2025,motor,multi-veh
+CLM-2025-00274,kavya beng hua,Woodlands,28/02/2025,motor,single-veh
+ CLM-2025-00308 ,goh jun san,AMK,10/12/2025,liability,rear-end
+ CLM-2025-00305 ,Teng, Kavya, Boon,Woodlands,23/10/2025,motor,junction
+ CLM-2025-00278 ,NURUL BOON LIAN,Bedok,9 Feb 25,liability,rear-end
+CLM_2025_00477,Hong, Siti, Beng,Bedok,12 Oct 25,motor,carpark
+CLM-2025-00552,Sim Mei Ming,Woodlands,01/03/2025,motor,junction
+CLM-2025-00028,koh boon hua,Clementi,11 Feb 25,motor,single-veh
+CLM-2025-00059,Ming, Kavya, Mei,Geylang,2025-02-20,motor,pedestrian
+CLM-2025-00333,TAN BOON SAN,Tampines,2 Feb 25,liability,single-veh
+CLM-2025-00183,Yeo Hui Yi,Geylang,2025-11-13,motor,pedestrian
+CLM-2025-00383,Hafiz  Kok  Teng,Jurong West,25 Feb 25,liability,single-veh
+CLM-2025-00237,San Beng Lim,Ang Mo Kio,2025-08-11,motor,multi-veh
+CLM-2025-00444,Yeo  Hui  San,Jurong West,8 Feb 25,motor,carpark
+CLM-2025-00087,Sim Li Lian,Geylang,24 Mar 25,motor,multi-veh
+CLM-2025-00126,Lian, Lim, Hui,AMK,2025-06-02,motor,rear-end
+CLM_2025_00399,Lian, Yeo, Li,Geylang,22 Apr 25,motor,rear-end
+CLM-2025-00626,Teng Mei Ravi,Geylang,2025-04-08,liability,single-veh
+CLM-2025-00430,Goh Hui Lian,Pasir Ris,23 Apr 25,motor,pedestrian
+CLM-2025-00482,Yi, Yeo, Wei,Woodlands,24/01/2025,liability,multi-veh
+CLM-2025-00596,NURUL MEI YI,Woodlands,09/11/2025,motor,rear-end
+CLM-2025-00330,San, Tan, Boon,Pasir Ris,2025-03-23,motor,pedestrian
+CLM-2025-00621,Yi, Sarah, Wei,Ang Mo Kio,23/08/2025,motor,pedestrian
+CLM-2025-00192,Yi, Hafiz, Mei,Pasir Ris,28/04/2025,motor,rear-end
+clm-2025-00331,San, Tan, Boon,Woodlands,2025-05-21,liability,junction
+clm-2025-00041,Teng Kok Arjun,Clementi,13/03/2025,liability,carpark
+CLM_2025_00620,NURUL KOK LIAN,Ang Mo Kio,27 Aug 25,liability,carpark
+CLM-2025-00316,Sim Hui Hong,Clementi,28 Feb 25,motor,rear-end
+clm-2025-00172,Siti  Boon  San,Tampines,13/06/2025,motor,rear-end
+CLM-2025-00457,Sarah Li San,Woodlands,07/09/2025,motor,rear-end
+CLM-2025-00513,GOH BENG LIAN,Geylang,2025-06-09,liability,carpark
+CLM-2025-00072,Hong Beng Siti,Ang Mo Kio,2025-02-13,motor,multi-veh
+CLM-2025-00475,Ming Hui Priya,AMK,03/06/2025,motor,pedestrian
+CLM-2025-00594,San, Yeo, Li,AMK,20/07/2025,liability,single-veh
+CLM_2025_00353,wong jun yi,Woodlands,16/05/2025,liability,junction
+CLM-2025-00069,Ming Beng Siti,Tampines,2025-08-21,motor,pedestrian
+clm-2025-00483,Yeo Jun Hong,AMK,2025-05-18,liability,multi-veh
+CLM-2025-00390,Lim Beng Lian,Geylang,24 Feb 25,motor,carpark
+CLM-2025-00098,Hafiz Jun San,Pasir Ris,07/08/2025,liability,multi-veh
+CLM-2025-00068,Hong, Chua, Jun,Tampines,2025-02-14,motor,carpark
+CLM-2025-00623,Ming Hui Yeo,Bedok,4 Oct 25,motor,pedestrian
+CLM-2025-00207,LEE JUN SAN,AMK,26/01/2025,liability,junction
+CLM 2025-00175,RAVI MEI MING,AMK,14 Feb 25,motor,junction
+CLM-2025-00593,TAN JUN TENG,Geylang,25/11/2025,motor,rear-end
+CLM-2025-00218,Ming Boon Nurul,Geylang,2025-01-17,motor,multi-veh
+ CLM-2025-00021 ,LIM MEI LIAN,Bedok,2025-06-12,motor,junction
+CLM-2025-00469,David  Wei  San,Jurong West,11 Mar 25,liability,multi-veh
+clm-2025-00587,Yeo  Jun  Hua,AMK,2025-04-13,motor,junction
+CLM-2025-00439,tan hui san,Tampines,4 Feb 25,motor,pedestrian
+CLM-2025-00146,Sarah  Boon  Teng,Pasir Ris,2025-06-06,motor,carpark
+CLM-2025-00488,RAVI HUI HONG,Bedok,2025-10-06,motor,carpark
+CLM-2025-00219,Ming, Nurul, Boon,Ang Mo Kio,2025-03-01,motor,junction
+CLM-2025-00281,lim hui lian,Clementi,2025-08-06,motor,single-veh
+ CLM-2025-00419 ,Kavya  Wei  Ming,Woodlands,2025-10-04,motor,pedestrian
+CLM-2025-00275,Kavya  Beng  Hua,Bedok,11 Mar 25,motor,junction
+CLM_2025_00323,Arjun Boon San,Tampines,2025-07-06,motor,junction
+CLM-2025-00296,FARIDAH JUN YI,Jurong West,25/09/2025,motor,pedestrian
+CLM-2025-00355,TAN BENG TENG,Jurong West,2025-09-07,motor,carpark
+CLM-2025-00055,goh beng hong,Bedok,03/03/2025,motor,rear-end
+CLM-2025-00548,koh hui lian,Ang Mo Kio,7 Jan 25,motor,single-veh
+CLM 2025-00379,Hua Boon Ng,Ang Mo Kio,11 Oct 25,liability,junction
+CLM-2025-00504,Goh  Kok  Lian,Clementi,5 Feb 25,liability,multi-veh
+CLM-2025-00039,NURUL LI SAN,Bedok,11/06/2025,motor,single-veh
+clm-2025-00269,Goh  Mei  San,Bedok,11/11/2025,motor,carpark
+CLM-2025-00432,Lim  Kok  Teng,Geylang,2025-08-16,motor,carpark
+CLM-2025-00180,HAFIZ HUI YI,Geylang,22/11/2025,liability,single-veh
+CLM-2025-00437,NG KOK YI,Jurong West,2025-07-16,motor,multi-veh
+CLM-2025-00160,KOH WEI MING,Geylang,2025-08-05,liability,pedestrian
+CLM 2025-00501,Ong  Hui  Hong,Ang Mo Kio,15 Oct 25,motor,junction
+CLM-2025-00268,Ming, Sarah, Li,Woodlands,22/10/2025,motor,carpark
+CLM-2025-00046,Wong  Boon  San,AMK,11/05/2025,motor,pedestrian
+CLM-2025-00398,ARJUN BENG YI,AMK,20/03/2025,motor,pedestrian
+CLM-2025-00538,Lian Mei Tan,Clementi,06/07/2025,motor,multi-veh
+clm-2025-00428,faridah wei san,Tampines,2025-01-12,motor,junction
+ CLM-2025-00018 ,Hua, Koh, Hui,Pasir Ris,04/02/2025,motor,pedestrian
+clm-2025-00042,Siti  Mei  Hong,Geylang,10 Mar 25,motor,multi-veh
+CLM-2025-00516,Hua Hui Ravi,AMK,27/04/2025,motor,rear-end
+CLM-2025-00136,Goh  Boon  Teng,Ang Mo Kio,24 Aug 25,motor,pedestrian
+CLM-2025-00002,NURUL BENG HUA,Ang Mo Kio,25 Jan 25,liability,pedestrian
+CLM-2025-00191,Hafiz  Mei  Yi,Geylang,2025-12-26,motor,junction
+CLM-2025-00453,Hong, Teo, Boon,AMK,14 Apr 25,liability,multi-veh
+CLM-2025-00613,Ong Wei Ming,Bedok,18/02/2025,motor,junction
+clm-2025-00284,Lian Beng Hafiz,Tampines,09/08/2025,motor,pedestrian
+CLM-2025-00243,TEO HUI SAN,Clementi,2025-11-21,motor,rear-end
+ CLM-2025-00519 ,Wong  Jun  San,Pasir Ris,20/03/2025,motor,single-veh
+CLM-2025-00448,Teng, Arjun, Hui,Tampines,2025-05-13,motor,carpark
+ CLM-2025-00618 ,Teng, Faridah, Wei,Jurong West,4 Jan 25,motor,junction
+clm-2025-00070,Lian Hui Priya,Clementi,05/02/2025,liability,single-veh
+clm-2025-00577,Hua, Arjun, Jun,Ang Mo Kio,2025-06-06,motor,pedestrian
+CLM-2025-00261,arjun beng hong,Jurong West,26 Feb 25,motor,rear-end
+CLM_2025_00238,Teo  Boon  Lian,Woodlands,2025-04-08,motor,junction
+CLM-2025-00049,Ming Wei Sim,Geylang,7 Aug 25,liability,pedestrian
+clm-2025-00505,Hua Boon Ong,Woodlands,2025-10-03,motor,carpark
+CLM-2025-00553,Ming, Sim, Mei,AMK,23/11/2025,motor,single-veh
+CLM_2025_00338,Yi Jun Siti,Ang Mo Kio,2025-03-28,liability,pedestrian
+CLM-2025-00589,Tan Jun Teng,Bedok,2025-04-23,motor,rear-end
+CLM 2025-00354,San Jun Sarah,Jurong West,2025-06-02,motor,multi-veh
+CLM-2025-00364,Hafiz Mei Ming,Tampines,1 Oct 25,motor,carpark
+clm-2025-00491,Lee  Wei  Teng,AMK,22/10/2025,motor,carpark
+ CLM-2025-00168 ,YEO BOON MING,AMK,2025-12-18,liability,junction
+clm-2025-00029,Hua, Koh, Boon,Woodlands,10/01/2025,motor,junction
+CLM-2025-00384,LEE WEI HONG,Jurong West,13/01/2025,liability,carpark
+ CLM-2025-00407 ,WONG KOK LIAN,Bedok,11 Oct 25,motor,pedestrian
+CLM_2025_00155,Koh  Mei  Yi,AMK,2025-10-11,motor,multi-veh
+ CLM-2025-00169 ,Ming Boon Yeo,Ang Mo Kio,19 Oct 25,motor,carpark
+CLM-2025-00148,Teng, Teo, Boon,Clementi,2025-01-19,motor,carpark
+CLM 2025-00004,NURUL WEI HUA,AMK,2025-10-23,motor,single-veh
+clm-2025-00442,Koh Li Yi,Clementi,2025-05-03,liability,rear-end
+CLM-2025-00544,San Hui Sarah,Tampines,2025-06-14,motor,single-veh
+CLM-2025-00583,nurul li lian,Ang Mo Kio,15 Feb 25,motor,rear-end
+CLM-2025-00102,Teng Boon Ong,Jurong West,25/07/2025,motor,single-veh
+CLM 2025-00497,Goh Kok Teng,Clementi,13/01/2025,liability,junction
+clm-2025-00289,teo jun yi,Bedok,09/10/2025,motor,junction
+CLM_2025_00347,priya hui yi,Tampines,14 Mar 25,liability,junction
+clm-2025-00057,Yi Kok Goh,AMK,25 Mar 25,motor,rear-end
+CLM_2025_00368,Hong Jun Yeo,Pasir Ris,13 Oct 25,motor,single-veh
+CLM 2025-00545,San, David, Mei,Jurong West,23/02/2025,liability,multi-veh
+CLM-2025-00060,Hong, Hafiz, Jun,Clementi,07/05/2025,motor,multi-veh
+CLM-2025-00226,YEO HUI HONG,AMK,20 Mar 25,motor,carpark
+CLM_2025_00332,Tan  Boon  San,Woodlands,22/07/2025,motor,carpark
+ CLM-2025-00292 ,Wong  Li  San,AMK,2025-12-11,motor,carpark
+CLM 2025-00038,lim boon lian,Woodlands,28/03/2025,motor,multi-veh
+clm-2025-00443,YEO HUI SAN,Jurong West,28/04/2025,motor,multi-veh
+CLM-2025-00203,RAVI JUN MING,Tampines,2025-11-03,liability,single-veh
+CLM-2025-00619,Hua, David, Wei,Woodlands,24/09/2025,motor,single-veh
+ CLM-2025-00054 ,Teo  Mei  San,AMK,2025-10-01,liability,pedestrian
+CLM 2025-00295,hafiz beng hong,AMK,2025-12-09,motor,rear-end
+clm-2025-00188,Teng, Arjun, Boon,AMK,10/05/2025,motor,multi-veh
+CLM 2025-00076,Hong, Siti, Beng,Jurong West,2025-06-11,motor,single-veh
+CLM 2025-00382,Ming Hui Priya,Ang Mo Kio,22 Feb 25,motor,multi-veh
+CLM-2025-00103,Teng, Ong, Boon,Ang Mo Kio,25 Apr 25,motor,rear-end
+CLM-2025-00549,koh jun san,Ang Mo Kio,2025-07-23,liability,single-veh
+CLM-2025-00440,Faridah Li Yi,Jurong West,12/08/2025,motor,pedestrian
+CLM 2025-00030,Yi Hui Koh,Geylang,06/05/2025,motor,pedestrian
+CLM-2025-00224,NURUL BOON SAN,Geylang,21 Apr 25,liability,single-veh
+CLM-2025-00381,priya hui ming,Geylang,05/06/2025,motor,single-veh
+ CLM-2025-00257 ,Arjun  Jun  Teng,Bedok,2025-09-19,motor,rear-end
+CLM-2025-00591,Tan Jun Teng,Bedok,12 Mar 25,motor,carpark
+CLM_2025_00129,Lim Beng Teng,Tampines,14/10/2025,liability,multi-veh
+CLM-2025-00585,Hua Jun Yeo,AMK,24 Jan 25,motor,carpark
+CLM-2025-00554,David  Hui  Ming,Clementi,6 Jan 25,motor,single-veh
+CLM-2025-00547,San Mei Teo,Pasir Ris,2025-10-08,motor,carpark
+CLM-2025-00040,Arjun Kok Teng,Tampines,2025-04-07,motor,junction
+CLM-2025-00145,San Jun Chua,Geylang,20/10/2025,motor,single-veh
+ CLM-2025-00118 ,CHUA HUI HONG,AMK,26 Mar 25,liability,single-veh
+CLM-2025-00313,Teng, Wong, Jun,Geylang,15/11/2025,liability,multi-veh
+CLM-2025-00557,Ong  Hui  Teng,Clementi,24/12/2025,motor,pedestrian
+clm-2025-00051,Sim Jun Teng,Pasir Ris,26/11/2025,liability,carpark
+CLM-2025-00122,Lim  Kok  Lian,Bedok,26/12/2025,liability,junction
+CLM-2025-00073,siti beng hong,Pasir Ris,08/10/2025,liability,single-veh
+CLM-2025-00152,siti li san,Ang Mo Kio,2025-01-26,motor,multi-veh
+CLM-2025-00479,Yi Wei Yeo,Clementi,2025-12-23,liability,carpark
+ CLM-2025-00601 ,Ong  Mei  Yi,Pasir Ris,2025-11-26,motor,rear-end
+CLM-2025-00400,siti beng san,Bedok,2025-10-25,liability,junction
+clm-2025-00401,Ming, Ng, Kok,Tampines,2025-06-09,motor,multi-veh
+CLM-2025-00066,david jun hua,AMK,17/08/2025,motor,multi-veh
+ CLM-2025-00573 ,Tan Li San,Clementi,05/07/2025,liability,rear-end
+CLM-2025-00020,hafiz beng teng,Ang Mo Kio,2025-04-26,motor,multi-veh
+clm-2025-00291,nurul wei yi,Tampines,2025-11-20,motor,pedestrian
+CLM-2025-00616,sarah boon san,Woodlands,2025-06-03,motor,carpark
+CLM-2025-00346,priya hui yi,Woodlands,19/06/2025,motor,single-veh
+CLM-2025-00007,Hong, Ravi, Kok,Ang Mo Kio,2025-12-02,motor,junction
+CLM-2025-00622,Sarah  Wei  Yi,Ang Mo Kio,22 Aug 25,motor,junction
+CLM-2025-00052,GOH HUI LIAN,Pasir Ris,2025-07-07,liability,multi-veh
+CLM-2025-00127,Hong Kok Nurul,Tampines,15/01/2025,motor,single-veh
+CLM 2025-00492,Sarah  Kok  Hua,Geylang,2025-06-04,liability,carpark
+ CLM-2025-00047 ,wong boon san,Tampines,22/03/2025,liability,rear-end
+CLM 2025-00402,Ming, Ng, Kok,Bedok,20 Feb 25,motor,multi-veh
+CLM-2025-00371,CHUA LI SAN,Clementi,06/06/2025,liability,junction
+CLM-2025-00123,TEO KOK HONG,AMK,06/10/2025,liability,carpark
+clm-2025-00011,RAVI KOK HONG,Woodlands,16/09/2025,motor,rear-end
+CLM-2025-00111,hafiz kok teng,Ang Mo Kio,3 Oct 25,motor,rear-end
+CLM-2025-00134,GOH BOON TENG,Clementi,2025-01-17,motor,pedestrian
+CLM-2025-00614,Hua Wei Wong,Jurong West,13/04/2025,motor,pedestrian
+CLM-2025-00370,YEO JUN HONG,Bedok,9 Apr 25,motor,multi-veh
+CLM-2025-00489,ng hui hua,Woodlands,17/06/2025,liability,pedestrian
+CLM-2025-00217,nurul boon ming,Ang Mo Kio,15 Oct 25,motor,carpark
+clm-2025-00581,ravi mei yi,Woodlands,10/05/2025,motor,pedestrian
+clm-2025-00342,Nurul  Hui  San,Woodlands,09/01/2025,liability,single-veh
+CLM 2025-00034,Yeo Boon Teng,Geylang,4 Aug 25,motor,pedestrian
+CLM_2025_00522,WONG BENG MING,Geylang,23 Apr 25,motor,pedestrian
+ CLM-2025-00006 ,Ravi  Kok  Hong,Tampines,17 Mar 25,motor,junction
+CLM-2025-00582,Teo Mei Ming,Woodlands,26/07/2025,motor,single-veh
+CLM-2025-00366,YEO JUN HONG,Clementi,19 Oct 25,motor,multi-veh
+CLM-2025-00085,siti wei yi,Clementi,13/01/2025,liability,carpark
+CLM-2025-00534,Wong Hui Yi,Ang Mo Kio,2 Jan 25,motor,multi-veh
+CLM-2025-00206,lee jun san,Jurong West,26 Apr 25,motor,multi-veh
+CLM-2025-00314,Sim  Hui  Hong,Jurong West,4 Jan 25,liability,carpark
+CLM 2025-00303,Kavya  Kok  Yi,Clementi,21/02/2025,motor,multi-veh
+CLM-2025-00299,Hong Wei Siti,Clementi,22/03/2025,liability,single-veh
+CLM-2025-00241,Lim  Li  San,Geylang,02/09/2025,motor,multi-veh
+CLM-2025-00062,tan wei lian,Tampines,2025-01-19,motor,rear-end
+CLM-2025-00510,Lian Beng Goh,AMK,2025-07-15,motor,single-veh
+CLM-2025-00050,SARAH LI SAN,Ang Mo Kio,27/02/2025,motor,single-veh
+CLM-2025-00142,Chua  Boon  San,Pasir Ris,2025-01-06,motor,single-veh
+CLM-2025-00361,Lian, Wong, Boon,AMK,10/04/2025,motor,rear-end
+clm-2025-00506,Ong  Boon  Hua,Clementi,27 Aug 25,motor,rear-end
+clm-2025-00100,Teng, Ong, Boon,Clementi,27 Mar 25,motor,single-veh
+clm-2025-00086,Siti Wei Yi,Ang Mo Kio,10/04/2025,motor,single-veh
+CLM-2025-00009,RAVI KOK HONG,Jurong West,11/03/2025,liability,pedestrian
+CLM 2025-00075,SITI BENG HONG,Ang Mo Kio,2025-08-07,motor,junction
+CLM-2025-00515,WONG LI TENG,Geylang,19/06/2025,liability,single-veh
+clm-2025-00558,Ong  Hui  Teng,Geylang,2025-12-27,motor,junction
+ CLM-2025-00387 ,WONG HUI SAN,Jurong West,08/06/2025,motor,pedestrian
+CLM_2025_00415,Lim Hui Yi,Jurong West,11 Oct 25,motor,carpark
+CLM-2025-00170,chua kok san,Clementi,2025-10-18,motor,multi-veh
+ CLM-2025-00507 ,San, Chua, Beng,Jurong West,14 Aug 25,motor,carpark
+CLM-2025-00466,David Wei San,Clementi,15/02/2025,motor,rear-end
+CLM-2025-00208,Yi, Ong, Li,Bedok,27 Aug 25,motor,junction
+ CLM-2025-00078 ,sarah beng san,Geylang,13 Apr 25,liability,pedestrian
+CLM-2025-00392,Koh  Wei  Hong,Bedok,27 Aug 25,motor,pedestrian
+CLM-2025-00556,Teng, Ong, Hui,Woodlands,24 Oct 25,liability,carpark
+CLM 2025-00065,Hua Jun David,Clementi,2025-12-16,motor,junction
+CLM_2025_00502,Ong Hui Hong,AMK,25/03/2025,motor,rear-end
+CLM-2025-00116,Ong Boon Lian,AMK,8 Apr 25,motor,pedestrian
+CLM-2025-00607,Tan Li Hua,Geylang,11/12/2025,motor,multi-veh
+CLM_2025_00528,Chua Mei Hua,Woodlands,17/06/2025,motor,junction
+CLM-2025-00555,ong hui teng,AMK,3 Jan 25,liability,multi-veh
+CLM-2025-00171,Chua  Kok  San,Clementi,12/11/2025,motor,pedestrian
+clm-2025-00567,Ming Beng Siti,Jurong West,4 Mar 25,motor,carpark
+CLM-2025-00092,chua jun san,Clementi,22 Jan 25,motor,carpark
+CLM-2025-00459,NURUL LI HUA,Ang Mo Kio,26/08/2025,liability,multi-veh
+CLM-2025-00221,Ravi  Kok  Hua,Bedok,2025-11-21,motor,pedestrian
+CLM-2025-00090,Hong Mei Teo,AMK,12/08/2025,motor,single-veh
+CLM-2025-00551,Sim  Mei  Yi,Jurong West,9 Jan 25,motor,pedestrian
+ CLM-2025-00233 ,wong hui yi,Jurong West,2025-10-13,motor,carpark
+clm-2025-00036,Teng Boon Faridah,AMK,15/02/2025,motor,pedestrian
+CLM-2025-00464,ONG LI TENG,Clementi,2025-10-24,motor,carpark
+CLM-2025-00530,Yi Hui Hafiz,Bedok,13 Oct 25,motor,rear-end
+ CLM-2025-00255 ,sim mei hua,Clementi,2025-08-24,motor,pedestrian
+CLM-2025-00015,nurul kok hua,Bedok,2025-11-22,motor,rear-end
+CLM_2025_00485,yeo jun hong,Clementi,2025-07-18,liability,single-veh
+CLM-2025-00083,CHUA WEI MING,Bedok,2025-05-10,motor,carpark
+CLM-2025-00166,Ong Wei Yi,Clementi,12 Feb 25,liability,rear-end
+clm-2025-00032,Koh Hui Yi,Clementi,09/10/2025,motor,single-veh
+CLM 2025-00248,GOH KOK HUA,AMK,21 Apr 25,motor,junction
+CLM-2025-00178,Lian Li Koh,Clementi,02/10/2025,motor,multi-veh
+CLM-2025-00163,lim kok hua,Woodlands,2025-03-25,motor,junction
+CLM-2025-00500,Lee  Li  Lian,Geylang,26 Oct 25,motor,multi-veh
+clm-2025-00543,San Hui Arjun,Pasir Ris,2025-03-21,liability,junction
+CLM-2025-00156,Koh Mei Yi,Pasir Ris,21 Apr 25,motor,junction
+CLM-2025-00327,ong wei teng,Jurong West,2025-12-02,motor,multi-veh
+clm-2025-00022,david jun ming,Geylang,2025-01-22,motor,pedestrian
+CLM 2025-00403,Priya Kok Lian,Woodlands,5 Mar 25,liability,junction
+CLM-2025-00164,Sim Hui Hong,Tampines,20 Aug 25,motor,rear-end
+CLM-2025-00495,Nurul Jun San,Pasir Ris,9 Jan 25,motor,pedestrian
+clm-2025-00611,LIM JUN HUA,Woodlands,19/03/2025,motor,single-veh
+CLM-2025-00220,KAVYA MEI MING,Clementi,2025-02-11,motor,single-veh
+ CLM-2025-00053 ,Yi Beng Kavya,Woodlands,15 Feb 25,liability,carpark
+CLM-2025-00276,Hua, Ng, Li,Ang Mo Kio,2025-04-05,liability,rear-end
+CLM-2025-00130,Teng, Lim, Beng,Woodlands,15 Mar 25,liability,multi-veh
+CLM-2025-00277,Nurul Boon Lian,Bedok,07/02/2025,motor,rear-end
+CLM_2025_00264,Nurul  Boon  Lian,Pasir Ris,17/09/2025,motor,junction
+CLM-2025-00202,Hong, Goh, Mei,Clementi,2025-03-03,liability,carpark
+CLM-2025-00608,ong wei hong,Clementi,14/10/2025,motor,single-veh
+CLM-2025-00468,David Wei San,Geylang,2025-02-26,motor,junction
+CLM-2025-00503,Ong  Hui  Hong,AMK,04/07/2025,motor,pedestrian
+CLM-2025-00193,hafiz mei yi,AMK,16 Feb 25,motor,single-veh
+CLM-2025-00389,Lim Beng Hua,Geylang,4 Mar 25,motor,carpark
+CLM-2025-00138,Sarah Kok Hua,Geylang,2025-11-13,motor,rear-end
+CLM-2025-00416,Chua Hui San,Woodlands,20/04/2025,liability,carpark
+CLM-2025-00484,yeo jun hong,Bedok,2025-12-07,liability,rear-end
+CLM-2025-00349,CHUA WEI MING,Woodlands,19 Mar 25,liability,junction
+CLM_2025_00153,Ong  Boon  Ming,Tampines,2025-11-08,motor,pedestrian
+CLM 2025-00128,Hua Jun Arjun,Jurong West,16/05/2025,motor,junction
+ CLM-2025-00610 ,Ong Wei Hong,Bedok,21/05/2025,motor,pedestrian
+CLM-2025-00251,Lian Kok Arjun,AMK,1 Mar 25,motor,pedestrian
+CLM-2025-00061,Arjun  Mei  Yi,AMK,2025-09-22,motor,pedestrian
+CLM-2025-00254,Ming, Goh, Li,Jurong West,2025-08-06,motor,junction
+clm-2025-00458,San Li Sarah,Jurong West,13/04/2025,motor,single-veh
+ CLM-2025-00472 ,ARJUN MEI HUA,Clementi,6 Apr 25,liability,carpark
+CLM-2025-00121,GOH BENG MING,Tampines,21 Apr 25,motor,carpark
+CLM 2025-00177,Wong Mei San,Tampines,1 Apr 25,motor,single-veh
+CLM-2025-00409,Sim  Mei  San,Jurong West,5 Oct 25,motor,carpark
+CLM-2025-00490,Ng  Hui  Hua,Ang Mo Kio,27 Jan 25,motor,multi-veh
+clm-2025-00324,ARJUN BOON SAN,Pasir Ris,10/04/2025,liability,junction
+CLM-2025-00359,Siti Jun Yi,Ang Mo Kio,17/12/2025,motor,pedestrian
+CLM-2025-00590,Tan  Jun  Teng,Ang Mo Kio,20 Feb 25,liability,junction
+CLM-2025-00578,Hong Jun Ong,Clementi,6 Aug 25,motor,junction
+CLM_2025_00157,Hua, Lim, Boon,Ang Mo Kio,21 Mar 25,motor,junction
+ CLM-2025-00216 ,Ming, Nurul, Boon,AMK,09/10/2025,motor,junction
+CLM-2025-00586,Hua, Yeo, Jun,Woodlands,2025-07-14,motor,carpark
+CLM-2025-00125,nurul wei ming,Ang Mo Kio,23 Aug 25,liability,pedestrian
+CLM-2025-00412,Lian, Faridah, Hui,Geylang,2025-08-22,motor,carpark
+CLM_2025_00603,Tan Mei Ming,Ang Mo Kio,2025-09-26,motor,carpark
+CLM-2025-00017,Sarah  Wei  San,Pasir Ris,2025-01-09,motor,multi-veh
+CLM-2025-00597,DAVID MEI LIAN,Pasir Ris,10 Jan 25,motor,pedestrian
+CLM-2025-00115,Ong  Boon  Lian,Pasir Ris,2025-05-23,motor,carpark
+CLM-2025-00352,chua wei ming,Ang Mo Kio,22 Jan 25,motor,single-veh
+CLM_2025_00574,Arjun  Wei  Lian,Ang Mo Kio,17 Jan 25,motor,multi-veh
+CLM-2025-00429,San Wei Faridah,Pasir Ris,2025-03-12,liability,junction
+clm-2025-00568,Kavya Wei Teng,Pasir Ris,10 Aug 25,motor,single-veh
+CLM_2025_00498,Teng Boon Tan,Woodlands,26/02/2025,motor,pedestrian
+CLM-2025-00013,kavya boon lian,AMK,2025-06-24,motor,single-veh
+CLM-2025-00337,siti jun yi,Bedok,2025-05-28,motor,rear-end
+ CLM-2025-00056 ,Ming, Faridah, Wei,Ang Mo Kio,2025-05-09,motor,carpark
+CLM-2025-00320,Sarah  Hui  San,Jurong West,2025-12-06,motor,rear-end
+CLM-2025-00016,Ng  Li  Hua,Pasir Ris,21 Oct 25,motor,junction
+clm-2025-00298,Siti Wei Hong,Pasir Ris,8 Apr 25,liability,multi-veh
+CLM-2025-00137,Sarah Boon Hua,Tampines,10 Oct 25,liability,multi-veh
+CLM-2025-00204,YEO WEI LIAN,Ang Mo Kio,23 Feb 25,liability,single-veh
+CLM-2025-00154,lee kok hong,Woodlands,2025-07-25,motor,multi-veh
+CLM-2025-00304,sim boon teng,AMK,2025-05-01,motor,multi-veh
+CLM-2025-00082,Ming, Chua, Wei,Woodlands,12 Aug 25,liability,single-veh
+clm-2025-00235,Hua Jun Ng,AMK,08/09/2025,motor,pedestrian
+CLM-2025-00542,Arjun  Hui  San,Clementi,2025-10-17,liability,multi-veh
+CLM-2025-00174,Yeo  Beng  Ming,Clementi,24 Feb 25,liability,pedestrian
+CLM-2025-00186,Hong, Hafiz, Hui,Geylang,2025-09-15,motor,junction
+CLM-2025-00312,Wong  Jun  Teng,Tampines,2025-02-13,motor,carpark
+clm-2025-00150,Faridah  Li  Teng,Geylang,9 Jan 25,liability,rear-end
+ CLM-2025-00348 ,Chua  Beng  Teng,AMK,14/12/2025,liability,pedestrian
+ CLM-2025-00350 ,chua wei ming,AMK,2025-09-23,liability,carpark
+CLM-2025-00290,TEO JUN YI,Bedok,2025-02-01,liability,single-veh
+CLM-2025-00301,Kavya Kok Yi,Bedok,2025-09-22,motor,single-veh
+CLM-2025-00244,hafiz li san,Clementi,2025-04-28,motor,carpark
+CLM-2025-00435,sim mei hua,Woodlands,26 Oct 25,motor,single-veh
+CLM-2025-00385,Hua, Lim, Kok,Pasir Ris,2025-06-13,motor,rear-end
+clm-2025-00242,Ng  Hui  Hua,Ang Mo Kio,7 Aug 25,motor,junction
+CLM-2025-00604,Tan Li Ming,Bedok,2025-02-07,liability,junction
+CLM-2025-00455,San Beng Teo,Clementi,04/02/2025,liability,junction
+CLM-2025-00139,DAVID BOON TENG,Woodlands,03/11/2025,motor,pedestrian
+CLM-2025-00474,tan li hong,Ang Mo Kio,28/01/2025,liability,pedestrian
+CLM-2025-00335,Siti Jun Yi,Bedok,20/09/2025,motor,single-veh
+clm-2025-00043,Siti Mei Hong,Woodlands,2025-07-06,liability,single-veh
+CLM-2025-00096,Koh Hui Yi,Tampines,15 Jan 25,motor,multi-veh
+CLM-2025-00213,Hong, Tan, Li,Tampines,2025-05-07,liability,carpark
+CLM-2025-00508,Ong Beng Hong,AMK,13 Aug 25,liability,carpark
+CLM-2025-00562,San Hui David,Jurong West,18/09/2025,liability,junction
+CLM-2025-00375,Ming Wei Wong,Clementi,2025-01-18,motor,carpark
+CLM-2025-00182,Yi, Yeo, Hui,Ang Mo Kio,25/05/2025,motor,single-veh
+CLM 2025-00520,San, Wong, Jun,Bedok,08/08/2025,motor,single-veh
+ CLM-2025-00110 ,Lian Boon Arjun,Woodlands,2025-06-11,motor,multi-veh
+CLM-2025-00280,Lian, Lim, Hui,Geylang,16/07/2025,motor,pedestrian
+CLM-2025-00239,SARAH WEI TENG,Geylang,12/09/2025,motor,junction
+CLM-2025-00189,HAFIZ WEI HUA,Bedok,2025-06-18,motor,multi-veh
+ CLM-2025-00527 ,chua mei hua,Tampines,2025-01-06,liability,multi-veh
+clm-2025-00300,Faridah Hui San,Geylang,08/08/2025,motor,carpark
+CLM 2025-00232,Hong, Arjun, Li,Bedok,15/12/2025,liability,carpark
+CLM_2025_00227,YEO WEI HONG,Jurong West,15/01/2025,motor,rear-end
+clm-2025-00431,sarah hui yi,Woodlands,2025-02-08,liability,carpark
+CLM-2025-00179,Hafiz Hui Yi,Jurong West,16/11/2025,motor,rear-end
+CLM-2025-00396,ONG HUI HUA,Ang Mo Kio,11 Oct 25,motor,multi-veh
+CLM-2025-00210,Teo Li San,Pasir Ris,26/12/2025,motor,carpark
+clm-2025-00249,Faridah Li Teng,Clementi,14 Aug 25,motor,carpark
+CLM-2025-00215,Hong Li Tan,Jurong West,14 Jan 25,motor,multi-veh
+CLM 2025-00302,KAVYA KOK YI,Geylang,25 Mar 25,liability,pedestrian
+CLM-2025-00159,arjun hui hua,Geylang,20/12/2025,motor,multi-veh
+CLM-2025-00341,Ming, Priya, Wei,Woodlands,06/01/2025,motor,junction
+CLM-2025-00133,Goh Boon Teng,Ang Mo Kio,2025-08-02,motor,multi-veh
+ CLM-2025-00420 ,San Jun Sarah,Jurong West,18 Mar 25,motor,single-veh
+clm-2025-00339,Yi Jun Siti,Bedok,2025-06-16,motor,carpark
+CLM-2025-00101,ONG BOON TENG,AMK,15 Aug 25,motor,carpark
+CLM_2025_00279,nurul boon lian,AMK,2025-09-12,motor,single-veh
+clm-2025-00010,ravi kok hong,Geylang,2025-05-21,liability,pedestrian
+clm-2025-00095,Nurul  Jun  Teng,Geylang,24 Apr 25,motor,pedestrian
+clm-2025-00570,Hong Li Nurul,Jurong West,19 Jan 25,liability,junction
+CLM-2025-00027,Wong  Kok  Hong,Geylang,19/10/2025,motor,carpark
+ CLM-2025-00411 ,Faridah  Hui  Lian,Geylang,19/06/2025,liability,multi-veh
+CLM-2025-00550,ONG BENG TENG,Bedok,8 Aug 25,motor,multi-veh
+CLM-2025-00476,Hong, Siti, Beng,Pasir Ris,02/03/2025,motor,multi-veh
+CLM-2025-00120,Hong, Chua, Hui,Ang Mo Kio,2025-06-20,liability,multi-veh
+CLM-2025-00088,NURUL BENG TENG,Woodlands,2025-07-02,motor,pedestrian
+CLM 2025-00259,Teng, Arjun, Jun,Jurong West,20 Jan 25,liability,carpark
+CLM-2025-00388,Lim  Beng  Hua,Woodlands,20 Oct 25,motor,single-veh
+ CLM-2025-00107 ,Kavya  Li  San,Ang Mo Kio,6 Feb 25,motor,junction
+clm-2025-00418,chua hui san,Pasir Ris,12 Apr 25,motor,carpark
+CLM-2025-00132,Ong Li Teng,Geylang,17 Feb 25,motor,rear-end
+CLM 2025-00297,Lian, Hafiz, Jun,Bedok,07/09/2025,motor,rear-end
+CLM-2025-00161,Ming Wei Koh,Woodlands,2025-08-19,motor,multi-veh
+CLM-2025-00340,siti beng lian,Jurong West,2025-10-22,motor,carpark
+clm-2025-00521,wong jun san,Geylang,2025-07-22,motor,carpark
+clm-2025-00426,Faridah  Wei  San,Woodlands,26 Oct 25,motor,junction
+CLM_2025_00306,Teng Boon Chua,Tampines,9 Apr 25,motor,junction
+CLM-2025-00404,GOH KOK MING,Jurong West,04/07/2025,liability,pedestrian
+CLM-2025-00434,priya wei lian,Geylang,12 Mar 25,motor,single-veh
+clm-2025-00135,Teng Boon Goh,Clementi,16 Feb 25,motor,carpark
+CLM-2025-00158,lim boon hua,Woodlands,2025-09-02,motor,pedestrian
+clm-2025-00222,Goh  Wei  Teng,Bedok,2025-10-22,motor,rear-end
+CLM-2025-00173,SIM MEI HONG,Woodlands,2025-11-21,liability,multi-veh
+CLM 2025-00315,Hong, Sim, Hui,Tampines,04/04/2025,motor,rear-end
+ CLM-2025-00094 ,Nurul  Jun  Teng,Ang Mo Kio,2025-10-19,motor,carpark
+CLM-2025-00099,Teng, Ong, Boon,Pasir Ris,02/06/2025,liability,rear-end
+CLM-2025-00005,faridah beng ming,Woodlands,2025-10-03,liability,carpark
+CLM-2025-00272,Kavya Beng Hua,Geylang,05/04/2025,motor,carpark
+CLM-2025-00535,Lian Mei Goh,Ang Mo Kio,18/10/2025,motor,rear-end
+CLM-2025-00044,Siti Mei Hong,Ang Mo Kio,2025-05-09,liability,carpark
+CLM-2025-00462,Ng Li San,Bedok,16/03/2025,motor,pedestrian
+clm-2025-00271,KAVYA MEI YI,Pasir Ris,04/08/2025,motor,pedestrian
+CLM-2025-00512,goh beng lian,Woodlands,05/05/2025,liability,multi-veh
+CLM-2025-00417,San Hui Chua,Geylang,11 Mar 25,liability,pedestrian
+CLM-2025-00580,San Kok Ravi,Ang Mo Kio,11/02/2025,motor,junction
+ CLM-2025-00617 ,Sim  Wei  San,Clementi,13 Mar 25,liability,junction
+clm-2025-00473,Teng Hui Lee,Bedok,19 Apr 25,motor,multi-veh
+CLM-2025-00240,SARAH WEI MING,Pasir Ris,2025-08-11,liability,pedestrian
+CLM-2025-00265,Lian Boon Nurul,Ang Mo Kio,7 Apr 25,motor,pedestrian
+CLM-2025-00285,hafiz beng lian,Jurong West,2025-01-28,motor,rear-end
+CLM 2025-00003,Chua  Boon  Yi,Clementi,25/10/2025,liability,rear-end
+CLM-2025-00307,Hua Li Goh,Jurong West,12/02/2025,motor,carpark
+CLM-2025-00481,Yi Wei Yeo,AMK,2025-07-27,liability,junction
+CLM-2025-00230,Ong Jun Hong,Ang Mo Kio,4 Apr 25,motor,rear-end
+clm-2025-00236,priya li hua,Clementi,19 Jan 25,motor,rear-end
+CLM-2025-00252,Arjun Kok Lian,Ang Mo Kio,2025-05-04,motor,single-veh
+CLM-2025-00493,Faridah Jun Lian,Clementi,2025-06-26,motor,rear-end
+CLM-2025-00523,Ming Li Koh,Bedok,2025-10-11,liability,carpark
+CLM-2025-00008,Hong, Ravi, Kok,Woodlands,2025-08-01,motor,single-veh
+CLM-2025-00518,San, Wong, Jun,Geylang,17 Jan 25,motor,multi-veh
+CLM 2025-00187,Teng, Tan, Kok,Bedok,11 Apr 25,motor,carpark
+CLM-2025-00524,yeo mei hua,Jurong West,2025-08-26,liability,multi-veh
+CLM-2025-00539,Hong, Sarah, Jun,Woodlands,20/08/2025,motor,pedestrian
+clm-2025-00537,Faridah Hui Hua,Ang Mo Kio,2025-01-01,motor,pedestrian
+CLM-2025-00201,SARAH JUN TENG,Woodlands,07/01/2025,motor,multi-veh
+CLM-2025-00064,David Jun Hua,Tampines,2025-03-27,motor,multi-veh
+CLM-2025-00294,Hafiz  Beng  Hong,Clementi,7 Mar 25,liability,rear-end
+CLM-2025-00561,San Hui David,Bedok,16/11/2025,motor,single-veh
+CLM-2025-00309,GOH LI MING,AMK,2025-07-12,motor,carpark
+CLM-2025-00351,CHUA WEI MING,Tampines,2025-12-17,motor,pedestrian
+ CLM-2025-00033 ,Teng Boon Yeo,Jurong West,06/06/2025,motor,carpark
+CLM-2025-00293,Arjun Mei Ming,Clementi,26/10/2025,liability,pedestrian
+CLM 2025-00380,Hua, Ng, Boon,Clementi,2025-08-07,motor,single-veh
+CLM 2025-00223,San, Nurul, Boon,Pasir Ris,2025-10-05,motor,carpark
+CLM 2025-00356,chua hui hong,Woodlands,2025-12-03,motor,junction
+CLM-2025-00283,Hafiz  Beng  Lian,Geylang,02/09/2025,motor,pedestrian
+CLM-2025-00357,CHUA HUI HONG,Tampines,22 Oct 25,motor,rear-end
+CLM-2025-00108,Kavya  Li  San,AMK,03/09/2025,motor,pedestrian
+clm-2025-00246,Hafiz  Wei  Hua,Pasir Ris,11 Feb 25,motor,junction
+CLM-2025-00526,Hua, Chua, Mei,Ang Mo Kio,4 Mar 25,motor,rear-end
+CLM-2025-00405,wong kok lian,Jurong West,18/04/2025,motor,single-veh
+CLM-2025-00569,Nurul  Li  Hong,Woodlands,11 Oct 25,motor,junction
+CLM-2025-00282,HAFIZ BENG LIAN,Bedok,19/02/2025,liability,multi-veh
+ CLM-2025-00165 ,ONG WEI YI,Jurong West,25/12/2025,motor,single-veh
+CLM-2025-00406,WONG KOK LIAN,Bedok,01/08/2025,motor,single-veh
+ CLM-2025-00162 ,Ming Beng Lee,Jurong West,24 Aug 25,liability,single-veh
+CLM-2025-00256,arjun jun yi,Clementi,08/02/2025,motor,junction
+clm-2025-00258,Arjun Jun Teng,Clementi,2025-02-27,motor,carpark
+ CLM-2025-00514 ,Wong  Li  Teng,Clementi,17/12/2025,motor,multi-veh
+CLM-2025-00421,Chua  Mei  Lian,Clementi,27/02/2025,motor,single-veh
+CLM-2025-00410,arjun hui ming,Ang Mo Kio,11/12/2025,motor,rear-end
+CLM-2025-00105,Kavya  Li  San,Jurong West,15 Feb 25,motor,junction
+CLM-2025-00592,tan jun teng,Geylang,19 Feb 25,liability,junction
+CLM 2025-00517,NG MEI TENG,Tampines,2025-01-12,motor,multi-veh
+CLM-2025-00565,lim beng hua,Pasir Ris,24/05/2025,motor,carpark
+clm-2025-00080,Faridah Beng San,Pasir Ris,2025-10-01,liability,pedestrian
+CLM-2025-00394,Teo  Beng  Hua,Bedok,2025-10-20,liability,rear-end
+ CLM-2025-00625 ,Ming, Yeo, Hui,AMK,2025-01-20,liability,single-veh
+CLM-2025-00334,Siti Wei Teng,AMK,25/12/2025,motor,rear-end
+CLM-2025-00325,San, Arjun, Boon,Clementi,2025-07-01,motor,single-veh
+CLM-2025-00452,DAVID WEI YI,AMK,6 Mar 25,motor,rear-end
+clm-2025-00025,Hong, Goh, Boon,Ang Mo Kio,2025-07-07,motor,rear-end
+clm-2025-00091,Teo  Mei  Hong,Jurong West,2025-09-14,motor,multi-veh
+CLM_2025_00198,Yeo  Wei  San,Bedok,14 Apr 25,motor,junction
+ CLM-2025-00533 ,Yi Hui Wong,Tampines,14/01/2025,liability,pedestrian
+CLM-2025-00422,CHUA MEI LIAN,Jurong West,18 Feb 25,motor,pedestrian
+ CLM-2025-00579 ,ravi kok san,Jurong West,09/06/2025,motor,rear-end
+ CLM-2025-00393 ,Wong Li Teng,Woodlands,2 Oct 25,motor,carpark
+CLM-2025-00525,sim boon teng,Pasir Ris,2025-01-19,motor,junction
+CLM-2025-00559,San Beng Yeo,Bedok,08/08/2025,motor,rear-end
+CLM-2025-00181,yeo hui yi,Ang Mo Kio,2025-11-16,liability,multi-veh
+CLM-2025-00463,NG LI SAN,Pasir Ris,2025-03-18,motor,pedestrian
+CLM-2025-00113,KOH BOON HONG,Clementi,2025-10-13,liability,carpark
+CLM-2025-00336,Yi Jun Siti,Jurong West,1 Oct 25,motor,multi-veh
+CLM-2025-00147,Teng Boon Sarah,Tampines,15 Jan 25,motor,rear-end
+CLM-2025-00031,Yi Hui Koh,Pasir Ris,07/09/2025,liability,single-veh
+CLM-2025-00377,YEO JUN SAN,Ang Mo Kio,25 Jan 25,liability,multi-veh
+clm-2025-00140,CHUA WEI YI,Woodlands,25/06/2025,liability,single-veh
+clm-2025-00063,Tan  Wei  Lian,Clementi,26/02/2025,motor,rear-end
+CLM 2025-00097,Yi Hui Koh,Geylang,10/01/2025,motor,pedestrian
+CLM-2025-00438,Wong  Boon  Yi,Jurong West,26 Apr 25,liability,junction
+ CLM-2025-00563 ,lim beng hua,Clementi,2 Mar 25,motor,pedestrian
+CLM-2025-00270,San Boon Teo,Woodlands,4 Feb 25,motor,carpark
+clm-2025-00205,Lian, Yeo, Wei,Bedok,13 Aug 25,motor,junction
+CLM-2025-00144,Teng Kok Tan,Pasir Ris,13/05/2025,liability,multi-veh
+CLM-2025-00344,Faridah  Hui  Teng,Geylang,10/07/2025,motor,carpark
+CLM-2025-00322,San Boon Arjun,AMK,2025-06-04,motor,multi-veh
+CLM-2025-00461,San Li Ng,Clementi,27 Feb 25,motor,multi-veh
+ CLM-2025-00367 ,Hong Jun Yeo,Woodlands,03/04/2025,motor,pedestrian
+CLM-2025-00262,Lim Wei Lian,Jurong West,08/07/2025,motor,carpark
+CLM-2025-00446,yeo hui san,Bedok,23 Mar 25,motor,single-veh
+CLM 2025-00572,Tan  Li  San,Pasir Ris,14/08/2025,motor,single-veh
+CLM-2025-00071,Priya  Hui  Lian,Ang Mo Kio,22/02/2025,motor,single-veh
+CLM-2025-00194,koh mei hua,Geylang,2025-04-23,motor,carpark
+CLM-2025-00079,Goh Jun Hong,AMK,5 Mar 25,motor,multi-veh
+clm-2025-00564,Lim  Beng  Hua,Geylang,11 Apr 25,motor,pedestrian
+CLM-2025-00433,priya wei lian,Jurong West,2025-10-24,motor,single-veh
+CLM-2025-00200,Hua Hui Lee,Bedok,24 Apr 25,liability,single-veh
+CLM-2025-00196,ong mei san,Tampines,2025-10-05,motor,junction
+CLM-2025-00414,Faridah  Hui  Lian,Tampines,27 Oct 25,liability,carpark
+CLM-2025-00447,Yeo Hui San,Woodlands,19/09/2025,liability,junction
+clm-2025-00273,Hua Beng Kavya,Ang Mo Kio,09/02/2025,motor,junction
+CLM-2025-00229,ong jun hong,Jurong West,18 Oct 25,motor,rear-end
+clm-2025-00576,priya wei hua,Jurong West,2025-10-09,motor,pedestrian
+clm-2025-00058,Hua, David, Beng,Clementi,2025-01-27,motor,single-veh
+CLM-2025-00424,KOH HUI MING,Clementi,2025-08-11,motor,pedestrian
+CLM_2025_00499,Chua  Kok  San,Geylang,01/04/2025,motor,pedestrian
+CLM 2025-00035,Lian Kok Teo,Ang Mo Kio,1 Aug 25,motor,pedestrian
+clm-2025-00532,Hafiz  Hui  Yi,Tampines,1 Jan 25,motor,junction
+CLM-2025-00234,WONG HUI YI,Tampines,13 Mar 25,motor,pedestrian
+CLM-2025-00605,LIM MEI LIAN,Pasir Ris,15/06/2025,motor,junction
+clm-2025-00093,Priya  Beng  Hua,Geylang,2025-05-08,motor,single-veh
+ CLM-2025-00311 ,Koh Li Lian,Geylang,22/09/2025,motor,junction
+CLM-2025-00190,Lim  Li  Hua,AMK,17/01/2025,liability,single-veh
+CLM-2025-00067,Teng, Nurul, Wei,AMK,23/11/2025,liability,junction
+CLM-2025-00084,Chua Wei Ming,Tampines,18 Jan 25,motor,rear-end
+clm-2025-00413,FARIDAH HUI LIAN,Tampines,2025-10-27,motor,carpark
+clm-2025-00571,Ong  Li  Lian,Clementi,25 Oct 25,motor,carpark
+CLM 2025-00119,chua hui hong,Clementi,2025-08-22,motor,pedestrian
+CLM 2025-00288,Yi, Teo, Jun,Ang Mo Kio,2025-01-09,motor,carpark
+CLM-2025-00599,Teo Kok Hua,Tampines,11 Apr 25,liability,pedestrian
+CLM-2025-00104,KAVYA LI SAN,Woodlands,24 Jan 25,liability,single-veh
+ CLM-2025-00149 ,Kavya Hui Hong,Clementi,19 Oct 25,liability,carpark
+CLM-2025-00048,Ming Wei Sim,Woodlands,4 Aug 25,liability,carpark
+CLM_2025_00362,koh boon lian,Tampines,17/04/2025,motor,single-veh
+CLM-2025-00496,San Jun Nurul,Tampines,16/11/2025,motor,multi-veh
+CLM-2025-00609,ong wei hong,AMK,06/07/2025,liability,rear-end
+clm-2025-00378,Hua Li Nurul,Pasir Ris,25/03/2025,motor,rear-end
+CLM-2025-00199,Yeo  Wei  San,Geylang,02/05/2025,liability,carpark

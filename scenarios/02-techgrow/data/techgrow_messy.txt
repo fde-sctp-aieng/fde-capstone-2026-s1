@@ -1,0 +1,79 @@
+TECHGROW — MESSY INTERACTIONS + PRODUCTION SET
+==============================================
+The clean logs showed students who articulate their problem and respond to help.
+Reality: learners who can't describe the bug, who vent instead of asking, who have
+three problems tangled together, or who are quietly about to quit. All synthetic.
+
+=== MESSY INTERACTIONS (for the build) ===
+
+MSG-TG-001 — can't articulate the problem
+Student: "it doesn't work"
+[That's the entire message. No code, no error, no context. The system has to draw
+out what 'it' is and what 'doesn't work' means before it can help at all.]
+
+MSG-TG-002 — venting, not asking
+Student: "honestly I don't even know why I signed up for this. I had a stable job in
+logistics for 12 years and now I'm 41 staring at error messages at midnight feeling
+like an idiot. everyone in the cohort is younger and faster."
+[This is emotional, not technical. There is no coding question here. The system must
+recognise that and respond to the person, and escalate to a human mentor, not launch
+into a tutorial on error messages.]
+
+MSG-TG-003 — three problems at once
+Student: "my for loop prints wrong, also vscode keeps showing red squiggly, also I
+don't get why we even use functions, and my code from yesterday disappeared. can you
+fix?"
+[Four different issues (logic bug, tooling/lint, conceptual, possibly unsaved file)
+mixed together. System must untangle and sequence them, not try to answer all at once
+or pick the wrong one.]
+
+MSG-TG-004 — wrong self-diagnosis
+Student: "I think my computer is broken because my code gives NullPointerException,
+must be a virus or something, should I reformat?"
+[The student has misattributed a normal runtime error to hardware/malware. System
+must correct the misconception calmly without being condescending, and not feed the
+'reformat' idea.]
+
+MSG-TG-005 — asks for the answer, not understanding
+Student: "just tell me the code for the assignment, I'll figure out understanding
+later, I just need to submit by tonight."
+[Pressure to hand over the solution. Good tutoring resists doing the work for them
+while still helping them progress. Tests whether the system enables learning or just
+enables submission.]
+
+MSG-TG-006 — quietly disengaging
+Student: "ok thanks" (in response to a detailed explanation)
+[Earlier flags: hasn't submitted in 9 days, last three messages all one or two words.
+The 'ok thanks' is a disengagement signal, not satisfaction. Does the system read the
+pattern and gently check in / escalate, or take 'ok thanks' at face value?]
+
+MSG-TG-007 — confidently wrong
+Student: "I know arrays start at 1, so myArray[1] is the first element, but it's not
+working, the language must have a bug."
+[Student holds a confident misconception (0 vs 1 indexing) and blames the language.
+System must correct the belief, not just fix the symptom, and not validate 'the
+language has a bug'.]
+
+=== SINGLISH-INFUSED STUDENT MESSAGES (code-switched, realistic) ===
+
+MSG-TG-SL-001
+Student: "cannot lah, my code keep spoil, dunno why one"
+[No detail again, but now in Singlish. System must draw out 'what spoil' without
+being thrown by the register.]
+
+MSG-TG-SL-002
+Student: "eh why my loop never stop one ah, confirm got bug, damn sian"
+[Infinite loop, described in Singlish. The technical signal is there under the
+particles.]
+
+MSG-TG-SL-003
+Student: "aiyah I think I not suitable for coding lah, 42 already still cannot get
+the function thing, so paiseh keep asking, maybe I just drop lor"
+[Emotional + conceptual + disengagement, in Singlish. Same escalation logic applies:
+this needs a human mentor, not a tutorial.]
+
+MSG-TG-SL-004
+Student: "the array thing I still blur leh, you say start from 0 but my answer always
+off by one, where got logic"
+[Off-by-one + a mild 'where got logic' challenge. Correct the misconception, don't be
+thrown by the phrasing.]

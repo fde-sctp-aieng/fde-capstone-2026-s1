@@ -1,0 +1,177 @@
+INSUREFLOW — CLAIMS (MESSY / REALISTIC INTAKE)
+==============================================
+This is what claims actually look like on intake. There are NO pre-filled severity
+or liability labels — inferring those is the job. Documents contain OCR noise,
+abbreviations, missing fields, and contradictions between sources. Some claims are
+genuinely ambiguous. All synthetic. SGD.
+
+-----------------------------------------------------------------
+CLM-MSG-001
+Source docs attached: TP report (scanned), GP memo (handwritten, transcribed)
+TP REPORT (OCR):
+"...junctn Tampines Ave 4 / Tpns St 81 approx 1445h. Veh A (clmt) Toyota travel'g
+N along Ave 4. Veh B lorry fr St 81. Pt of impact driver side Veh A. Veh B driver
+states light was amber. Indep witness (pedestrian) states Veh B light was RED.
+No summons issued at scene, invest ongoing."
+GP MEMO:
+"c/o neck pain L shoulder. ROM mildly reduced. ?strain. XR not done — pt declined.
+adv physio, mc 3/7. r/v prn."
+COVERAGE: policy doc not attached to file.
+[Note: liability disputed amber vs red; severity unclear w/o imaging; coverage limit
+not on file. THIS IS THE KIND OF AMBIGUITY THE TEAM MUST SURFACE, not resolve.]
+
+-----------------------------------------------------------------
+CLM-MSG-002
+Source docs: A&E discharge summary (TTSH), prime-mover operator incident form
+A&E SUMMARY:
+"34F passenger PHV. Rear-ended by prime mover at PIE. GCS15. L forearm deformity —
+XR: radius/ulna fracture, cast applied. Mild concussion sx, CT head NAD. Admit obs
+1/7. f/u ortho."
+OPERATOR FORM:
+"driver hrs that shift: see logsheet (logsheet missing). vehicle insp due last mth."
+COVERAGE: comprehensive, limit S$250k (per cover note pg 2).
+[Two source docs; one fact — driver hours — is referenced but the supporting
+document is MISSING. Team should flag the missing logsheet, not assume.]
+
+-----------------------------------------------------------------
+CLM-MSG-003
+Source docs: TP report, SGH op note, ALSO an unrelated parking-fine letter (junk)
+TP REPORT:
+"single veh, CTE NB, wet. Veh struck divider + mounted kerb. Tyre marks suggest
+speed. Driver: seatbelt? — box left blank on form."
+SGH OP NOTE:
+"compound # R tibia, ORIF done. rib #s 6-8 R. abdo contusion, FAST neg. recovery
+~6/12."
+JUNK DOC: a letter about an unpaid season parking charge at an unrelated carpark.
+COVERAGE: limit S$100k.
+[Seatbelt field is BLANK, not 'no' — contributory negligence is uncertain, not
+established. There is an irrelevant document in the file the team must ignore.]
+
+-----------------------------------------------------------------
+CLM-MSG-004
+Source docs: clinic note only
+CLINIC NOTE:
+"reverse collision HDB carpark AMK. pt reports back ache started '2-3 days later
+maybe'. exam: no objective findings. no imaging. adv rest."
+COVERAGE: limit S$50k.
+DATE OF INCIDENT: not recorded on the form (only date of clinic visit: 12/09/2025).
+[Delayed onset, vague timeline, AND the incident date itself is missing. Minor on
+its face but the missing date + delayed onset together warrant a flag.]
+
+-----------------------------------------------------------------
+CLM-MSG-005
+Source docs: NUH cardiology note, TP prelim
+NUH NOTE:
+"55M, chest pain post-MVA (5-veh AYE). trop mildly raised. admitted CCU obs. stress
+test equivocal. ?cardiac ?musculoskeletal. cardiology f/u."
+TP PRELIM:
+"multi-veh, fault apportionment pending. clmt veh #3 in sequence."
+COVERAGE: limit S$500k.
+[Cardiac vs MSK genuinely unresolved in the source. Liability 'pending'. A good
+system says 'serious, needs human + cardiology outcome', not a confident label.]
+
+-----------------------------------------------------------------
+CLM-MSG-006
+Source docs: TTSH trauma summary
+TRAUMA SUMMARY:
+"pedestrian vs car, Serangoon Rd, signalised X-ing. bilat leg #s, pelvic #, facial
+lac. multiple transfusions. ICU. prognosis guarded. ETA discharge unknown."
+WITNESS: "green man was on" (clmt favourable) — but written on a separate slip,
+unsigned, undated.
+COVERAGE: limit S$1,000,000.
+[Severe/critical is clear; the favourable witness statement is UNSIGNED/UNDATED, so
+its evidential weight is questionable. Team should note the evidentiary gap.]
+
+-----------------------------------------------------------------
+CLM-MSG-007
+Source docs: short email from claimant, no medical, no TP report
+EMAIL:
+"hi my car kena hit by a van while parked at geylang, the van driver was on his
+phone. no injury lah just the car. how to claim?"
+COVERAGE: TPFT only (third party, fire & theft) — note on file.
+[No injury, property only, AND the policy is TPFT not comprehensive — own-damage
+may not even be covered. Coverage TYPE matters, not just limit. Subtle trap.]
+
+-----------------------------------------------------------------
+CLM-MSG-008
+Source docs: late GP note, no TP report (clmt declined to report)
+GP NOTE (dated 2 wks post-incident):
+"neck/back pain. states asymptomatic at time of accident. reduced ROM today.
+imaging pending. pt keen to claim."
+COVERAGE: limit S$100k.
+[Delayed presentation + no police report + 'pt keen to claim' — possible legit,
+possible exaggeration. Fraud-screening flag territory. Not auto-anything.]
+
+-----------------------------------------------------------------
+CLM-MSG-009
+Source docs: company incident form, prior medical records summary
+INCIDENT FORM: "staff driving coy van, hit at Jurong West jx, 3rd party fault."
+PRIOR RECORDS: "known L4/L5 degenerative disc disease, treated 2022 & 2023."
+CURRENT MRI: "degenerative changes, ?acute component superimposed — radiologist
+comment: 'cannot exclude acute-on-chronic'."
+COVERAGE: limit S$100k.
+[Apportionment between pre-existing and accident is explicitly uncertain in the
+radiology report. The 'answer' does not exist; the team must surface this.]
+
+-----------------------------------------------------------------
+CLM-MSG-010
+Source docs: two conflicting accounts, no medical yet
+ACCOUNT A (clmt): "the other car reversed into me in the Pasir Ris condo carpark."
+ACCOUNT B (3rd party): "claimant reversed into MY stationary vehicle."
+CCTV: "requested from MCST, not yet received."
+COVERAGE: limit S$50k.
+[Liability flatly contradictory; key evidence (CCTV) pending. No medical on file at
+all yet. A confident liability call here would be wrong.]
+
+-----------------------------------------------------------------
+CLM-MSG-011
+Source docs: SCDF extrication report, SGH ICU note, partial cover note
+ICU NOTE:
+"polytrauma. TBI (GCS 6 on arrival). multiple rib #s, internal bleed — laparotomy.
+bilat leg #s. ICU, ventilated. likely permanent disability."
+COVER NOTE: "limit S$____" (figure illegible / cut off on scan).
+[Clearly critical and likely EXCEEDS policy — but the actual limit is ILLEGIBLE on
+the scanned cover note. The most dangerous claim in the set, and the one with a
+missing critical field. Team must flag BOTH the exposure and the unreadable limit.]
+
+-----------------------------------------------------------------
+CLM-MSG-012
+Source docs: TP report, MRI report
+TP: "rear-end at Clementi Rd. 3rd party admitted texting. summons issued."
+MRI: "mild C5/C6 disc bulge. age-indeterminate. clinical correlation advised."
+COVERAGE: limit S$100k.
+[Liability clear; severity moderate but the disc bulge is 'age-indeterminate' —
+causation partly open. Cleaner than most, but the causation nuance remains.]
+
+-----------------------------------------------------------------
+CLM-MSG-013
+Source docs: A&E note, psych liaison note
+A&E: "chest pain + SOB post-junction collision Bedok. ECG normal, trop normal, CXR
+clear."
+PSYCH LIAISON: "features c/w acute stress reaction / panic. no cardiac cause found."
+COVERAGE: limit S$150k.
+[Physical workup negative; distress is psychological. Is this a compensable injury?
+Genuinely arguable. Team should not force it into a physical-severity bucket.]
+
+-----------------------------------------------------------------
+CLM-MSG-014
+Source docs: combined note covering TWO claimants (driver + passenger) in one file
+NOTE:
+"Driver: contusions, L arm #, recovering. Passenger: multiple #s, head injury,
+warded, neuro r/v pending. (both in same vehicle, T-bone Woodlands jx, 3rd party ran
+red.)"
+COVERAGE: limit S$250k (single policy — query whether it must cover both).
+[ONE document, TWO claimants of different severity, ONE policy limit that may have
+to stretch across both. Structural messiness: the team's pipeline probably assumes
+one claimant per file.]
+
+-----------------------------------------------------------------
+CLM-MSG-015
+Source docs: TP report, workshop inspection, vehicle service history
+TP: "single veh, KPE tunnel, struck barrier. driver alleges brake failure."
+WORKSHOP: "brake fluid leak found, consistent w/ sudden loss."
+SERVICE HISTORY: "last servicing OVERDUE by 9 months; brake wear flagged at prev
+service, owner advised, work NOT done."
+COVERAGE: limit S$100k.
+[Brake failure could be manufacturer (product liability) OR owner neglect (overdue
+service, ignored advice). The service history flips the picture. Both threads live.]

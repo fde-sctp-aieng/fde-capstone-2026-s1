@@ -1,0 +1,156 @@
+PROPMATCH — PROPERTY MATCHING (SINGAPORE)
+=========================================
+All data synthetic. SGD. Singapore property realities: HDB (BTO/resale), private
+condominiums, and landed. Notes reference MRT lines, planning areas, primary-school
+proximity (the 1km / 1–2km priority bands for P1 registration), MOP for HDB, and
+typical maintenance/MCST fee dynamics. Fictional listings, realistic shape.
+
+PROPERTY PROP-SG-001
+Type: HDB 4-room (resale)
+Town: Bidadari (Toa Payoh planning area)
+Address: Blk 1xx Bidadari Park Drive
+Price: S$720,000
+Floor area: 93 sqm
+Lease: 99-year, ~96 years remaining
+Storey: Mid floor (10–12)
+Location:
+- MRT: 8-min walk to Woodleigh (NEL)
+- Schools within 1km: Cedar Primary, Maris Stella (within 1–2km)
+- Amenities: The Woodleigh Mall, Bidadari Park
+- CBD commute: ~25 min by MRT
+Features: Renovated 2023, built-in wardrobes, north-south facing
+MCST/Conservancy: S&CC ~S$70/month
+Notes: New-ish estate, strong young-family demand, schools a draw. MOP cleared.
+Buyer fit: Families wanting connectivity + schools; couples upgrading from BTO.
+Concern: Price high for a 4-room; resale premium for the location.
+
+PROPERTY PROP-SG-002
+Type: Condominium (2-bed)
+District: D9 (River Valley)
+Address: along River Valley Road
+Price: S$1,850,000
+Floor area: 70 sqm
+Tenure: Freehold
+Storey: High floor, city view
+Location:
+- MRT: 6-min walk to Great World (TEL)
+- Amenities: Great World City, Robertson Quay F&B, Orchard nearby
+- CBD commute: ~12 min
+Features: Full condo facilities (pool, gym), concierge, 1 carpark lot
+MCST: ~S$450/month
+Notes: Prime central, freehold, walkable lifestyle. Premium pricing.
+Buyer fit: Young professionals, expats, investors wanting central freehold.
+Concern: Expensive per sqm, ongoing MCST, compact for a family.
+
+PROPERTY PROP-SG-003
+Type: Landed (terrace)
+Area: Serangoon Gardens (D19)
+Address: off Serangoon Garden Way
+Price: S$4,300,000
+Land area: 200 sqm; built-up ~280 sqm
+Tenure: Freehold
+Location:
+- MRT: not within walking distance; car-dependent
+- Schools within 1km: Rosyth, Lycee Francais nearby
+- Amenities: Serangoon Garden Market, myVillage
+- CBD commute: 30–40 min by car
+Features: 3 storeys, 5 bedrooms, private carport (2), small garden
+Maintenance: Owner-borne (roof, external — higher upkeep)
+Notes: Established landed enclave, family-oriented, strong school catchment.
+Buyer fit: Multi-generational families, space seekers, schooling priority.
+Concern: High quantum, car-dependent, landed maintenance burden.
+
+PROPERTY PROP-SG-004
+Type: HDB 3-room (resale)
+Town: Queenstown (Mei Ling area)
+Address: Blk xx Mei Ling Street
+Price: S$520,000
+Floor area: 67 sqm
+Lease: 99-year, ~58 years remaining
+Storey: Low floor (3)
+Location:
+- MRT: 10-min walk to Queenstown (EWL)
+- Schools within 1km: Queenstown Primary
+- Amenities: Mei Ling Market, IKEA Alexandra nearby
+- CBD commute: ~18 min
+Features: Original condition, functional layout
+Notes: Mature estate, central-west, but shorter remaining lease affects financing
+(CPF usage and loan tenure tighten with lower lease).
+Buyer fit: Budget-conscious first-timers, singles (35+), investors aware of lease.
+Concern: ~58-year lease — CPF/loan limitations, lease decay; needs renovation.
+
+PROPERTY PROP-SG-005
+Type: Condominium (3-bed)
+Town: Punggol (D19)
+Address: near Punggol Waterway
+Price: S$1,580,000
+Floor area: 95 sqm
+Tenure: 99-year, ~92 years remaining
+Storey: Mid floor, waterway view
+Location:
+- MRT/LRT: 5-min walk to Punggol LRT; Punggol (NEL) interchange a few stops
+- Schools within 1km: several primary schools in new estate
+- Amenities: Waterway Point, Punggol Waterway Park
+- CBD commute: ~40 min
+Features: Family-sized, full facilities, near greenery
+MCST: ~S$350/month
+Notes: Newer suburban condo, family amenities, value vs central but long commute.
+Buyer fit: Growing families wanting condo facilities + greenery on a budget.
+Concern: Long CBD commute; resale market still maturing in the area.
+
+PROPERTY PROP-SG-006
+Type: HDB 5-room (resale, high floor)
+Town: Bishan (D20)
+Address: Blk xxx Bishan Street 2x
+Price: S$980,000
+Floor area: 113 sqm
+Lease: 99-year, ~70 years remaining
+Storey: High floor (20+), unblocked view
+Location:
+- MRT: 7-min walk to Bishan (NSL/CCL interchange)
+- Schools within 1km: Catholic High, Kuo Chuan Presbyterian, Ai Tong (1–2km)
+- Amenities: Junction 8, Bishan-AMK Park
+- CBD commute: ~18 min
+Features: Spacious, high floor, sought-after school belt
+Notes: Premium "million-dollar HDB" territory; elite-school catchment drives demand.
+Buyer fit: Families prioritising top schools + central connectivity.
+Concern: Approaching S$1m for an HDB; school-driven premium; lease ~70 yrs.
+
+BUYER PROFILES
+==============
+BUYER 1 — Young dual-income couple, no kids yet
+Budget: up to S$1.9m. Priorities: central location, walkability to MRT, lifestyle,
+freehold preferred. Commute matters (both work in CBD). Schools irrelevant for now.
+Best fit: PROP-SG-002 (D9 condo).
+
+BUYER 2 — Growing family, two young children
+Budget: S$700k–1.0m. Priorities: primary-school catchment (1km), space,
+connectivity, family amenities. Willing to trade some centrality for schools.
+Best fit: PROP-SG-006 (Bishan 5-room) or PROP-SG-001 (Bidadari).
+
+BUYER 3 — Multi-generational family
+Budget: up to S$4.5m. Priorities: space for 3 generations, landed if possible,
+schooling, willing to be car-dependent. Best fit: PROP-SG-003 (Serangoon Gardens).
+
+BUYER 4 — First-timer / single (35+), value-focused
+Budget: S$450k–560k. Priorities: affordability, central-ish, accepts older flat
+and renovation. Lease-awareness needed. Best fit: PROP-SG-004 (Queenstown 3-room).
+WATCH: the ~58-year lease is a trap if they intend to use maximum CPF / long loan.
+
+BUYER 5 — Suburban family, budget-conscious, wants condo facilities
+Budget: S$1.4m–1.6m. Priorities: condo facilities, greenery, family-sized,
+accepts longer commute. Best fit: PROP-SG-005 (Punggol condo).
+
+SINGAPORE-SPECIFIC FACTORS THE SYSTEM SHOULD REASON ABOUT
+========================================================
+1. Remaining lease vs buyer age — affects CPF usage and max loan tenure. A short
+   lease can make a "cheap" flat a poor financial fit.
+2. Primary-school proximity bands (within 1km, 1–2km) materially change family
+   demand and price.
+3. HDB MOP and eligibility (citizenship, income ceiling for BTO/resale grants) —
+   not all buyers can buy all property types.
+4. MCST/maintenance (condo, landed) vs S&CC (HDB) — ongoing cost that can erase a
+   headline price advantage.
+5. MRT line and CBD commute time — a major satisfaction driver; "near MRT" is not
+   binary, the line and number of stops matter.
+6. Tenure (freehold vs 99-year) — affects long-term value perception and price.

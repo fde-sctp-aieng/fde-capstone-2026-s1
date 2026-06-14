@@ -1,0 +1,203 @@
+CITYPERMITS — BUILDING & RENOVATION APPROVALS (SINGAPORE)
+=========================================================
+All data synthetic. Singapore regulatory context, fictionalised for training:
+HDB renovation permits, URA planning permission / change of use, BCA building plan
+and structural approvals, and licensed-contractor requirements (HDB Registered
+Renovation Contractors, BCA-registered builders, Licensed Electrical Workers under
+EMA, PUB for sanitary/drainage). Rules below are simplified teaching versions, not
+the actual statutory requirements.
+
+APPLICATION TYPES & REQUIREMENTS
+================================
+
+TYPE A — HDB FLAT RENOVATION
+Required:
+- Applicant + flat address + HDB lease/ownership confirmation
+- Scope of works
+- HDB Registered Renovation Contractor (RRC) name + registration number
+- Permitted-window confirmation (e.g. hacking only within HDB's allowed scope/hours)
+- For electrical: Licensed Electrical Worker (LEW) if beyond simple works
+- For any structural/wall works: HDB approval required (many walls are structural)
+Compliance checks:
+- Contractor is an HDB RRC (valid registration)
+- No hacking of structural walls / RC elements (strictly controlled)
+- No unauthorised works to fac~ade, windows (must use approved window contractors)
+- Floor finishes/waterproofing in wet areas declared
+- Works within permitted hours; noisy works within allowed period from key collection
+Routing:
+- Structural query -> HDB Building Engineering
+- Electrical -> LEW verification
+- Window works -> BCA-approved window contractor check
+
+TYPE B — COMMERCIAL FIT-OUT / CHANGE OF USE (URA)
+Required:
+- Tenant/owner + unit address + URA-approved use of premises
+- Proposed use (e.g. F&B, retail, office) + change-of-use application if differs
+- Floor plan, gross floor area
+- For F&B: grease trap/exhaust, NEA/SFA food-shop licence pathway noted
+- Fire safety: SCDF Fire Safety plan for relevant works
+- Accessibility (Code on Accessibility) compliance for public areas
+Compliance checks:
+- Proposed use permitted under URA zoning / Master Plan for that unit
+- Change-of-use approval obtained if use differs from approved use
+- GFA within approved limits; no unauthorised mezzanine adding GFA
+- Fire safety / SCDF requirements addressed
+- F&B-specific: ventilation, grease management
+Routing:
+- Use/zoning -> URA Planning
+- Fire safety -> SCDF
+- F&B services -> NEA/SFA + PUB (trade effluent)
+
+TYPE C — LANDED REBUILD / ADDITION & ALTERATION (BCA + URA)
+Required:
+- Owner + address + land title
+- Scope (A&A vs reconstruction), proposed GFA, storeys, setbacks, height
+- Qualified Person (QP) — registered Architect and/or Professional Engineer
+- Structural plans (PE-endorsed) for structural works
+- URA planning submission (envelope control, setback, height, plot ratio)
+- Earth-retaining/drainage (PUB) if applicable
+Compliance checks:
+- Within URA envelope controls (setbacks, height, storeys, attic rules)
+- Plot ratio / site coverage within limits
+- QP (Architect/PE) appointed and endorsing
+- Structural submission present for structural scope
+- Drainage / earth-retaining considered for excavation
+Routing:
+- Envelope/zoning -> URA
+- Structural -> BCA (PE submission)
+- Drainage/excavation -> PUB
+
+SAMPLE APPLICATIONS
+===================
+
+APP-SG-001 — HDB Renovation (complete, compliant)
+Applicant: Mr Tan, Blk 2xx Compassvale, Sengkang, 4-room
+Scope: Kitchen + both bathrooms reno; new floor tiles; built-in carpentry;
+        replace 2 light points (like-for-like), no rewiring.
+Contractor: an HDB RRC, registration provided and valid.
+Structural works: None (no hacking of structural walls; only a non-structural
+        partition between kitchen and service yard, allowed).
+Electrical: Minor, like-for-like; LEW not required for this scope.
+Wet areas: Waterproofing + screed declared for both bathrooms.
+Hours: Works scheduled within permitted window.
+ASSESSMENT: Complete. Contractor valid. No structural risk. 
+RECOMMENDATION: APPROVE -> Administrative processing. Est. 2 weeks.
+
+APP-SG-002 — HDB Renovation (non-compliant, structural hacking)
+Applicant: Ms Lee, Blk 4xx Tampines, 5-room
+Scope: "Open-concept" — remove wall between living room and bedroom; full rewire;
+        relocate kitchen sink + add bathroom point.
+Contractor: name given, registration number NOT provided.
+Structural works: Wall to be removed is a reinforced-concrete structural wall.
+Electrical: Full rewire (significant) — no LEW named.
+Plumbing: Relocating sink and adding a point — PUB/sanitary not addressed.
+ASSESSMENT: Multiple critical issues.
+FLAGS:
+1. CRITICAL: Proposed removal of an RC structural wall — not permitted by HDB.
+2. CRITICAL: Contractor RRC registration not provided — cannot verify.
+3. CRITICAL: Full rewire without a Licensed Electrical Worker named.
+4. WARNING: Sanitary relocation without PUB/sanitary declaration.
+RECOMMENDATION: REJECT / REQUEST REVISION. Structural wall removal cannot be
+approved. Resubmit with: structural wall retained (or QP/PE assessment if a
+non-structural change is actually intended), valid RRC, named LEW, sanitary plan.
+ROUTING: HDB Building Engineering (structural) + LEW verification + PUB.
+
+APP-SG-003 — Commercial F&B Change of Use (zoning conflict)
+Applicant: a cafe operator, unit in a conserved shophouse, Tiong Bahru
+Scope: Convert ground-floor unit (approved use: retail) into an F&B cafe with
+        open kitchen; outdoor seating on the five-foot way.
+Submitted: floor plan, seating layout. No change-of-use application. No SCDF plan.
+Grease/exhaust: mentioned, not detailed.
+ASSESSMENT:
+- Approved use is RETAIL; F&B requires URA change-of-use approval — NOT submitted.
+- Conserved shophouse: facade/structure works are restricted (conservation rules).
+- Five-foot-way seating: subject to URA/agency approval, not automatically allowed.
+- SCDF fire safety plan missing.
+FLAGS:
+1. CRITICAL: Change of use (retail -> F&B) not applied for.
+2. CRITICAL: Conservation constraints on a conserved shophouse not addressed.
+3. WARNING: Five-foot-way outdoor seating needs approval.
+4. WARNING: SCDF fire safety plan missing; grease/exhaust under-specified.
+RECOMMENDATION: REQUEST REVISION. Cannot proceed without change-of-use approval
+and conservation compliance. ROUTING: URA Planning + Conservation + SCDF + NEA/SFA.
+
+APP-SG-004 — Landed A&A (incomplete structural + drainage)
+Applicant: owner, semi-detached, Bukit Timah
+Scope: Add a third storey + rear extension; new swimming pool (excavation).
+QP: Architect appointed. Structural PE: NOT yet appointed.
+Submitted: architectural plans. URA envelope check: height appears near the limit;
+        setback for rear extension unclear. Structural plans: missing.
+Drainage/earth-retaining for pool excavation: not addressed.
+ASSESSMENT:
+- Structural scope (new storey, pool) requires PE-endorsed structural submission —
+  MISSING.
+- URA envelope: rear setback and height need verification — borderline.
+- Excavation near boundary: earth-retaining + PUB drainage not addressed.
+FLAGS:
+1. CRITICAL: No Professional Engineer appointed for structural works.
+2. CRITICAL: Structural plans missing for new storey + pool.
+3. WARNING: Rear setback / height compliance unverified — needs URA check.
+4. WARNING: Excavation drainage/earth-retaining (PUB) not addressed.
+RECOMMENDATION: REQUEST REVISION + ROUTE. Needs PE appointment + structural
+submission; URA envelope verification; PUB drainage. ROUTING: BCA (PE/structural)
++ URA (envelope) + PUB (drainage).
+
+APP-SG-005 — HDB Renovation (simple, complete)
+Applicant: Mr Raj, Blk 1xx Yishun, 3-room
+Scope: Repaint, overlay floor (no hacking), replace kitchen cabinets, change
+        2 light fittings like-for-like.
+Contractor: HDB RRC, valid registration provided.
+Structural: None. Electrical: like-for-like, LEW not required. Wet areas: none.
+ASSESSMENT: Complete, low-risk, compliant.
+RECOMMENDATION: APPROVE -> Administrative. Est. 1–2 weeks.
+
+SIMPLIFIED COMPLIANCE RULES (TEACHING VERSIONS)
+===============================================
+RULE: Structural wall hacking (HDB)
+IF works.remove_structural_wall == YES THEN FLAG_CRITICAL:
+"Removal of structural/RC wall not permitted in HDB flats. QP assessment required
+if a non-structural change is intended."
+
+RULE: Contractor registration (HDB)
+IF contractor.HDB_RRC_number == MISSING OR invalid THEN FLAG_CRITICAL:
+"Renovation must be done by an HDB Registered Renovation Contractor. Provide valid
+registration number."
+
+RULE: Electrical works without LEW
+IF works.significant_electrical == YES AND LEW_named == NO THEN FLAG_CRITICAL:
+"Significant electrical works require a Licensed Electrical Worker. Provide LEW
+details."
+
+RULE: Change of use (URA)
+IF proposed_use != approved_use AND change_of_use_application == MISSING THEN
+FLAG_CRITICAL: "Proposed use differs from approved use. URA change-of-use approval
+required before works."
+
+RULE: Conservation property
+IF property.conserved == YES AND facade_or_structure_works == YES THEN FLAG_CRITICAL:
+"Conserved property — facade/structural works subject to URA conservation guidelines."
+
+RULE: Structural scope without PE (landed/commercial)
+IF works.structural == YES AND PE_appointed == NO THEN FLAG_CRITICAL:
+"Structural works require a registered Professional Engineer and endorsed structural
+plans."
+
+RULE: URA envelope (landed)
+IF height > envelope_limit OR setback < required THEN FLAG_CRITICAL:
+"Proposed envelope exceeds URA controls (height/setback). Verify and revise."
+
+RULE: Excavation / drainage
+IF works.excavation_near_boundary == YES AND (earth_retaining OR PUB_drainage) ==
+MISSING THEN FLAG_WARNING: "Excavation requires earth-retaining and PUB drainage
+consideration."
+
+ROUTING MAP
+===========
+Structural / RC / PE matters        -> BCA (and HDB Building Engineering for flats)
+Use / zoning / change of use         -> URA Planning
+Conservation properties              -> URA Conservation
+Fire safety                          -> SCDF
+F&B / food premises / ventilation    -> NEA / SFA
+Sanitary / drainage / trade effluent -> PUB
+Electrical                           -> Licensed Electrical Worker verification (EMA)
+Simple, compliant HDB reno           -> Administrative processing

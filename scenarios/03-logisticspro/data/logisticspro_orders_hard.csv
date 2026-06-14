@@ -1,0 +1,1241 @@
+order_id,planning_area,address,lat,lng,window_start,window_end,weight,volume_m3,vehicle_pref,priority
+ORD-01104,Bishan,,1.34546,103.84221,9-12,,n/a,0.008,bike
+ORD-00522,Yishun,,1,43582,103,84094,08:00,14:00,8.7,0.012,VAN,normal
+ORD-01186,Sengkang,Blk 481, Sengkang Ave 8, S615590,1,37907,103,89946,,,6,7,0.049,lorry,normal
+ORD-00848,Yishun,,1.42608,103.83076,9-12,,n/a,0.046,VAN,urgent
+ORD-00462,Bedok,Blk750Bedok,1.32126,103.93631,09:00,,n/a,0.043,bike,
+ORD-00106,Yishun,,1.42583,103.84017,morning,,9.7,0.022,van,urgent
+ORD-00482,Ang Mo Kio,,1.36745,103.84500,08:00,14:00,0,9,0.01,,normal
+ORD-00602,Tampines,,1.35594,103.94504,,18:00,8.9,0.039,VAN,
+ORD-00976,Jurong West,Jurong West Central, near the LRT,1,34186,103,71192,09:00,14:00,0.4,0.048,,
+ORD-00811,Hougang,Blk329Hougang,1.36352,103.88172,09:00,14:00,9690,0.04,VAN,high
+ORD-01124,Clementi,,1.31145,103.75984,10:00,14:00,9488,0.037,Bike,urgent
+ORD-01051,Bishan,,1.35099N,103.83095E,after 6pm,14:00,7.0,0.018,Bike,normal
+ORD-00388,Tampines,Blk 357, Tampines Ave 9, S488285,1.34992N,103.95039E,9-12,18:00,7.2lb,0.052,Bike,urgent
+ORD-00034,Sengkang,Blk 612, Sengkang Ave 1, S674542,1.39368,103.89193,,ASAP,9,4,0.011,lorry,urgent
+ORD-00147,Punggol,,1.39651,103.90475,9-12,12:00,1,2,0.011,van,
+ORD-00685,Queenstown,Queenstown Central, near the LRT,1.29151,103.77698,10:00,ASAP,3.7,0.017,bike,normal
+ORD-00075,Tampines,,1.34723N,103.95232E,after 6pm,14:00,5.9,0.007,bike,
+ORD -00743,Hougang,Hougang Central, near the LRT,1.37099,103.89531,08:00,ASAP,2.9lb,0.005,Bike,high
+ORD-00888,Clementi,Clementi Central, near the LRT,1.32347N,103.76827E,13:00,18:00,19.7lb,0.006,Bike,normal
+ORD-00097,Punggol,Blk 227, Punggol Ave 3, S632769,1.39944N,103.91126E,morning,18:00,,0.047,,normal
+ORD-00113,Hougang,Blk701Hougang,1,35497,103,88745,after 6pm,18:00,9,4,0.016,lorry,high
+ORD-00817,Queenstown,Blk 505 Queenstown St 12 #17-182,1,29751,103,79414,10:00,12:00,10.8kg,0.042,bike,normal
+ORD-00318,Bedok,Bedok Central, near the LRT,1.33261,103.93545,10:00,,3,4,0.023,lorry,urgent
+ORD-00418,Tampines,Tampines Central, near the LRT,1,33430,103,85630,,,7,4,0.015,Bike,high
+ORD-00083,Queenstown,Blk 738 Queenstown St 3 #04-017,1.29281,103.78649,morning,,13.2kg,0.04,Bike,
+ORD-01110,Punggol,Blk 348, Punggol Ave 1, S465981,1.39940N,103.90922E,,14:00,13.6lb,0.058,lorry,
+ORD-00360,Bedok,Blk172Bedok,1,33227,103,91982,after 6pm,12:00,3.1,0.041,bike,
+ORD-01077,Toa Payoh,Blk 597 Toa Payoh St 3 #18-016,1.34001,103.86161,09:00,ASAP,n/a,0.009,bike,high
+ORD-01088,Queenstown,Blk267Queenstown,1,29416,103,78280,13:00,,5,0,0.039,,normal
+ORD-01074,Queenstown,Blk199Queenstown,1.28484,103.77740,10:00,ASAP,3.3kg,0.046,VAN,urgent
+ORD-00251,Pasir Ris,,1.37863,103.94941,,14:00,12.5lb,0.045,VAN,normal
+ORD-00952,Ang Mo Kio,,1.36287N,103.84572E,10:00,14:00,4.1,0.039,van,normal
+ORD-00397,Punggol,Blk878Punggol,1.40830,103.91451,08:00,ASAP,9.5,0.042,VAN,normal
+ORD-00344,Yishun,Blk 404 Yishun St 9 #09-082,1.42254,103.83870,morning,12:00,8820,0.034,Bike,
+ORD-00655,Queenstown,Queenstown Central, near the LRT,1.29257,103.77616,13:00,18:00,12.7,0.029,,normal
+ORD-00151,Sengkang,Blk 438, Sengkang Ave 10, S818847,1.39270,103.88410,10:00,18:00,9.8,0.003,Bike,
+ORD-00674,Jurong West,Blk673Jurong West,1.33420,103.70879,13:00,18:00,10,8,0.014,VAN,
+ORD -00790,Pasir Ris,Blk 656 Pasir Ris St 6 #10-142,1.37907,103.94291,,,3.5kg,0.031,Bike,
+ORD-01155,Sengkang,,1,37900,103,89266,morning,18:00,11.8,0.025,Bike,
+ORD-00924,Queenstown,Blk 136 Queenstown St 10 #04-049,1.30264N,103.78122E,after 6pm,18:00,12.9kg,0.005,bike,urgent
+ORD-01176,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37503,103.84727,13:00,14:00,7.4kg,0.026,lorry,high
+ORD-00274,Pasir Ris,,103.95489,1.36281,10:00,ASAP,3316,0.008,van,
+ORD-01146,Bedok,,1.32028,103.92617,10:00,,16.3lb,0.04,VAN,urgent
+ORD-00380,Tampines,,1,34695,103,94971,,,8.1lb,0.018,lorry,urgent
+ORD-00615,Punggol,Punggol Central, near the LRT,1.39494,103.90663,after 6pm,18:00,5.8,0.016,lorry,
+ORD-00112,Clementi,,1.30765,103.76765,morning,18:00,4.6,0.037,Bike,
+ORD-00283,Sengkang,Sengkang Central, near the LRT,1.38631,103.89582,08:00,ASAP,5,9,0.022,VAN,high
+ORD-00293,Pasir Ris,Blk 364 Pasir Ris St 6 #08-162,103.95418,1.36361,13:00,12:00,5.5,0.014,VAN,normal
+ORD-00623,Pasir Ris,,1.36427,103.95540,09:00,,8.6kg,0.012,,high
+ORD-01135,Jurong West,Blk 710 Jurong West St 12 #16-162,1,33382,103,69968,9-12,12:00,5.4,0.033,lorry,urgent
+ORD-00746,Tampines,Blk 267, Tampines Ave 1, S696693,1.35848,103.94004,9-12,18:00,4.6kg,0.004,Bike,normal
+ORD-00966,Queenstown,Blk 872 Queenstown St 12 #16-079,1.30362,103.79019,,14:00,0,8,0.007,bike,normal
+ORD-00426,Yishun,Blk559Yishun,1,43121,103,84117,after 6pm,12:00,10.4kg,0.005,Bike,high
+ORD-00496,Toa Payoh,Toa Payoh Central, near the LRT,1.33539,103.86198,13:00,18:00,5.6kg,0.034,Bike,
+ORD-01002,Bishan,Bishan Central, near the LRT,1.35117,103.83802,,,8.4kg,0.036,VAN,normal
+ORD-00876,Toa Payoh,Blk673Toa Payoh,1,32946,103,84743,after 6pm,14:00,,0.031,bike,urgent
+ORD-00566,Toa Payoh,,1.32783N,103.85047E,13:00,14:00,25.6lb,0.059,VAN,urgent
+ORD-01081,Woodlands,Blk108Woodlands,1.43401,103.77961,morning,,10.7,0.036,Bike,
+ORD-00510,Queenstown,Blk254Queenstown,1.29467,103.78770,,12:00,1.9,0.006,van,urgent
+ORD-00043,Bedok,Blk812Bedok,1.33328,103.93008,10:00,14:00,12.2kg,0.049,bike,normal
+ORD-00531 ,Bishan,Blk667Bishan,1.36137,103.82956,after 6pm,18:00,3,1,0.029,lorry,high
+ORD-00050,Woodlands,Blk 567, Woodlands Ave 5, S748057,103.78894,1.43263,morning,18:00,8.9kg,0.031,bike,high
+ORD-00269,Bedok,Blk 616, Bedok Ave 9, S800246,1.32,103.93,13:00,ASAP,2.5,0.039,Bike,
+ORD-00609,Hougang,,1,37117,103,89573,9-12,14:00,0.4,0.003,VAN,
+ORD-00695,Pasir Ris,Blk154Pasir Ris,1.38,103.94,9-12,ASAP,8.8kg,0.048,Bike,
+ORD-01052,Hougang,Blk 653, Hougang Ave 1, S633710,1.35555,103.88350,,,10.6kg,0.044,,
+ORD-01068,Hougang,Hougang Central, near the LRT,1.36004,103.89286,9-12,14:00,2636,0.006,bike,
+ORD-00440,Queenstown,Blk 474, Queenstown Ave 10, S666165,1.29479,103.78752,,18:00,22.0lb,0.059,Bike,urgent
+ORD-01142,Tampines,,1.35382N,103.94828E,10:00,ASAP,7.6kg,0.015,VAN,urgent
+ORD-00905,Bedok,,1.32248,103.92694,13:00,,12.3,0.042,VAN,normal
+ORD-01159,Jurong West,Jurong West Central, near the LRT,1.34828,103.70721,morning,,5,7,0.049,VAN,
+ORD-01199,Queenstown,Blk364Queenstown,1.28520,103.79594,10:00,,5.8lb,0.022,Bike,high
+ORD-00309,Punggol,Blk 856 Punggol St 3 #06-046,1.39266,103.91356,13:00,18:00,4.0kg,0.035,van,
+ORD-00837,Bedok,Blk 421 Bedok St 3 #04-089,1.32921,103.92179,morning,ASAP,5.3,0.015,,urgent
+ORD-00501,Jurong West,Blk660Jurong West,1.33569,103.70258,morning,18:00,7,4,0.005,,
+ORD-00020,Hougang,Blk 811 Hougang St 1 #13-190,1.35954,103.88467,08:00,18:00,2.5,0.044,Bike,
+ORD-00639,Queenstown,Blk 722 Queenstown St 1 #19-150,1.29360,103.78024,after 6pm,,2093,0.015,lorry,normal
+ORD-00612,Queenstown,Queenstown Central, near the LRT,1.28897,103.77996,13:00,,10.1,0.056,bike,high
+ORD-00618,Ang Mo Kio,Blk 453 Ang Mo Kio St 10 #03-109,1.36203,103.83989,08:00,18:00,4479,0.016,lorry,normal
+ORD-00943 ,Pasir Ris,Pasir Ris Central, near the LRT,1.37271,103.94709,morning,ASAP,10.8,0.059,,
+ORD-00994,Sengkang,Blk 180 Sengkang St 9 #18-046,1.37901N,103.89379E,9-12,ASAP,0.7lb,0.041,VAN,normal
+ORD-00035,Hougang,,1.36031,103.87876,09:00,14:00,3.1,0.007,bike,normal
+ORD-00885,Queenstown,Blk 898, Queenstown Ave 1, S500309,1.30184,103.78015,09:00,,6.3,0.032,Bike,
+ORD-00304,Jurong West,Blk583Jurong West,1.32360N,103.92730E,after 6pm,,11.2,0.048,bike,urgent
+ORD-00428,Bishan,Blk 330 Bishan St 9 #08-140,1,35892,103,83760,9-12,18:00,4.2kg,0.012,van,high
+ORD-00529,Hougang,Blk 712 Hougang St 7 #17-136,1.36126,103.87946,morning,18:00,9.9,0.032,lorry,
+ORD-00788,Ang Mo Kio,Blk 747, Ang Mo Kio Ave 8, S548344,1.37624N,103.84377E,13:00,14:00,2.5,0.015,Bike,normal
+ORD-00168,Queenstown,Blk 593, Queenstown Ave 9, S464455,1.30213,103.77624,,,13.6,0.007,lorry,normal
+ORD-00997,Jurong West,Jurong West Central, near the LRT,1,34358,103,69966,,,5.2lb,0.053,lorry,
+ORD-00818,Bedok,Blk 398 Bedok St 12 #14-146,1,33261,103,91972,,18:00,8.1,0.016,,
+ORD-00940,Ang Mo Kio,,1.36441,103.85151,,,n/a,0.051,bike,
+ORD-00004,Sengkang,,1.37811,103.88442,morning,14:00,16.7lb,0.057,Bike,normal
+ORD-00608,Hougang,Blk 552, Hougang Ave 5, S651752,1.36814,103.89610,morning,,11.0,0.005,bike,
+ORD-00573,Clementi,Blk 334, Clementi Ave 2, S551963,1.31942,103.77051,morning,,13.2,0.02,VAN,high
+ORD-00007,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.33430,103.85630,,ASAP,7.9kg,0.021,van,high
+ORD-01147,Bishan,Blk828Bishan,1.34560,103.82642,9-12,12:00,11.7,0.041,lorry,
+ORD-00178,Bedok,Blk290Bedok,1.32239,103.92949,10:00,,12.1,0.016,VAN,high
+ORD-00754,Punggol,Blk 668 Punggol St 10 #05-055,1.39183,103.90817,09:00,,7.6kg,0.042,Bike,
+ORD-00790,Pasir Ris,Blk 656 Pasir Ris St 6 #10-142,1.37907,103.94291,,,17.0lb,0.031,Bike,
+ORD-00228,Bishan,Bishan Central, near the LRT,1,34392,103,82887,after 6pm,18:00,10.0kg,0.007,Bike,high
+ORD-00187,Bishan,Blk249Bishan,1.34619,103.83475,09:00,14:00,3.9,0.049,bike,
+ORD-00047,Punggol,Blk 643 Punggol St 7 #04-181,1,40836,103,91233,10:00,14:00,3338,0.005,lorry,high
+ORD-00052,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37757,103.85134,,18:00,10208,0.013,lorry,
+ORD-00509,Bishan,Blk 720 Bishan St 11 #15-014,1.35965N,103.84496E,10:00,18:00,,0.032,VAN,urgent
+ORD-00600,Queenstown,Blk526Queenstown,1.33430,103.85630,13:00,14:00,10.5kg,0.047,VAN,
+ORD-00881,Toa Payoh,Blk 446 Toa Payoh St 10 #08-107,103.86298,1.32814,08:00,12:00,1.2,0.06,lorry,high
+ORD-00995,Hougang,,1.36637,103.88794,10:00,,10.3,0.022,bike,
+ORD-00279,Pasir Ris,Blk 308, Pasir Ris Ave 1, S539870,1.37816N,103.94159E,morning,18:00,5.1,0.033,,
+ORD-01130,Queenstown,Blk 351 Queenstown St 3 #11-114,1.29965,103.79486,10:00,14:00,,0.052,,high
+ORD-00928,Sengkang,Sengkang Central, near the LRT,103,89613,1,39520,after 6pm,,10.7kg,0.059,,
+ORD-01109,Yishun,,1.43,103.84,,,11289,0.022,lorry,
+ORD-00706,Queenstown,Queenstown Central, near the LRT,1.29210,103.78055,09:00,14:00,5654,0.037,Bike,urgent
+ORD-00089,Tampines,Blk787Tampines,1,34676,103,93685,13:00,12:00,11,7,0.059,van,
+ORD-00136,Queenstown,Blk 598, Queenstown Ave 5, S692501,1.30390,103.78302,08:00,,5.2lb,0.016,lorry,urgent
+ORD-00207,Ang Mo Kio,,1.37205,103.85382,9-12,14:00,26.3lb,0.03,van,normal
+ORD-01049,Sengkang,Blk 173 Sengkang St 10 #17-175,1.39116N,103.89010E,,,17.8lb,0.026,,normal
+ORD-00951,Toa Payoh,Blk757Toa Payoh,1.33162,103.85934,after 6pm,,8.8,0.031,VAN,
+ORD-01061,Punggol,Blk 326 Punggol St 5 #16-161,1,40352,103,89937,after 6pm,,13369,0.054,VAN,high
+ORD-00597,Jurong West,Jurong West Central, near the LRT,1.33262N,103.70180E,,18:00,6.7,0.013,,
+ORD-00543,Queenstown,Blk 692 Queenstown St 9 #10-070,1.29587N,103.79250E,10:00,,13.0kg,0.051,VAN,
+ORD-00145,Hougang,Blk165Hougang,1.35176,103.88137,9-12,14:00,7,7,0.057,Bike,
+ORD-00920,Jurong West,Blk 317 Jurong West St 11 #09-134,1.33665N,103.70545E,9-12,,n/a,0.006,bike,urgent
+ORD-00649,Clementi,Blk 743, Clementi Ave 3, S512765,1.31397,103.77481,morning,18:00,844,0.028,lorry,normal
+ORD-01122,Punggol,Blk 520 Punggol St 9 #09-098,1.31620,103.76490,,12:00,6.9,0.017,bike,normal
+ORD-00019,Ang Mo Kio,Blk736Ang Mo Kio,1.37450,103.85026,morning,18:00,2.6,0.047,lorry,
+ORD-00903,Sengkang,,1.38,103.88,,12:00,4552,0.042,VAN,urgent
+ORD-00694,Bedok,Blk 126 Bedok St 1 #08-109,1.29420,103.78610,09:00,12:00,5.3kg,0.036,VAN,
+ORD-00442 ,Woodlands,,1,36910,103,84540,9-12,14:00,11249,0.053,van,normal
+ORD-00396,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37826N,103.84730E,08:00,12:00,5166,0.023,VAN,urgent
+ORD-00056,Queenstown,,1,29748,103,78403,10:00,12:00,7840,0.045,bike,high
+ORD-00879,Sengkang,,1.39457,103.89680,,,13,5,0.052,VAN,
+ORD-01096,Queenstown,Blk 345 Queenstown St 12 #02-013,1.28476,103.79403,10:00,,4.5lb,0.051,bike,
+ORD-00473,Pasir Ris,Blk 274 Pasir Ris St 10 #05-099,1.33430,103.85630,morning,ASAP,0,6,0.022,lorry,
+ORD-00306,Ang Mo Kio,,1.37,103.85,09:00,14:00,2.9,0.021,lorry,urgent
+ORD-00144,Pasir Ris,Blk 475, Pasir Ris Ave 9, S720564,1.36955,103.94939,09:00,ASAP,8605,0.01,van,normal
+ORD-00301,Queenstown,,1.29396,103.78856,,18:00,8.6kg,0.047,VAN,urgent
+ORD-00297,Tampines,,1.35053,103.95251,08:00,12:00,,0.019,Bike,
+ORD-00347 ,Punggol,Blk 476 Punggol St 5 #06-190,1,39221,103,90467,13:00,,18.9lb,0.026,lorry,,EXTRA_JUNK
+ORD-00642,Clementi,Blk 413 Clementi St 12 #15-134,1.32108N,103.77355E,08:00,12:00,4.8,0.05,VAN,urgent
+ORD-00176,Yishun,,1.42747,103.83612,13:00,,3.5kg,0.017,Bike,
+ORD-00714,Bishan,Blk 366, Bishan Ave 9, S675107,1.35717,103.82675,9-12,18:00,5.4lb,0.012,van,
+ORD-00548,Bedok,Bedok Central, near the LRT,1.31444,103.93679,,18:00,10,0,0.037,Bike,high
+ORD-00531,Bishan,Blk667Bishan,1.36137,103.82956,after 6pm,18:00,1.2kg,0.029,lorry,high
+ORD-00222,Bedok,,1.32,103.92,13:00,14:00,7284,0.017,lorry,normal
+ORD-00604,Toa Payoh,Blk 608, Toa Payoh Ave 3, S739745,1.33550,103.84823,9-12,12:00,19.1lb,0.005,van,high
+ORD-01170,Yishun,Blk212Yishun,1.43589,103.84282,10:00,ASAP,2.0,0.003,bike,
+ORD-00542,Sengkang,Blk 755 Sengkang St 5 #17-125,103.88378,1.39113,morning,ASAP,,0.035,Bike,normal
+ORD-00954,Jurong West,Jurong West Central, near the LRT,1.34436,103.71737,morning,ASAP,n/a,0.022,bike,
+ORD-00821,Queenstown,Blk805Queenstown,1.29889,103.78394,after 6pm,18:00,9.9,0.021,bike,urgent
+ORD-00860,Clementi,Blk323Clementi,1,31646,103,75676,morning,12:00,12,2,0.052,VAN,urgent
+ORD-01075,Queenstown,Blk 317 Queenstown St 2 #14-192,1.29214N,103.78004E,,,,0.019,lorry,
+ORD-00918,Woodlands,Blk 317, Woodlands Ave 4, S816284,1.44733,103.77928,08:00,12:00,11980,0.037,,
+ORD-00682,Hougang,Hougang Central, near the LRT,1.35674,103.87775,10:00,14:00,13.2kg,0.035,VAN,
+ORD-00095,Punggol,Blk 711, Punggol Ave 10, S564615,103.91184N,1.40198E,morning,,1,7,0.055,Bike,normal
+ORD-00507,Toa Payoh,Blk 226 Toa Payoh St 11 #06-142,1.32775,103.85463,10:00,,12555,0.019,van,high
+ORD-00039,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.35986,103.84432,morning,,6.0,0.042,van,normal
+ORD-00753,Hougang,Blk673Hougang,1.36745N,103.89320E,,18:00,3.9lb,0.028,VAN,normal
+ORD-00676,Sengkang,Blk 871, Sengkang Ave 4, S737352,1.38676,103.89937,,,9.5,0.03,van,
+ORD-01016,Punggol,,1.39751N,103.89766E,08:00,,8,4,0.008,bike,
+ORD-00400,Pasir Ris,Blk 336, Pasir Ris Ave 8, S533496,1.38139,103.95087,morning,14:00,13.1,0.034,VAN,
+ORD-00873,Pasir Ris,Blk695Pasir Ris,1.37008,103.95634,13:00,12:00,0.9kg,0.026,Bike,normal
+ORD-00179,Bishan,,1.35,103.83,08:00,12:00,4,2,0.027,van,
+ORD-00273,Pasir Ris,Blk 819 Pasir Ris St 11 #09-154,1.37861,103.94305,morning,,n/a,0.008,lorry,
+ORD-00593,Clementi,Clementi Central, near the LRT,1.31365,103.77164,,,0.9lb,0.038,VAN,
+ORD-00431,Queenstown,Blk 840 Queenstown St 6 #04-116,1.28483N,103.77722E,13:00,,n/a,0.035,bike,high
+ORD-00500,Punggol,Blk327Punggol,1.39271,103.91003,10:00,14:00,13.6,0.051,VAN,
+ORD-00199,Woodlands,Blk563Woodlands,1.44071N,103.77973E,10:00,,11,5,0.042,Bike,
+ORD-00875,Sengkang,,1.39353,103.89967,10:00,12:00,8777,0.003,lorry,normal
+ORD-00079,Ang Mo Kio,Blk453Ang Mo Kio,1,36286,103,84920,09:00,18:00,26.4lb,0.048,VAN,
+ORD-00398,Woodlands,Blk 791 Woodlands St 6 #20-138,1.43157,103.78146,08:00,,5,4,0.02,bike,urgent
+ORD-00159,Queenstown,Blk789Queenstown,1,28445,103,78836,13:00,ASAP,,0.005,,high
+ORD-00646,Pasir Ris,Pasir Ris Central, near the LRT,1,31620,103,76490,9-12,18:00,2.4,0.017,van,normal
+ORD-00152,Bedok,,1.43820,103.78900,09:00,,5.8,0.057,bike,normal
+ORD-00665,Clementi,Blk349Clementi,1.31388N,103.76961E,after 6pm,18:00,25.7lb,0.022,Bike,
+ORD-00401,Bedok,Blk 798, Bedok Ave 7, S784064,1.32562,103.92067,morning,,6,9,0.058,lorry,
+ORD-00892,Yishun,Blk 531 Yishun St 5 #16-044,1,43386,103,84169,9-12,ASAP,4.4,0.026,bike,high
+ORD-00950,Bedok,Blk 114 Bedok St 11 #04-185,1.32088,103.93566,,ASAP,8069,0.029,VAN,high
+ORD-00693,Jurong West,Blk 159, Jurong West Ave 1, S692873,1.34811,103.69950,09:00,18:00,,0.027,Bike,
+ORD-01145,Bishan,Bishan Central, near the LRT,1.35284N,103.83272E,10:00,12:00,,0.033,van,high
+ORD-00776,Hougang,Blk 870 Hougang St 12 #06-060,1.36618N,103.88087E,10:00,ASAP,1.2,0.029,bike,normal
+ORD-01187,Clementi,Blk 664, Clementi Ave 6, S704584,103.76197,1.31395,,,,0.008,,
+ORD-00017,Punggol,Punggol Central, near the LRT,1.39,103.90,13:00,ASAP,4.2,0.046,VAN,
+ORD-00904,Punggol,,1.39174,103.90211,9-12,14:00,15.8lb,0.008,Bike,
+ORD-00281,Bedok,,1.32163,103.91790,13:00,,18.1lb,0.055,Bike,
+ORD-00153,Ang Mo Kio,Blk632Ang Mo Kio,1,35918,103,83918,09:00,,10,5,0.009,VAN,
+ORD-00024,Toa Payoh,,1,33185,103,85686,13:00,14:00,,0.049,,
+ORD-00807,Jurong West,Blk 422, Jurong West Ave 9, S766549,1.35,103.72,09:00,ASAP,11.9lb,0.021,,
+ORD-00109,Hougang,Blk643Hougang,1.36928,103.87730,09:00,,13,6,0.039,lorry,
+ORD-00028,Sengkang,,1,38229,103,88575,10:00,ASAP,5,2,0.056,van,
+ORD -00178,Bedok,Blk290Bedok,1.32239,103.92949,10:00,,7.8,0.016,VAN,high
+ORD-00101,Tampines,Tampines Central, near the LRT,1.35808,103.94197,,18:00,2339,0.058,,high
+ORD-00160,Tampines,Tampines Central, near the LRT,1.35068,103.94319,08:00,,5,8,0.04,Bike,normal
+ORD-00115,Queenstown,Blk836Queenstown,1,29075,103,77699,9-12,,12.2kg,0.023,,normal
+ORD-00939,Tampines,Blk 386 Tampines St 10 #12-127,1.35859,103.94866,,ASAP,0.5,0.023,Bike,normal
+ORD-00829,Ang Mo Kio,Blk 165, Ang Mo Kio Ave 4, S722724,1.37309,103.85033,,,10.8kg,0.01,Bike,high
+ORD-00751,Queenstown,,1.29749,103.78356,09:00,,24.4lb,0.032,van,urgent
+ORD-00967,Pasir Ris,Pasir Ris Central, near the LRT,1,37146,103,94771,,18:00,2.7,0.013,Bike,
+ORD-00880,Woodlands,Blk 760 Woodlands St 4 #13-182,1.43969,103.78780,09:00,12:00,13677,0.044,lorry,high
+ORD-01024,Ang Mo Kio,,1.36547,103.83602,morning,12:00,27.8lb,0.011,Bike,
+ORD-00478,Yishun,Yishun Central, near the LRT,1,42085,103,82930,,,5.5kg,0.028,bike,high
+ORD-01115,Hougang,Blk 842, Hougang Ave 1, S775341,1.36664,103.88925,9-12,12:00,18.3lb,0.015,VAN,urgent
+ORD-00968,Hougang,,1.36468,103.88688,08:00,14:00,9.3,0.03,van,normal
+ORD-00060,Sengkang,,1.37967,103.88620,10:00,18:00,7,6,0.022,bike,
+ORD-00247,Punggol,Punggol Central, near the LRT,1,39023,103,90240,9-12,12:00,5.5,0.017,Bike,high
+ORD-01041,Bedok,Blk 283, Bedok Ave 2, S478602,1,32449,103,93504,09:00,18:00,10.3lb,0.025,,
+ORD-00820,Jurong West,,1.34993,103.70876,after 6pm,,0.8,0.019,Bike,urgent
+ORD-00381,Sengkang,Blk 794, Sengkang Ave 1, S730624,1.39494,103.89924,9-12,ASAP,0.8kg,0.034,van,high
+ORD-01026,Toa Payoh,Blk608Toa Payoh,1.33966N,103.86341E,,18:00,5.2,0.043,,urgent
+ORD-00284,Jurong West,Jurong West Central, near the LRT,1,33807,103,71625,,,10.9,0.045,lorry,high
+ORD-00738,Ang Mo Kio,Blk 114 Ang Mo Kio St 2 #04-155,1,36468,103,84732,08:00,,4146,0.034,VAN,
+ORD-00032,Jurong West,Blk 489, Jurong West Ave 5, S636123,103.71724,1.34624,10:00,14:00,9087,0.052,Bike,normal
+ORD-00216,Bishan,Blk 514 Bishan St 8 #08-168,1.34932,103.84295,9-12,,12.2kg,0.006,VAN
+ORD-00412,Hougang,Blk 635, Hougang Ave 9, S718648,1,35524,103,87731,09:00,,9.5kg,0.006,,
+ORD-01119,Sengkang,Blk337Sengkang,1.40,103.89,10:00,ASAP,3.1,0.012,VAN,normal
+ORD-00371,Hougang,Blk 235 Hougang St 4 #19-177,1,36376,103,87824,,14:00,7.1,0.049,Bike,
+ORD-00978,Woodlands,,1.33430,103.85630,09:00,18:00,4.9kg,0.014,van,
+ORD-00448,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36261,103.84229,morning,12:00,,0.026,van,
+ORD-00248,Sengkang,,1,29420,103,78610,9-12,14:00,26.1lb,0.056,VAN,normal
+ORD-00902,Tampines,Blk826Tampines,1.36090,103.94431,,,4.8,0.045,Bike,
+ORD-00459,Tampines,,1,36240,103,94465,9-12,14:00,n/a,0.057,Bike,normal
+ORD-00493,Queenstown,Blk705Queenstown,1.28520,103.77914,08:00,,13.3,0.035,Bike,
+ORD-00317,Bishan,Blk 411 Bishan St 5 #13-197,1.36076N,103.84151E,08:00,,7.8lb,0.039,Bike,high
+ORD-00748,Bishan,Blk 758 Bishan St 1 #16-026,1.35187N,103.84364E,09:00,ASAP,3100,0.006,lorry,
+ORD-00393,Punggol,Blk220Punggol,1.39,103.91,08:00,14:00,3,9,0.015,bike,urgent
+ORD-01139,Tampines,Blk 399, Tampines Ave 9, S676776,103.94601,1.34841,13:00,12:00,8.5,0.038,Bike,normal
+ORD-00798,Yishun,Blk 635 Yishun St 11 #20-046,1.42271,103.84525,13:00,,7,2,0.016,lorry,
+ORD-00565,Woodlands,Blk764Woodlands,1,43036,103,78055,13:00,,3.7,0.051,lorry,high
+ORD-00091,Pasir Ris,Pasir Ris Central, near the LRT,1.37187,103.94564,08:00,12:00,12327,0.038,van,
+ORD-01062,Hougang,Blk 722 Hougang St 10 #19-166,1,35613,103,89148,08:00,12:00,4.5,0.006,lorry,
+ORD-00445,Queenstown,Queenstown Central, near the LRT,1.29681N,103.78165E,10:00,18:00,8.7kg,0.013,van,normal
+ORD-00027,Clementi,Clementi Central, near the LRT,1,31460,103,76367,after 6pm,,13.6,0.048,bike,
+ORD-00974,Tampines,Blk806Tampines,1.34605,103.94043,,,10.4,0.021,lorry,
+ORD-00320,Ang Mo Kio,Blk 318, Ang Mo Kio Ave 9, S825463,1.36245,103.83554,10:00,18:00,,0.058,van,
+ORD-00322,Ang Mo Kio,Blk 629, Ang Mo Kio Ave 1, S470968,1.36387,103.84925,morning,ASAP,,0.017,,
+ORD-01136,Sengkang,Blk390Sengkang,1.38093,103.89406,9-12,12:00,13.5,0.01,,urgent
+ORD-00772 ,Jurong West,Blk 310, Jurong West Ave 4, S552033,1.34594,103.70401,13:00,ASAP,4.9,0.004,bike,urgent
+ORD-01188,Yishun,Blk789Yishun,1,43949,103,83242,13:00,18:00,6.9lb,0.054,,
+ORD-01089,Pasir Ris,,1.38174,103.95191,after 6pm,18:00,4,8,0.028,Bike,
+ORD-00204,Tampines,,1.35004,103.93617,09:00,18:00,n/a,0.034,Bike,normal
+ORD-00867,Yishun,Yishun Central, near the LRT,1.43,103.84,,14:00,5977,0.054,VAN,normal
+ORD-00895,Sengkang,Blk 552, Sengkang Ave 1, S683388,1.39531,103.90071,morning,18:00,,0.032,Bike,
+ORD-00723,Bedok,Blk507Bedok,1.32005,103.92261,08:00,12:00,3.4,0.038,lorry,high
+ORD-00725,Clementi,,1.31932,103.76075,10:00,18:00,12.4,0.045,lorry,
+ORD-00513,Toa Payoh,Toa Payoh Central, near the LRT,1.33480,103.85157,9-12,14:00,14,0,0.004,,high
+ORD-00810,Tampines,Tampines Central, near the LRT,1.35252,103.94301,after 6pm,18:00,5264,0.006,van,
+ORD-00029,Sengkang,Blk 249 Sengkang St 7 #18-133,1.38871,103.88886,09:00,18:00,13.9,0.046,bike,high
+ORD-01015,Jurong West,Blk 554, Jurong West Ave 9, S753906,1.33260,103.70794,after 6pm,,9,8,0.007,lorry,high
+ORD-00709,Toa Payoh,Blk553Toa Payoh,1.32842,103.86507,,ASAP,8.2,0.009,van,
+ORD-00675,Yishun,,1.42124N,103.83608E,after 6pm,14:00,13755,0.002,VAN,
+ORD-00134,Punggol,,1.40315N,103.90391E,08:00,ASAP,24.0lb,0.044,bike,
+ORD-01076,Ang Mo Kio,,1.37274,103.83783,10:00,,2,8,0.018,,high
+ORD-00460,Punggol,Blk 354 Punggol St 5 #14-149,1.40049,103.89896,,14:00,7.8kg,0.028,lorry,
+ORD-00901,Jurong West,Blk 717 Jurong West St 5 #12-098,1.34551,103.71274,08:00,14:00,10182,0.036,lorry,high
+ORD-00667,Jurong West,Blk776Jurong West,1.33653,103.71106,09:00,ASAP,4,6,0.033,van,
+ORD-00256,Bishan,,1.34301,103.83677,,,2.2,0.039,VAN,
+ORD-01151,Tampines,Blk415Tampines,1.34765,103.95415,,,5.6kg,0.023,bike,
+ORD-00570,Punggol,Blk879Punggol,1.39386,103.89752,13:00,14:00,10.0kg,0.058,,
+ORD-00955,Bedok,,1.31870N,103.93501E,13:00,18:00,,0.025,lorry,high
+ORD-00307,Jurong West,Blk 757, Jurong West Ave 6, S825002,1.33950,103.71095,13:00,12:00,11.3,0.043,,high
+ORD-00794,Sengkang,Blk391Sengkang,1.37823,103.88151,,14:00,10,1,0.039,,
+ORD-00632,Sengkang,Sengkang Central, near the LRT,1.38077,103.89671,08:00,12:00,,0.056,,
+ORD-00877,Toa Payoh,Toa Payoh Central, near the LRT,1.33059,103.85741,morning,18:00,10193,0.024,VAN,
+ORD-01144,Woodlands,Blk 879 Woodlands St 6 #04-077,1.31620,103.76490,,,3.5,0.039,van,high
+ORD-00724,Sengkang,Sengkang Central, near the LRT,1,39300,103,88446,,14:00,9.9,0.048,lorry,normal
+ORD-01101,Woodlands,Blk 885 Woodlands St 8 #03-163,1.43481,103.78045,10:00,ASAP,2709,0.06,Bike,
+ORD-00936,Ang Mo Kio,Blk 686, Ang Mo Kio Ave 2, S527817,1.36746,103.83788,after 6pm,18:00,2,7,0.025,van,normal
+ORD-00325,Punggol,Punggol Central, near the LRT,1.40,103.90,10:00,,6.1,0.02,VAN,urgent
+ORD-01114,Jurong West,Jurong West Central, near the LRT,1.34,103.71,08:00,,9.8,0.03,lorry,
+ORD-00278,Jurong West,Blk 125, Jurong West Ave 10, S625927,1.34192,103.70669,10:00,14:00,n/a,0.005,van,
+ORD-00063,Jurong West,Blk 832, Jurong West Ave 2, S487892,1.34703,103.71565,morning,,12.9lb,0.051,bike,
+ORD-00988,Yishun,Blk 633, Yishun Ave 10, S587466,1.42462,103.83029,13:00,,7287,0.036,Bike,normal
+ORD-00368,Pasir Ris,Blk 218, Pasir Ris Ave 5, S604785,1.36308,103.94576,08:00,,9,8,0.052,VAN,high
+ORD-00155,Bedok,Blk566Bedok,1.33319,103.93537,,14:00,4.3,0.052,lorry,high
+ORD-01190,Clementi,Blk 247, Clementi Ave 1, S602232,1.30886N,103.76255E,9-12,ASAP,7.4,0.05,Bike,urgent
+ORD-00410,Bedok,,1.33097,103.92516,10:00,,4,7,0.021,,normal,EXTRA_JUNK
+ORD-00656,Hougang,,1.35924,103.88601,morning,14:00,7.8kg,0.031,van,
+ORD-00094,Woodlands,,1,32360,103,92730,after 6pm,12:00,8.6,0.049,lorry,normal
+ORD-00442,Woodlands,,1,36910,103,84540,9-12,14:00,3396,0.053,van,normal
+ORD -00732,Bedok,,1.31712,103.92626,13:00,,13.2kg,0.04,lorry,normal
+ORD-00142,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1,36967,103,85141,08:00,,28.2lb,0.012,bike,
+ORD-00230,Queenstown,Blk663Queenstown,1,29253,103,79197,,12:00,12.2,0.051,bike,
+ORD-01014,Woodlands,Woodlands Central, near the LRT,1,44329,103,78895,,14:00,,0.05,bike,
+ORD-01046,Tampines,,1.34907,103.94200,08:00,18:00,2.0,0.043,van,normal
+ORD-00430,Bishan,Blk 179, Bishan Ave 2, S590756,1.37210,103.94740,08:00,14:00,13102,0.048,Bike,normal
+ORD-00909,Sengkang,Blk697Sengkang,1.39495,103.88283,,12:00,6,4,0.041,van,urgent
+ORD-00937,Queenstown,,1.29599,103.78079,,12:00,1,4,0.045,bike,high
+ORD-00069,Pasir Ris,Pasir Ris Central, near the LRT,1,31620,103,76490,,14:00,n/a,0.044,van,
+ORD-00359 ,Bishan,Blk 499, Bishan Ave 7, S612958,1,34424,103,83593,08:00,18:00,11.2,0.019,,urgent
+ORD-00483,Tampines,,1.36126,103.93829,after 6pm,14:00,0.8kg,0.003,VAN,high
+ORD-00264,Woodlands,Blk292Woodlands,1.39840,103.90720,9-12,,0.4kg,0.006,van,urgent
+ORD-00830,Yishun,Yishun Central, near the LRT,1.43958N,103.83645E,morning,,9.3kg,0.059,VAN,urgent
+ORD-00342,Woodlands,Blk 392, Woodlands Ave 6, S518494,1.43809,103.78290,09:00,14:00,12284,0.042,bike,high
+ORD-00555,Sengkang,Blk262Sengkang,1.40,103.88,9-12,,9040,0.021,Bike,
+ORD-00758,Toa Payoh,,1.33733N,103.84958E,morning,12:00,1.2,0.046,van,
+ORD-00211,Clementi,Blk112Clementi,1,30721,103,76262,13:00,12:00,8.3kg,0.041,VAN,normal
+ORD-00181,Bedok,Bedok Central, near the LRT,1,31845,103,92629,13:00,,3.0,0.045,lorry,urgent
+ORD-00802,Pasir Ris,,1.37395N,103.94194E,09:00,,12.4kg,0.053,van,normal
+ORD-00467,Bishan,Blk446Bishan,1.36055,103.82570,,12:00,5.8,0.041,,
+ORD-00610,Sengkang,Blk 183, Sengkang Ave 8, S683531,1.38354,103.90026,9-12,,2.6,0.023,,
+ORD-00862,Yishun,Blk 379, Yishun Ave 7, S588183,1.43626,103.82964,after 6pm,,4.8lb,0.015,,normal
+ORD-00732,Bedok,,1.31712,103.92626,13:00,,3.8kg,0.04,lorry,normal
+ORD-00869,Clementi,Blk876Clementi,1.32309,103.76403,9-12,ASAP,2.7lb,0.044,lorry,normal
+ORD-00068,Toa Payoh,,1.34380,103.86077,09:00,14:00,n/a,0.053,lorry,urgent
+ORD-00645,Woodlands,Woodlands Central, near the LRT,1.44714N,103.78476E,13:00,,8,9,0.035,bike,
+ORD-00526,Woodlands,Woodlands Central, near the LRT,1.44369,103.79713,10:00,12:00,2.8,0.021,,normal
+ORD-00897,Woodlands,Blk 771 Woodlands St 5 #14-173,1,43524,103,79741,13:00,ASAP,7,4,0.06,bike,normal
+ORD-01108,Toa Payoh,Blk 499 Toa Payoh St 8 #17-104,1.33863N,103.85970E,9-12,ASAP,1615,0.046,van,
+ORD-00908,Jurong West,,1.33185,103.71685,9-12,12:00,11.1,0.053,,
+ORD-00900,Woodlands,Blk514Woodlands,1.44,103.78,10:00,ASAP,8.3kg,0.006,lorry,high
+ORD -00258,Jurong West,Blk470Jurong West,1.33580,103.70365,09:00,18:00,7,9,0.01,Bike,
+ORD-00993,Toa Payoh,,1.33489N,103.85492E,09:00,,n/a,0.01,,high
+ORD-00363,Queenstown,Queenstown Central, near the LRT,1,29632,103,78558,,,2.9kg,0.03,lorry,urgent
+ORD-00150,Hougang,Blk 838, Hougang Ave 9, S556781,1.36227,103.88327,13:00,18:00,2.0,0.033,VAN,urgent
+ORD-00804,Hougang,Blk673Hougang,1.35790,103.88712,08:00,ASAP,8.1,0.059,Bike,
+ORD-00981,Toa Payoh,Blk333Toa Payoh,1,34342,103,85207,morning,,,0.028,van,urgent
+ORD-00628,Toa Payoh,Blk 615, Toa Payoh Ave 10, S644917,1,33340,103,85964,,18:00,6.1,0.009,van,normal
+ORD-01066,Toa Payoh,Blk 397, Toa Payoh Ave 9, S628168,1.33333,103.86066,after 6pm,ASAP,2,6,0.059,van,normal
+ORD-01067,Queenstown,Blk485Queenstown,1.29437,103.78957,9-12,ASAP,1.2,0.032,van,urgent
+ORD-01107,Sengkang,Sengkang Central, near the LRT,1.37901,103.88148,09:00,18:00,13.8kg,0.004,van,
+ORD-01128,Sengkang,,1,38569,103,89950,,,12.4kg,0.027,,normal
+ORD-00108,Clementi,Blk 792, Clementi Ave 7, S679119,103,77383,1,31451,13:00,18:00,3455,0.044,,
+ORD-01183,Woodlands,Woodlands Central, near the LRT,1.44150N,103.79306E,after 6pm,14:00,3.7kg,0.037,lorry,high
+ORD-00672,Queenstown,Blk 791, Queenstown Ave 10, S759477,1.28676,103.78742,after 6pm,,7,1,0.008,VAN,normal
+ORD-00772,Jurong West,Blk 310, Jurong West Ave 4, S552033,1.34594,103.70401,13:00,ASAP,2.4,0.004,bike,urgent
+ORD-00505,Pasir Ris,Blk 651 Pasir Ris St 4 #13-199,1.36910N,103.84540E,morning,,5.6kg,0.058,van,
+ORD-01177,Hougang,Blk 772, Hougang Ave 7, S821445,1.35281,103.89165,08:00,,9.1kg,0.059,VAN,
+ORD-00621,Ang Mo Kio,,1,36235,103,83786,9-12,ASAP,6.1,0.029,Bike,
+ORD-00780,Sengkang,,1.37950,103.89463,13:00,ASAP,4.9,0.019,,
+ORD-01148,Bishan,Bishan Central, near the LRT,1.35714,103.83828,08:00,,9.6,0.039,bike,
+ORD-00740,Ang Mo Kio,,1.37039,103.83658,08:00,,13,1,0.045,Bike,normal
+ORD-00424,Pasir Ris,Blk417Pasir Ris,1,37858,103,95254,08:00,,13.3,0.038,VAN,
+ORD-00777,Bedok,Bedok Central, near the LRT,1.32053,103.93463,,ASAP,2.9,0.025,VAN,
+ORD-00090,Sengkang,Blk431Sengkang,1.39214,103.88452,9-12,18:00,6.1,0.059,Bike,high
+ORD-00267,Yishun,,1.42289,103.82841,,12:00,0.8kg,0.032,Bike,
+ORD-00633,Bedok,Blk 819, Bedok Ave 8, S584417,1.33161,103.93388,,ASAP,3289,0.048,VAN,urgent
+ORD-00173,Yishun,Blk 511 Yishun St 3 #19-081,1.42493,103.83254,09:00,ASAP,1.0,0.057,van,
+ORD-00167,Queenstown,Blk 623 Queenstown St 5 #18-067,1.30161N,103.79096E,08:00,ASAP,10.0,0.052,bike,urgent
+ORD-00680,Hougang,Blk 594 Hougang St 4 #05-158,1.35616,103.88707,,,5.2,0.016,van,
+ORD-00045,Hougang,Blk 631, Hougang Ave 8, S492073,1.36644,103.89586,after 6pm,18:00,10.3,0.051,VAN,
+ORD-00203,Bishan,Blk 619, Bishan Ave 1, S691875,1.34786,103.83745,09:00,12:00,1,2,0.027,lorry,high
+ORD-00294,Clementi,Blk 384, Clementi Ave 4, S700260,1.32429,103.76360,morning,12:00,5,3,0.029,lorry,normal
+ORD-00752,Tampines,Blk 366 Tampines St 12 #15-057,1.35570,103.93850,morning,ASAP,11789,0.003,lorry,
+ORD-00984,Sengkang,Blk310Sengkang,1.39650,103.89673,after 6pm,ASAP,11.8,0.054,lorry,high
+ORD-00291,Punggol,Blk 437 Punggol St 10 #19-162,1.40022,103.91526,13:00,18:00,12.1,0.052,van,
+ORD-01028,Woodlands,,1.44352,103.79105,,,21.0lb,0.019,van,
+ORD-00796,Toa Payoh,Blk 651, Toa Payoh Ave 8, S718899,1.33818,103.84788,,18:00,7,3,0.029,lorry,
+ORD-00470,Punggol,,1.40515,103.90558,9-12,12:00,n/a,0.058,van,
+ORD-00450,Sengkang,,1.31620,103.76490,morning,,10.7kg,0.057,lorry,normal
+ORD-01093,Bishan,Bishan Central, near the LRT,1.35360,103.94470,,,,0.009,,normal
+ORD-01087,Punggol,,103,89880,1,39222,,12:00,3.0,0.025,van,urgent
+ORD-00385,Bishan,Blk 551 Bishan St 8 #02-140,1,34433,103,83638,09:00,18:00,3.0kg,0.056,,urgent
+ORD-00346,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1,37375,103,84972,09:00,18:00,12,2,0.044,van,
+ORD-00158,Jurong West,Blk 752 Jurong West St 3 #15-077,1.33123,103.70142,13:00,,5.1kg,0.022,lorry,
+ORD-01064,Ang Mo Kio,Blk 220 Ang Mo Kio St 5 #06-199,1.36751N,103.84895E,10:00,18:00,3613,0.051,van,
+ORD-00701,Sengkang,Sengkang Central, near the LRT,1.39,103.89,morning,14:00,12.9kg,0.004,bike,normal
+ORD-00517,Jurong West,Blk174Jurong West,1.33438,103.70167,,ASAP,7.7lb,0.008,van,urgent
+ORD-01009,Jurong West,,1.34395,103.69974,,ASAP,2.8,0.042,bike,
+ORD-00214,Ang Mo Kio,,1.37713N,103.85270E,10:00,12:00,12.6kg,0.039,bike,normal
+ORD-00391,Toa Payoh,Toa Payoh Central, near the LRT,1.33703,103.86580,08:00,ASAP,13.8,0.042,van,high
+ORD-00461,Queenstown,Queenstown Central, near the LRT,1.32360,103.92730,morning,12:00,,0.026,van,high
+ORD-00735,Yishun,Blk 431, Yishun Ave 8, S481627,1.42170,103.83814,08:00,,5.1,0.034,,
+ORD-01112,Bedok,Bedok Central, near the LRT,1.32639,103.93168,morning,12:00,7,7,0.024,lorry,high
+ORD-00405,Bishan,Blk650Bishan,1.35,103.83,,ASAP,9530,0.025,van,
+ORD-00893,Sengkang,Blk 568 Sengkang St 6 #05-156,1.37907,103.89779,13:00,12:00,5.5,0.017,VAN,high
+ORD-00338,Toa Payoh,Toa Payoh Central, near the LRT,1.34283,103.85969,morning,12:00,10.9,0.044,van,
+ORD-00959,Clementi,Blk231Clementi,1.32,103.76,,18:00,11.6,0.008,VAN,normal
+ORD-00328,Sengkang,Blk 464, Sengkang Ave 5, S610794,1.38790,103.90066,,,13,7,0.014,Bike,normal
+ORD-00015,Woodlands,Woodlands Central, near the LRT,1.43811,103.78874,,18:00,10.7,0.017,,
+ORD -01111,Sengkang,Sengkang Central, near the LRT,1.38442,103.88789,after 6pm,ASAP,1,2,0.035,VAN,normal
+ORD-00169,Hougang,Blk817Hougang,1.36617,103.88012,,14:00,609,0.01,lorry,urgent
+ORD-00351,Toa Payoh,,1.33312,103.84937,9-12,12:00,3.1kg,0.011,bike,high
+ORD-01057,Clementi,Blk 727, Clementi Ave 10, S574574,1.32050,103.76844,9-12,,11.5,0.051,,
+ORD-00486,Yishun,Blk242Yishun,1.43726N,103.84378E,after 6pm,12:00,23.1lb,0.032,,
+ORD-00884,Punggol,Blk420Punggol,1.39578,103.90422,,18:00,13.5,0.01,VAN,high
+ORD-00162,Jurong West,Blk 801 Jurong West St 7 #05-084,1.33918,103.71478,09:00,18:00,9.3,0.039,lorry,
+ORD-00350,Jurong West,Blk365Jurong West,1.33406,103.70092,13:00,ASAP,12,0,0.034,,normal
+ORD-01013,Woodlands,Woodlands Central, near the LRT,1.43449,103.78312,9-12,,4628,0.05,Bike,normal
+ORD-00578,Punggol,Blk 254 Punggol St 10 #20-198,1.39566,103.89902,after 6pm,,,0.017,lorry,
+ORD-00774,Yishun,,1.43554N,103.82658E,morning,,0.9lb,0.03,Bike,
+ORD-01200,Yishun,Blk323Yishun,1.43785,103.82756,09:00,ASAP,10.2,0.019,lorry,
+ORD-01116,Yishun,Blk492Yishun,1.42235,103.83401,10:00,,5.7kg,0.057,bike,high
+ORD-00727,Jurong West,Blk679Jurong West,1.37210,103.94740,after 6pm,ASAP,9.0kg,0.045,VAN,urgent
+ORD-00066,Sengkang,Blk 270 Sengkang St 1 #19-068,1.38415N,103.88286E,10:00,ASAP,2.4,0.016,bike,high
+ORD-00239,Pasir Ris,Blk434Pasir Ris,1,36882,103,94632,,,7.0,0.05,lorry,urgent
+ORD-00813,Tampines,Blk 124 Tampines St 8 #16-111,1,35844,103,94683,13:00,,0.9,0.013,lorry,
+ORD-00622,Bishan,Blk852Bishan,1.35375,103.83937,09:00,,12.9,0.035,lorry,high
+ORD-00265,Clementi,Blk224Clementi,1.31973,103.75687,morning,14:00,10.4lb,0.051,van,high
+ORD-00982,Hougang,Blk 452 Hougang St 11 #09-115,1.35592,103.89408,9-12,,4.8,0.016,Bike,normal
+ORD-00942,Toa Payoh,Blk353Toa Payoh,1.32757,103.85884,09:00,ASAP,9.3,0.05,VAN,normal
+ORD-00434,Clementi,Blk 790, Clementi Ave 10, S829490,1.31620N,103.76603E,09:00,,4.3,0.041,VAN,urgent
+ORD-00046,Bedok,Blk575Bedok,1,31896,103,92635,08:00,,5,3,0.039,bike,
+ORD-01012,Clementi,Clementi Central, near the LRT,1.32027,103.77106,,14:00,6,0,0.042,bike,
+ORD-00715,Hougang,Blk892Hougang,1.35158,103.88829,09:00,14:00,3.3,0.06,lorry,
+ORD-00377,Queenstown,Blk 136 Queenstown St 8 #10-195,1.30325,103.79312,,14:00,6,3,0.039,lorry,urgent
+ORD-00290,Clementi,Blk 487 Clementi St 7 #10-097,1.31643,103.77411,,14:00,8.1,0.04,van,high
+ORD-00778,Tampines,Tampines Central, near the LRT,1.36340N,103.93608E,,,11.9kg,0.05,VAN,normal
+ORD-00736,Bishan,,1.33430,103.85630,09:00,ASAP,10457,0.012,bike,urgent
+ORD-01084,Sengkang,Blk 430 Sengkang St 11 #06-183,1.39162,103.89221,9-12,,5.3,0.007,VAN,normal
+ORD-00443,Clementi,Blk 675 Clementi St 1 #05-070,1.31306,103.76583,9-12,,11.9,0.047,bike,high
+ORD-00117,Queenstown,Queenstown Central, near the LRT,103,78313,1,30104,10:00,14:00,5444,0.003,VAN,high
+ORD-00092,Sengkang,Sengkang Central, near the LRT,1.38481N,103.88140E,9-12,ASAP,28.9lb,0.022,Bike,
+ORD-00054,Clementi,Blk 633, Clementi Ave 7, S696332,1,32331,103,77412,,ASAP,10.5,0.035,lorry,
+ORD-00080,Bishan,Blk 293 Bishan St 9 #13-112,1.36196,103.83352,9-12,18:00,12.8lb,0.035,van,normal
+ORD-00991,Jurong West,Blk 400 Jurong West St 8 #16-135,1,34145,103,70129,morning,18:00,,0.022,Bike,
+ORD-00432,Tampines,,1.35147,103.94456,08:00,ASAP,1.2kg,0.057,van,normal
+ORD-01120,Sengkang,Blk 617 Sengkang St 10 #02-069,1.38804N,103.88387E,9-12,18:00,12.6lb,0.015,Bike,
+ORD-00030,Jurong West,Blk 255 Jurong West St 6 #02-188,1.34792,103.70063,,12:00,9.0,0.029,bike,normal
+ORD-00255,Yishun,Blk375Yishun,1.43604,103.84104,9-12,12:00,7,3,0.046,van,
+ORD-01063,Sengkang,Sengkang Central, near the LRT,1.38489,103.88794,,ASAP,4507,0.005,VAN,high
+ORD-00198,Jurong West,Jurong West Central, near the LRT,103.71510,1.34222,09:00,,5.4,0.018,bike,high
+ORD-00114,Ang Mo Kio,Blk 757 Ang Mo Kio St 5 #20-022,1.36135,103.84826,9-12,14:00,13.6kg,0.022,Bike,
+ORD-00001,Yishun,Yishun Central, near the LRT,1.43857,103.83618,,ASAP,4.8kg,0.017,van,high,EXTRA_JUNK
+ORD-00310,Queenstown,,103,77708,1,28744,13:00,18:00,2,7,0.03,,urgent
+ORD-00998,Toa Payoh,Blk500Toa Payoh,1.33,103.86,,ASAP,5118,0.048,,
+ORD-00518,Pasir Ris,,1.36332,103.94869,9-12,18:00,10288,0.049,lorry,
+ORD-00585,Ang Mo Kio,Blk852Ang Mo Kio,1.37,103.85,9-12,,6138,0.036,van,
+ORD-00237,Queenstown,Blk 274 Queenstown St 9 #17-051,1.29208,103.78069,9-12,,6,1,0.022,Bike,urgent
+ORD-00627,Toa Payoh,Blk 178, Toa Payoh Ave 2, S727397,1.33,103.86,10:00,12:00,7.4,0.005,van,urgent
+ORD-00957,Woodlands,Blk 881 Woodlands St 1 #08-028,1.35260,103.83520,after 6pm,ASAP,7.2lb,0.004,lorry,urgent
+ORD-00141,Hougang,Blk652Hougang,1.35161,103.88620,,12:00,4,7,0.029,VAN,high
+ORD-00673,Tampines,Blk827Tampines,1.36023N,103.94578E,09:00,ASAP,6.3,0.05,,high
+ORD-00086,Pasir Ris,Blk 442, Pasir Ris Ave 4, S690367,103.94452,1.38048,,12:00,13.9,0.022,van,
+ORD-00129,Bedok,,1.32,103.93,13:00,ASAP,7.9kg,0.054,lorry
+ORD-00093,Tampines,Blk 748, Tampines Ave 7, S746266,1.35959,103.95178,after 6pm,,12.0,0.007,van,
+ORD-01023,Jurong West,Blk 206, Jurong West Ave 10, S824107,1.34718,103.70787,08:00,14:00,4.9,0.02,van,
+ORD-00011,Tampines,Blk739Tampines,1.34892,103.94747,9-12,12:00,0.4,0.039,bike,
+ORD-00439,Hougang,Blk 554 Hougang St 11 #03-100,1,36078,103,87722,09:00,ASAP,17.6lb,0.016,van,normal
+ORD-00119,Punggol,Blk 609, Punggol Ave 6, S688179,1.40554N,103.90403E,after 6pm,,12.9,0.049,van,high
+ORD-00858,Toa Payoh,Toa Payoh Central, near the LRT,1.36910,103.84540,,18:00,26.7lb,0.024,lorry,
+ORD-00874,Jurong West,Blk 469 Jurong West St 7 #14-066,1.33521,103.71835,after 6pm,ASAP,0.7,0.005,bike,high
+ORD-01169,Bishan,,1.34361,103.83307,9-12,ASAP,,0.026,lorry,
+ORD-01001,Ang Mo Kio,Blk 798 Ang Mo Kio St 11 #18-105,1.37865,103.85302,10:00,14:00,11.3,0.006,bike,
+ORD-00376,Yishun,Blk 225, Yishun Ave 2, S687886,1.43224,103.82764,,14:00,11.5,0.06,VAN,normal
+ORD-00757,Tampines,,1.35996,103.94432,09:00,,7.6,0.056,van,normal
+ORD-00561,Queenstown,,1.30076,103.78514,morning,12:00,9.0,0.042,bike,urgent
+ORD-00058,Bishan,,1.35632,103.83740,,12:00,5,6,0.041,VAN,urgent
+ORD-00212,Toa Payoh,,1.33685,103.85326,,12:00,,0.04,lorry,
+ORD-00218,Clementi,Clementi Central, near the LRT,1.32246,103.76422,after 6pm,ASAP,11768,0.039,VAN,high
+ORD-00263,Queenstown,Blk 766, Queenstown Ave 9, S648922,103.78665,1.30277,08:00,18:00,13,4,0.03,Bike,
+ORD-00191,Bedok,Blk869Bedok,1.37210N,103.94740E,after 6pm,14:00,4.7lb,0.034,bike,high
+ORD-00252,Ang Mo Kio,Blk 109 Ang Mo Kio St 6 #13-057,1.35927,103.84487,9-12,ASAP,2593,0.02,VAN,
+ORD-00643,Woodlands,Blk 262 Woodlands St 12 #11-194,1,44669,103,79451,9-12,ASAP,6.0,0.035,VAN,high
+ORD-00537,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37910,103.85401,08:00,12:00,8.3,0.022,bike,
+ORD-00661,Ang Mo Kio,Ang Mo Kio Central, near the LRT,103.85098,1.35964,morning,18:00,n/a,0.044,Bike,urgent
+ORD-00077,Punggol,Punggol Central, near the LRT,1.39431,103.89761,morning,,18.0lb,0.04,VAN,normal
+ORD-00764,Toa Payoh,Blk 433, Toa Payoh Ave 9, S484311,1.34397,103.85652,13:00,14:00,,0.04,Bike,
+ORD-00213,Bishan,Blk440Bishan,1.36018,103.82728,morning,18:00,3.0kg,0.043,bike,high
+ORD-00100,Bedok,Blk 547, Bedok Ave 1, S609529,1.31997,103.91835,13:00,18:00,10.4,0.037,van,urgent
+ORD-01050,Yishun,Blk662Yishun,103.84140N,1.42162E,08:00,,5.1lb,0.042,lorry,urgent
+ORD-01167,Queenstown,Blk 282, Queenstown Ave 1, S674016,1.28448,103.79498,9-12,18:00,10891,0.017,,normal
+ORD-00362,Sengkang,Sengkang Central, near the LRT,1.38255,103.89812,10:00,18:00,12891,0.016,bike,normal
+ORD-00815,Woodlands,,1.44101N,103.78519E,09:00,18:00,,0.007,Bike,normal
+ORD-00383,Tampines,,1.35868,103.94495,,14:00,,0.021,lorry,normal
+ORD-00894,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36268N,103.85272E,after 6pm,14:00,2,4,0.031,bike,high
+ORD-00111,Bishan,Blk 807 Bishan St 5 #03-033,1.34320N,103.83145E,,14:00,3.8,0.003,,high
+ORD-00189,Sengkang,Sengkang Central, near the LRT,1,36910,103,84540,13:00,ASAP,9.5kg,0.009,lorry,urgent
+ORD-00882,Tampines,Blk 398, Tampines Ave 8, S606037,1.35762,103.94688,08:00,18:00,13.4,0.041,,
+ORD-00859,Hougang,,1.36151,103.87673,13:00,12:00,2036,0.007,lorry,urgent
+ORD-00702 ,Clementi,Clementi Central, near the LRT,1.32466,103.75607,,,11.4,0.009,,
+ORD-00399,Hougang,,1.37030,103.88510,09:00,14:00,6.5,0.042,lorry,high
+ORD-00836,Ang Mo Kio,,1.36629,103.83700,after 6pm,ASAP,9.8,0.004,Bike,urgent
+ORD-00044,Tampines,Blk 719, Tampines Ave 3, S628081,1.35317,103.95358,10:00,18:00,n/a,0.034,van,
+ORD-01090,Woodlands,Blk105Woodlands,1.43504,103.79054,morning,12:00,374,0.03,bike,normal
+ORD-00502,Clementi,Clementi Central, near the LRT,1,36910,103,84540,08:00,14:00,6.8,0.035,bike,high
+ORD-00852,Queenstown,Queenstown Central, near the LRT,1.29042,103.79259,09:00,,,0.009,VAN,
+ORD-01157,Tampines,Blk148Tampines,1.35536,103.95140,,18:00,10766,0.034,van,urgent
+ORD-00540,Yishun,Blk 824, Yishun Ave 9, S603908,1.43695,103.83842,09:00,14:00,10.3,0.009,VAN,
+ORD-00617,Clementi,Clementi Central, near the LRT,1.32125,103.76665,10:00,12:00,2.5,0.035,van,urgent
+ORD-00465,Woodlands,,1.43517,103.79438,09:00,,,0.038,bike,normal
+ORD-00053,Woodlands,,1.42916,103.79896,08:00,14:00,10.2kg,0.003,VAN,normal
+ORD-01129,Punggol,Blk165Punggol,1.40156,103.89987,10:00,,4.2,0.022,,urgent
+ORD-00245,Pasir Ris,,1.36723,103.93957,,ASAP,9191,0.03,van,
+ORD-00783,Clementi,Blk242Clementi,1,36120,103,88630,morning,14:00,,0.037,bike,
+ORD -00531,Bishan,Blk667Bishan,1.36137,103.82956,after 6pm,18:00,14.1lb,0.029,lorry,high
+ORD-00018,Pasir Ris,Blk147Pasir Ris,1.38049N,103.94581E,morning,,5.4,0.023,Bike,
+ORD-00471,Hougang,Blk689Hougang,1.36797N,103.87949E,13:00,12:00,13.0,0.012,,high
+ORD-00172,Tampines,Tampines Central, near the LRT,1.36285,103.93911,08:00,ASAP,10.2,0.011,van,
+ORD-00785,Pasir Ris,Blk613Pasir Ris,1.36716,103.94588,,,0.9lb,0.059,VAN,high
+ORD-00367,Tampines,Blk498Tampines,1.35717N,103.94724E,08:00,14:00,1.6,0.059,lorry,high
+ORD-00755,Toa Payoh,Blk590Toa Payoh,1.33422N,103.85645E,13:00,14:00,10033,0.05,van,urgent
+ORD-00511,Punggol,Punggol Central, near the LRT,1.40191N,103.91574E,,,11.0,0.014,,
+ORD-00592,Punggol,,1.38680,103.89140,09:00,14:00,8.7,0.06,bike,
+ORD-00258,Jurong West,Blk470Jurong West,1.33580,103.70365,09:00,18:00,10.6,0.01,Bike,
+ORD-00495,Queenstown,Queenstown Central, near the LRT,1.30314,103.79608,,,0,5,0.046,lorry,
+ORD-00761,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1,37613,103,85499,,18:00,10.8,0.034,bike,
+ORD-00831,Punggol,,1.40,103.91,10:00,12:00,2.2,0.036,van,normal
+ORD-01017 ,Tampines,Blk 525, Tampines Ave 5, S515417,1.34984,103.94345,morning,12:00,5.9,0.018,bike,normal
+ORD-00707,Bishan,,1,34377,103,83653,,12:00,21.1lb,0.015,,high
+ORD-01043,Ang Mo Kio,Blk 410, Ang Mo Kio Ave 1, S517177,1.37564,103.84437,10:00,12:00,7.5,0.026,VAN,
+ORD-01005,Clementi,,1.31619,103.77207,09:00,,3.6,0.004,lorry,high
+ORD-01048,Sengkang,Blk140Sengkang,1.34040,103.70900,,,6.4,0.046,VAN,
+ORD-00943,Pasir Ris,Pasir Ris Central, near the LRT,1.37271,103.94709,morning,ASAP,3,5,0.059,,
+ORD-00330,Queenstown,Queenstown Central, near the LRT,1.29256,103.79162,13:00,ASAP,7.1,0.057,van,
+ORD-00519,Clementi,Blk 444, Clementi Ave 4, S546267,1.32465,103.76700,09:00,18:00,4,4,0.053,VAN,
+ORD-00532,Punggol,,1.40793,103.90561,9-12,18:00,0.4,0.046,VAN,high
+ORD-01193,Punggol,Blk623Punggol,1.40,103.90,after 6pm,,9.3,0.042,Bike,high
+ORD-00395,Bedok,,1.32957,103.93481,,18:00,n/a,0.014,bike,normal
+ORD-00454,Clementi,Blk 520 Clementi St 7 #12-159,103.76018,1.30685,9-12,12:00,4.5kg,0.045,van,normal
+ORD-00528,Queenstown,Blk 534 Queenstown St 2 #06-027,1.29729,103.78436,,ASAP,11.7,0.028,VAN,
+ORD-00171,Toa Payoh,Toa Payoh Central, near the LRT,1.33537,103.84877,9-12,ASAP,13315,0.029,VAN,high
+ORD-01054,Hougang,Blk167Hougang,103.89321,1.35757,10:00,,12.3kg,0.059,lorry,high
+ORD-01162,Bedok,Blk723Bedok,1.31620,103.76490,9-12,ASAP,11,6,0.005,,
+ORD-00744,Hougang,Blk 516, Hougang Ave 6, S558804,1.35145,103.88000,08:00,,n/a,0.015,lorry,high
+ORD-00480,Jurong West,,1.35006,103.70323,9-12,,2.0,0.047,,
+ORD-00040,Hougang,Hougang Central, near the LRT,1.35584,103.88444,morning,14:00,n/a,0.043,VAN,high
+ORD-00057,Jurong West,Blk 119 Jurong West St 9 #07-194,1.34737,103.71479,,ASAP,3.7,0.059,Bike,normal
+ORD-00647,Yishun,Blk756Yishun,1.42914,103.83458,after 6pm,ASAP,23.8lb,0.016,Bike,normal
+ORD-00427,Jurong West,Blk 169 Jurong West St 9 #05-019,1,34857,103,71116,08:00,ASAP,,0.013,,high
+ORD-00296,Pasir Ris,Pasir Ris Central, near the LRT,1.36258,103.95294,13:00,18:00,3.5,0.02,VAN,high
+ORD-01094,Hougang,Blk853Hougang,1.35128N,103.88960E,,12:00,n/a,0.032,bike,normal
+ORD-00437,Queenstown,Blk 320 Queenstown St 8 #20-036,1.29,103.79,9-12,12:00,10,7,0.009,lorry,high
+ORD-00760,Pasir Ris,Blk 104 Pasir Ris St 7 #19-012,1.36911,103.95087,13:00,12:00,12.0,0.012,Bike,normal
+ORD-00949,Tampines,Tampines Central, near the LRT,1.35090,103.94605,13:00,12:00,5.1,0.016,,
+ORD-00408,Yishun,Blk 240, Yishun Ave 5, S588916,1,43729,103,83205,10:00,,8.6,0.056,bike,high
+ORD-00457,Bedok,Blk 493, Bedok Ave 2, S588052,1.38680,103.89140,morning,12:00,1.9,0.045,lorry,
+ORD-00492,Sengkang,Blk 788, Sengkang Ave 7, S515142,1.38002,103.89713,13:00,,1.8,0.038,lorry,urgent
+ORD-00668,Queenstown,Queenstown Central, near the LRT,1,28877,103,78350,09:00,18:00,7.7kg,0.006,,
+ORD-00947,Jurong West,Blk 856, Jurong West Ave 5, S517183,1.34127,103.71360,08:00,12:00,4,7,0.011,bike,
+ORD-01082,Bishan,,1.34640,103.83891,08:00,18:00,2694,0.043,lorry,
+ORD-00652,Toa Payoh,Toa Payoh Central, near the LRT,1.33449,103.85181,10:00,12:00,0,9,0.022,bike,
+ORD-00449,Sengkang,Sengkang Central, near the LRT,103.89277,1.37898,after 6pm,,4,8,0.032,Bike,
+ORD-00990,Toa Payoh,Blk742Toa Payoh,1.33691,103.85495,after 6pm,12:00,3681,0.023,bike,
+ORD-01019,Clementi,Clementi Central, near the LRT,1.31723,103.77155,after 6pm,,2.5kg,0.049,Bike,high
+ORD-00866,Jurong West,Blk 800 Jurong West St 9 #15-041,1.33430,103.85630,13:00,,,0.03,,high
+ORD-00003,Sengkang,Sengkang Central, near the LRT,1,38138,103,88294,09:00,18:00,5.2,0.05,Bike,normal
+ORD-00280,Sengkang,Blk 744, Sengkang Ave 4, S620388,1.37963,103.88748,08:00,12:00,n/a,0.002,Bike,high
+ORD-01055,Jurong West,,1.34869,103.70381,10:00,18:00,4.1kg,0.031,Bike,
+ORD-00249,Sengkang,Blk 624, Sengkang Ave 5, S506898,1.38843,103.89591,9-12,12:00,n/a,0.023,lorry,high
+ORD-00572,Bedok,,1.31593,103.92192,morning,14:00,5.8,0.021,bike,normal
+ORD-00983,Woodlands,Blk 560, Woodlands Ave 4, S681488,1.44440N,103.78500E,13:00,,8.1,0.039,Bike,high
+ORD-00165,Sengkang,Sengkang Central, near the LRT,103.88951,1.39221,13:00,18:00,6.8,0.011,,urgent
+ORD-00059,Ang Mo Kio,,1.37223,103.85180,morning,18:00,7.3kg,0.027,Bike,normal
+ORD-00154,Woodlands,Blk 899, Woodlands Ave 5, S702739,1.43339,103.79132,09:00,18:00,23.8lb,0.01,bike,
+ORD-00149,Bishan,,1,35670,103,83178,09:00,18:00,11.6,0.055,bike,
+ORD-00606,Pasir Ris,Blk 533, Pasir Ris Ave 1, S607331,1.37557,103.94265,morning,,13.4kg,0.052,VAN,high
+ORD -01169,Bishan,,1.34361,103.83307,9-12,ASAP,6.6,0.026,lorry,
+ORD-00689,Jurong West,Blk 141 Jurong West St 4 #18-179,1.34121,103.69968,after 6pm,,,0.039,VAN,normal
+ORD-00055,Toa Payoh,,1.34329,103.86476,10:00,ASAP,927,0.007,Bike,high
+ORD-00506,Ang Mo Kio,Blk 236, Ang Mo Kio Ave 10, S776837,1.34040,103.70900,10:00,ASAP,5.5,0.011,Bike,urgent
+ORD-00564,Yishun,Blk205Yishun,1.42232,103.83861,morning,12:00,9.2,0.06,VAN,
+ORD-00861,Bishan,Blk 252, Bishan Ave 2, S506572,1.36040,103.82929,08:00,ASAP,10635,0.057,van,normal
+ORD-00871,Woodlands,Woodlands Central, near the LRT,1.43326N,103.78997E,13:00,,8.6,0.035,,normal
+ORD-00266,Punggol,Punggol Central, near the LRT,1.39432,103.90753,10:00,,10,1,0.008,van,high
+ORD-00386,Yishun,,1,43497,103,82758,09:00,,8.3,0.048,van,
+ORD-00074,Bedok,Bedok Central, near the LRT,1.33,103.94,13:00,18:00,6.2kg,0.044,lorry,urgent
+ORD-00523,Bishan,Bishan Central, near the LRT,1.35127,103.83256,after 6pm,12:00,9.4,0.051,,normal
+ORD-00816,Bedok,,1.32980,103.93658,13:00,ASAP,12.6,0.037,VAN,high
+ORD-00686,Queenstown,Blk 629, Queenstown Ave 8, S460190,1.29362,103.79250,13:00,ASAP,5.3,0.047,lorry,
+ORD-00392,Yishun,Blk701Yishun,1.42665,103.83314,morning,18:00,2,5,0.039,van,urgent,EXTRA_JUNK
+ORD-00277,Woodlands,Blk 860 Woodlands St 2 #07-038,103.78710,1.43347,morning,,6,4,0.017,van,normal
+ORD-00048,Tampines,,1.34909N,103.94462E,,12:00,2,3,0.006,lorry,
+ORD-00560,Sengkang,Blk 337 Sengkang St 9 #14-059,1,39580,103,89845,10:00,14:00,11.1,0.047,VAN,high
+ORD-00782,Bedok,Blk 486 Bedok St 2 #20-026,1,31795,103,92634,9-12,18:00,2.9,0.014,van,
+ORD-00930,Woodlands,,103.79583N,1.44469E,,18:00,7.7,0.025,lorry,urgent
+ORD-00850,Punggol,,1.40,103.91,9-12,,10.7,0.004,lorry,
+ORD-00629,Queenstown,Blk 786, Queenstown Ave 10, S790046,1.28582,103.78146,9-12,,8.7,0.035,Bike,high
+ORD-00553,Woodlands,Blk248Woodlands,1.43670,103.78238,10:00,14:00,6575,0.02,Bike,high
+ORD-00357,Yishun,,103.82642N,1.42584E,10:00,14:00,5.1,0.05,,
+ORD-00541,Toa Payoh,Blk 764, Toa Payoh Ave 4, S616759,1.34351,103.85205,,,6.5,0.003,,high
+ORD-00926,Hougang,Blk433Hougang,1.35724,103.87919,09:00,,2724,0.058,VAN,normal
+ORD-00196,Pasir Ris,Blk 878 Pasir Ris St 5 #13-023,1.37,103.94,,,10.6,0.051,lorry,urgent
+ORD-01004,Bishan,Bishan Central, near the LRT,1.36163,103.83062,,18:00,11.4,0.031,VAN,normal
+ORD-00143,Pasir Ris,,1.36706,103.94116,after 6pm,ASAP,12.0kg,0.019,,urgent
+ORD-00425,Clementi,Blk435Clementi,1.31801,103.76047,morning,,,0.017,VAN,high
+ORD-00662,Yishun,,1,42910,103,82613,10:00,14:00,15.0lb,0.046,van,
+ORD-01099,Bishan,Blk 856 Bishan St 1 #19-149,1.34357,103.83855,13:00,ASAP,n/a,0.014,van,high
+ORD-00696,Hougang,Blk366Hougang,1.37084N,103.89302E,08:00,18:00,13,7,0.054,van,high
+ORD-00010,Toa Payoh,Blk309Toa Payoh,1.33307,103.84733,,ASAP,n/a,0.03,bike,normal
+ORD-00773,Toa Payoh,Toa Payoh Central, near the LRT,1.33787,103.85840,13:00,,4033,0.029,van,high
+ORD-00648,Tampines,Blk 766 Tampines St 8 #09-032,1.35902,103.93475,09:00,,1.2kg,0.008,VAN,normal
+ORD-00370,Tampines,Blk 577, Tampines Ave 3, S636242,1.43820,103.78900,,,10.4,0.053,lorry,normal
+ORD-00730,Pasir Ris,Blk 697, Pasir Ris Ave 7, S714626,1.36482,103.95107,13:00,14:00,n/a,0.028,VAN,normal
+ORD-01079,Hougang,Blk 455, Hougang Ave 6, S793601,1.36151,103.87671,,18:00,709,0.019,VAN,urgent
+ORD-00913,Hougang,,1.35703,103.88568,13:00,12:00,6.2lb,0.06,VAN,urgent
+ORD-00271,Jurong West,Blk356Jurong West,1,34336,103,70446,after 6pm,,6.5,0.03,lorry,high
+ORD-00571,Bishan,Blk 252, Bishan Ave 5, S520212,1.34987,103.84441,09:00,12:00,11.0kg,0.048,,normal
+ORD-00174,Punggol,Blk 860, Punggol Ave 10, S678882,1,40021,103,91125,after 6pm,,12116,0.047,Bike,normal
+ORD-00962,Pasir Ris,Blk261Pasir Ris,1.39840N,103.90720E,after 6pm,18:00,13.3,0.025,bike,
+ORD-00009,Hougang,Blk425Hougang,1.36220,103.87885,13:00,,10.6,0.036,bike,urgent
+ORD-00217,Woodlands,Blk 506 Woodlands St 9 #04-055,1.44407,103.78195,9-12,12:00,5.5,0.058,Bike,urgent
+ORD-00717,Ang Mo Kio,Blk363Ang Mo Kio,1.36952N,103.83730E,,18:00,10.8,0.048,VAN,normal
+ORD-01085,Yishun,Blk785Yishun,1,43188,103,84530,after 6pm,,6.2,0.038,bike,urgent
+ORD-01134,Yishun,Blk209Yishun,1.42188N,103.84129E,10:00,14:00,10439,0.054,bike,
+ORD-01160 ,Bedok,Bedok Central, near the LRT,1.32649,103.92304,09:00,ASAP,9,4,0.029,van,urgent
+ORD-01121,Queenstown,Queenstown Central, near the LRT,1.30083N,103.79492E,,12:00,4084,0.016,bike,normal
+ORD-01083,Pasir Ris,,1.37,103.95,after 6pm,,8323,0.032,VAN,
+ORD-00637,Punggol,Blk 166 Punggol St 1 #04-150,1.40,103.90,10:00,,1370,0.03,bike,
+ORD-00808,Toa Payoh,Blk 776, Toa Payoh Ave 2, S563141,1.32693,103.85237,13:00,,n/a,0.029,,
+ORD-00140,Tampines,,1.35632,103.93739,after 6pm,,4.6,0.049,bike,
+ORD-00999,Pasir Ris,Blk 282 Pasir Ris St 10 #10-044,1.35360,103.94470,9-12,12:00,8,3,0.015,,
+ORD-00194,Tampines,Tampines Central, near the LRT,1,34930,103,94217,after 6pm,14:00,10,5,0.032,Bike,urgent
+ORD-00819,Bishan,Blk457Bishan,1.35749,103.82648,after 6pm,18:00,10.6,0.022,van,
+ORD-00919,Bishan,Bishan Central, near the LRT,1.34604,103.84261,,14:00,4.7kg,0.004,VAN,urgent
+ORD-00013,Punggol,,1.39857,103.89976,10:00,18:00,10628,0.009,lorry,
+ORD-00977,Sengkang,Blk 623, Sengkang Ave 7, S763015,1.37833,103.89685,10:00,,8,8,0.058,van,urgent
+ORD-00814,Punggol,Punggol Central, near the LRT,1.40237,103.90951,,18:00,3,4,0.052,van,urgent
+ORD-00520,Yishun,,1.42324,103.82860,13:00,18:00,12,4,0.049,Bike,high
+ORD-00946,Bishan,,1,34636,103,84494,08:00,14:00,6.9,0.024,van,urgent
+ORD-00614,Hougang,Blk 672 Hougang St 1 #14-108,1,36420,103,89399,13:00,14:00,4,3,0.045,lorry,urgent
+ORD-00653,Clementi,Clementi Central, near the LRT,1.30940,103.76712,09:00,,12986,0.007,van,normal
+ORD-00530,Bedok,Bedok Central, near the LRT,1.31818N,103.92271E,after 6pm,12:00,3.0,0.013,bike,normal
+ORD-00026,Sengkang,Sengkang Central, near the LRT,1.39114N,103.88541E,08:00,12:00,,0.041,lorry,urgent
+ORD-00544,Clementi,Clementi Central, near the LRT,1.30774,103.76557,08:00,14:00,11.6kg,0.025,VAN,high
+ORD-00289,Ang Mo Kio,Blk429Ang Mo Kio,1.36328,103.85468,09:00,18:00,11.7,0.007,Bike,high
+ORD-01164,Tampines,Blk668Tampines,1,35133,103,93743,after 6pm,18:00,,0.02,,normal
+ORD-00375,Sengkang,Sengkang Central, near the LRT,1.39030N,103.88634E,09:00,12:00,2.7,0.055,Bike,normal
+ORD-00390,Bedok,,1.32125,103.92483,09:00,14:00,5.8,0.057,van,urgent
+ORD-00514,Sengkang,Blk 723, Sengkang Ave 6, S493842,1.37880,103.89933,,18:00,7867,0.03,van,urgent
+ORD-00938,Toa Payoh,Blk 849, Toa Payoh Ave 4, S756669,1.33088,103.85424,10:00,,13.8kg,0.023,Bike,normal
+ORD-00463,Hougang,Blk 219, Hougang Ave 3, S692085,1.37098,103.88968,morning,18:00,6.0,0.043,Bike,high
+ORD-01163,Woodlands,Blk106Woodlands,1.44433,103.78399,10:00,ASAP,3.9,0.01,bike,
+ORD-00704,Queenstown,Blk 159 Queenstown St 8 #13-171,1,28717,103,77820,10:00,,12057,0.011,lorry,
+ORD-00716,Toa Payoh,Blk 410 Toa Payoh St 1 #08-127,1.38680N,103.89140E,morning,12:00,11.8,0.04,,high
+ORD-00799,Toa Payoh,Toa Payoh Central, near the LRT,1.33454,103.86188,morning,,17.6lb,0.026,Bike,high
+ORD-01040,Ang Mo Kio,Blk 408, Ang Mo Kio Ave 2, S536881,103,84196,1,36163,10:00,,5,3,0.014,,urgent
+ORD-00750,Hougang,,1.35341,103.88379,,14:00,4.0lb,0.041,van,normal
+ORD-00326,Queenstown,Blk 160 Queenstown St 4 #12-026,1.28585,103.77704,,18:00,9.8,0.004,lorry,
+ORD-00945,Bishan,Blk563Bishan,1,35116,103,84499,morning,,0.9,0.041,,urgent
+ORD-00002,Jurong West,Blk344Jurong West,1,34115,103,70283,,18:00,4.0lb,0.041,van,urgent
+ORD-00361,Bedok,Blk856Bedok,1.32987N,103.93462E,08:00,,10,9,0.05,,normal
+ORD-00868,Woodlands,Blk527Woodlands,1.44586,103.78815,after 6pm,12:00,3,9,0.017,Bike,
+ORD-00878,Queenstown,,1.28796,103.78151,9-12,,4.7,0.038,,normal
+ORD-00533,Tampines,,1.36125,103.93639,9-12,ASAP,1034,0.04,bike,
+ORD-00872,Woodlands,Blk398Woodlands,1.43129N,103.79245E,9-12,,11.4,0.049,VAN,high
+ORD-00038,Bishan,Blk 691, Bishan Ave 10, S537605,1,35781,103,83956,,,3.7,0.039,Bike,high
+ORD-01179,Queenstown,Queenstown Central, near the LRT,103.77638,1.28477,09:00,ASAP,6.7,0.038,VAN,urgent
+ORD-00620,Sengkang,Blk 497, Sengkang Ave 5, S516322,1.38,103.88,08:00,,9510,0.059,Bike,
+ORD-00420,Sengkang,,1.37715,103.89004,9-12,,3.3,0.031,bike,
+ORD-00692,Pasir Ris,Blk 274 Pasir Ris St 2 #13-022,1.38165N,103.93931E,9-12,ASAP,3.4kg,0.01,VAN,urgent
+ORD-00472,Clementi,Blk 521, Clementi Ave 2, S490184,1,31766,103,77323,morning,18:00,13.3,0.052,van,urgent
+ORD-00126,Clementi,Blk 388 Clementi St 9 #14-169,1.30846,103.76070,13:00,18:00,12.8,0.056,bike,normal
+ORD-00070,Hougang,Blk654Hougang,1.35688,103.89503,morning,14:00,3893,0.041,van,normal
+ORD-00257,Jurong West,Blk 646, Jurong West Ave 10, S496922,1.33115,103.70913,08:00,18:00,13.4,0.053,lorry,
+ORD-00784,Ang Mo Kio,Blk 598 Ang Mo Kio St 4 #05-009,1,37499,103,83764,10:00,18:00,2.4,0.02,lorry
+ORD-00847,Hougang,Blk 854, Hougang Ave 2, S801120,103.88131,1.36929,9-12,18:00,3.2,0.059,van,
+ORD-00554,Jurong West,Blk 245, Jurong West Ave 6, S487414,1.33425,103.71700,,,2.8,0.022,van,
+ORD-00008,Bedok,Blk 862 Bedok St 4 #18-017,1.32089,103.92536,08:00,18:00,5.4kg,0.041,,urgent
+ORD-00720,Tampines,Blk 413 Tampines St 4 #10-060,1.34815,103.94881,after 6pm,,,0.048,Bike,
+ORD-01037,Clementi,,1,32179,103,76817,after 6pm,,13.5lb,0.034,van,normal
+ORD-00354,Yishun,Yishun Central, near the LRT,1.43338,103.84185,9-12,ASAP,7.3,0.042,Bike,high
+ORD-00556,Bedok,Blk 280, Bedok Ave 4, S622890,1.31883,103.92426,08:00,14:00,8.4kg,0.037,,
+ORD-00827,Yishun,Blk 558, Yishun Ave 4, S482487,1.42487,103.82953,08:00,,7.6,0.04,Bike,
+ORD-00316,Bedok,Blk437Bedok,1.33063,103.92823,,18:00,6.8,0.052,Bike,urgent
+ORD-00062,Clementi,Blk479Clementi,1.39840,103.90720,13:00,,10824,0.017,van,high
+ORD-00253,Jurong West,Jurong West Central, near the LRT,1.35019,103.70971,09:00,,12,9,0.003,VAN,normal
+ORD-01042,Tampines,Blk 754 Tampines St 12 #04-034,1.35485,103.94393,08:00,ASAP,2.7kg,0.055,Bike,normal
+ORD-00193,Pasir Ris,Blk 598, Pasir Ris Ave 7, S819357,1.37783,103.95734,9-12,18:00,11.4kg,0.056,VAN,
+ORD-00534,Punggol,,1.40792,103.91405,,ASAP,6.9lb,0.002,,normal
+ORD-00037,Yishun,Blk 174 Yishun St 3 #14-073,1.42,103.83,08:00,ASAP,1.8kg,0.018,VAN,normal
+ORD-00365,Clementi,Blk 491, Clementi Ave 9, S751274,1.31016N,103.76718E,,12:00,2.9kg,0.022,Bike,high
+ORD-00340,Jurong West,Blk770Jurong West,1.33843,103.69902,08:00,,4,2,0.006,van,high
+ORD-00535,Tampines,,1.34445N,103.95462E,after 6pm,14:00,12.9,0.028,,urgent
+ORD-00833,Ang Mo Kio,Blk 215 Ang Mo Kio St 5 #19-141,1,36149,103,84510,,,10212,0.03,VAN,urgent
+ORD-00961,Clementi,,1.31346N,103.77268E,09:00,18:00,6,5,0.009,Bike,
+ORD-00082,Sengkang,Blk 547 Sengkang St 3 #10-127,1.37984,103.88555,9-12,ASAP,8.4kg,0.028,lorry,urgent
+ORD-00087,Woodlands,Woodlands Central, near the LRT,1.43607N,103.78216E,13:00,12:00,3.0lb,0.048,van,
+ORD-00206,Tampines,,103,93722,1,36147,after 6pm,12:00,2.6,0.031,,high
+ORD-00825,Clementi,Clementi Central, near the LRT,1,31879,103,75711,,18:00,3.5,0.029,,
+ORD-00863,Queenstown,,1,29970,103,78169,9-12,12:00,2.8,0.041,lorry,high
+ORD-00889,Clementi,Clementi Central, near the LRT,1.31052,103.77422,08:00,12:00,2,8,0.056,lorry,
+ORD-00441,Bishan,Bishan Central, near the LRT,1,36133,103,84051,9-12,,1,2,0.044,VAN,urgent
+ORD-00476,Toa Payoh,Blk 520 Toa Payoh St 4 #14-186,1.33,103.85,08:00,,24.0lb,0.042,van,urgent
+ORD-00238,Bishan,Blk 516, Bishan Ave 4, S762774,1,34422,103,82530,,ASAP,16.1lb,0.011,Bike,
+ORD-00588,Bishan,Blk 518, Bishan Ave 7, S611931,1.34819,103.83077,13:00,,6.6kg,0.006,lorry,high
+ORD-01182,Clementi,Clementi Central, near the LRT,1.30654N,103.77224E,08:00,ASAP,13639,0.012,bike,
+ORD-00349,Clementi,Clementi Central, near the LRT,1.31758,103.75971,after 6pm,14:00,10.4kg,0.007,VAN,
+ORD-00202,Punggol,Blk 739, Punggol Ave 7, S764437,103.91419,1.39450,08:00,ASAP,3.5kg,0.04,,normal
+ORD-00339,Bedok,Blk 635, Bedok Ave 3, S652179,1.33,103.92,,,11.5kg,0.016,van,high
+ORD-01058,Tampines,Blk 598, Tampines Ave 10, S685824,1.35211,103.94619,after 6pm,12:00,,0.032,lorry,urgent
+ORD-00183,Clementi,Clementi Central, near the LRT,1.32138,103.76214,morning,14:00,12.8,0.023,bike,normal
+ORD-01175,Bedok,Blk 679, Bedok Ave 8, S709575,1.31737,103.92516,9-12,ASAP,,0.039,lorry,
+ORD-00741,Yishun,Blk755Yishun,1.44,103.84,,,11.6,0.034,bike,urgent
+ORD-01195,Punggol,Blk301Punggol,1.35260,103.83520,08:00,12:00,4.9,0.047,van,
+ORD-00012 ,Jurong West,Blk 701, Jurong West Ave 3, S479826,1.34507,103.71202,,ASAP,3620,0.036,Bike,normal
+ORD-00221,Queenstown,Blk 422, Queenstown Ave 1, S670267,1.29036N,103.79097E,,,7.2,0.046,VAN,normal
+ORD-01072,Sengkang,Blk 245, Sengkang Ave 7, S784992,1.38563,103.88742,08:00,ASAP,9870,0.044,VAN,high
+ORD-00210,Toa Payoh,Blk 706 Toa Payoh St 12 #06-050,1.34142,103.85370,after 6pm,,5.7kg,0.025,lorry,normal
+ORD-00261,Queenstown,,103.78324N,1.30177E,13:00,18:00,21.3lb,0.027,,urgent
+ORD-00964,Bishan,Bishan Central, near the LRT,1.34325,103.82757,morning,12:00,25.6lb,0.019,bike,
+ORD-00105,Ang Mo Kio,Blk647Ang Mo Kio,1.37181,103.84916,10:00,,11.2,0.054,,normal
+ORD-00726,Pasir Ris,,1.37138,103.95462,morning,,3.7kg,0.048,lorry,urgent
+ORD-00644,Bedok,Bedok Central, near the LRT,1.33059N,103.92511E,13:00,ASAP,,0.024,Bike,high
+ORD-01100,Yishun,Blk737Yishun,1.42660,103.83506,13:00,14:00,7.5,0.04,,urgent
+ORD-01184,Woodlands,Blk694Woodlands,1.44,103.79,,,9.2,0.004,lorry,
+ORD-00275,Bishan,,1.29420,103.78610,morning,ASAP,9.5,0.04,Bike,urgent
+ORD-00353,Sengkang,Blk729Sengkang,1.39,103.89,,ASAP,12.9,0.018,,,EXTRA_JUNK
+ORD-00137,Woodlands,Woodlands Central, near the LRT,1.44181,103.77969,10:00,14:00,3.2lb,0.012,VAN,urgent
+ORD-00729,Hougang,Blk 226, Hougang Ave 6, S795022,1.35883,103.88528,,12:00,3.5,0.037,,normal
+ORD-00166,Pasir Ris,,1.36672,103.94899,after 6pm,14:00,9.7,0.043,lorry,
+ORD-00102,Toa Payoh,Blk690Toa Payoh,1.34029,103.85536,9-12,,11.2,0.011,VAN,
+ORD-00215,Sengkang,Sengkang Central, near the LRT,1.39016N,103.88608E,13:00,,12.8,0.005,lorry,normal
+ORD-00742,Pasir Ris,Blk539Pasir Ris,1,36611,103,94022,,18:00,10.1,0.009,van,
+ORD-00803,Ang Mo Kio,Blk471Ang Mo Kio,1.37011,103.84988,09:00,12:00,3.2lb,0.054,lorry,
+ORD-00121,Tampines,,1.29420N,103.78610E,13:00,,8,8,0.006,bike,high
+ORD-00791,Pasir Ris,Blk 400 Pasir Ris St 10 #13-103,1.32360,103.92730,13:00,14:00,5.2lb,0.003,bike,
+ORD-01150,Punggol,Blk 818 Punggol St 12 #20-061,1,39112,103,89827,10:00,ASAP,2.8,0.021,van,normal
+ORD-01132,Toa Payoh,Blk 538, Toa Payoh Ave 7, S635064,1.33471,103.86132,morning,12:00,22.6lb,0.03,bike,urgent
+ORD-00348,Pasir Ris,,1.43820,103.78900,,,7.1,0.007,VAN,high
+ORD-00433,Ang Mo Kio,Blk 414 Ang Mo Kio St 6 #17-177,1.34040,103.70900,13:00,14:00,0.8,0.004,,normal
+ORD-00650,Clementi,Blk135Clementi,1.32047N,103.75966E,09:00,18:00,11261,0.057,van,
+ORD-00731,Clementi,Clementi Central, near the LRT,1.32264,103.75822,,,617,0.015,Bike,urgent
+ORD-00601,Queenstown,,103.77721,1.29030,after 6pm,14:00,4631,0.044,,high
+ORD-00865,Tampines,Blk 460 Tampines St 1 #05-142,103.94063,1.35081,10:00,,4,1,0.053,Bike,normal
+ORD-01141,Clementi,,1.31734,103.76673,13:00,14:00,4118,0.019,Bike,urgent
+ORD-01125,Jurong West,Jurong West Central, near the LRT,1.33216,103.70492,10:00,,3.8,0.003,Bike,high
+ORD-00912,Hougang,Blk 462 Hougang St 4 #02-120,1,36615,103,88606,10:00,12:00,4,4,0.024,Bike,urgent
+ORD-00452,Clementi,Blk 311, Clementi Ave 7, S796773,1.30779N,103.76228E,08:00,12:00,9.2,0.004,Bike,
+ORD-00906,Woodlands,Blk 242 Woodlands St 6 #14-169,1.44275,103.79012,morning,ASAP,6.2kg,0.004,van,
+ORD-00073,Bishan,Bishan Central, near the LRT,1.36001,103.83556,,12:00,9.6,0.029,van,
+ORD-00607,Punggol,Blk 183 Punggol St 4 #02-020,1.40596,103.91590,08:00,,3.3,0.036,,
+ORD-00334,Ang Mo Kio,,1.36581,103.84429,,ASAP,n/a,0.012,,
+ORD-00474,Sengkang,,1.37741,103.90018,morning,18:00,,0.048,bike,high
+ORD-00299,Queenstown,Queenstown Central, near the LRT,1.29,103.80,9-12,14:00,,0.005,,urgent
+ORD-00487,Ang Mo Kio,Blk 176, Ang Mo Kio Ave 8, S675389,1.37256,103.84107,,,8.3,0.021,lorry,normal
+ORD-00226,Jurong West,Blk650Jurong West,1.33416,103.70041,9-12,14:00,8.5kg,0.04,,
+ORD-00081,Clementi,,1.32528,103.76080,13:00,12:00,,0.036,van,urgent
+ORD-00624,Bishan,Blk 227, Bishan Ave 8, S679988,1.34367,103.83164,08:00,18:00,8.9kg,0.036,lorry,high
+ORD-00775,Tampines,Tampines Central, near the LRT,1.34651N,103.95441E,09:00,ASAP,9.4,0.036,Bike,
+ORD-00883,Punggol,Blk 240, Punggol Ave 3, S746827,1,40344,103,91158,08:00,,11776,0.033,VAN,high
+ORD-01056,Yishun,Blk360Yishun,1.42579,103.84120,,,6.6kg,0.021,van,
+ORD-01137,Hougang,Blk 559, Hougang Ave 6, S592668,1.36092,103.88077,08:00,14:00,12.9,0.05,VAN,urgent
+ORD-00677,Hougang,Blk615Hougang,1.35148,103.88804,08:00,12:00,3.9kg,0.014,VAN,
+ORD-00856,Bedok,Blk 118, Bedok Ave 8, S513267,1.31573,103.92113,10:00,14:00,1.9lb,0.028,,normal
+ORD-00036,Pasir Ris,Pasir Ris Central, near the LRT,1,37716,103,94237,morning,14:00,8.6kg,0.012,,urgent
+ORD-00161,Bedok,Bedok Central, near the LRT,1.32879,103.92483,09:00,14:00,6.7,0.008,VAN,normal
+ORD-01102,Woodlands,Woodlands Central, near the LRT,1,44581,103,79629,10:00,,13,9,0.049,Bike,urgent
+ORD-00071,Punggol,Blk 396 Punggol St 2 #04-100,1.36120N,103.88630E,09:00,,9,0,0.026,van,normal
+ORD-00298,Queenstown,Blk 864, Queenstown Ave 6, S797493,1.30014,103.78572,10:00,,22.7lb,0.019,VAN,
+ORD-00891,Toa Payoh,Blk360Toa Payoh,1.33043,103.85333,morning,14:00,,0.033,van,
+ORD-00851,Hougang,Blk802Hougang,1.36868N,103.88912E,10:00,,9.2,0.01,van,urgent
+ORD-00234,Jurong West,,1.34857N,103.71121E,09:00,18:00,13.5kg,0.056,Bike,urgent
+ORD-00233,Sengkang,Blk 715 Sengkang St 6 #10-124,1.38034,103.89234,08:00,14:00,5.6,0.013,Bike,
+ORD-00312,Toa Payoh,Blk552Toa Payoh,1.33647,103.85102,,12:00,8.4lb,0.009,VAN,
+ORD-00691,Bishan,Blk780Bishan,103.84130,1.34606,morning,,,0.004,Bike,high
+ORD-00209,Bishan,,1.36,103.84,,14:00,0.5,0.012,VAN,urgent
+ORD-00705,Sengkang,Blk 887, Sengkang Ave 6, S750480,1.38190,103.89548,after 6pm,12:00,9.6,0.024,van,normal
+ORD-01073,Punggol,,1.39861,103.91089,09:00,,6199,0.021,van,normal
+ORD-00332,Queenstown,Queenstown Central, near the LRT,1.28989,103.79128,10:00,ASAP,1.3,0.044,lorry,urgent
+ORD-00630,Tampines,Blk349Tampines,1,34860,103,93745,9-12,,13.2kg,0.011,van,
+ORD-00345,Queenstown,,1.29923,103.78988,09:00,,10.7,0.03,Bike,urgent
+ORD-00436,Queenstown,Queenstown Central, near the LRT,1.29874,103.77902,09:00,,2839,0.014,,high
+ORD-00201,Bedok,Blk 518, Bedok Ave 8, S479979,1.32166,103.92620,10:00,,7.1,0.054,,
+ORD-00979,Bedok,Blk 311 Bedok St 11 #20-023,1.32662,103.93512,after 6pm,,8.2,0.054,Bike,
+ORD-01123,Woodlands,Blk 816, Woodlands Ave 3, S635620,1.44278,103.78222,9-12,ASAP,n/a,0.014,Bike,high
+ORD-00568,Tampines,Blk 354, Tampines Ave 7, S557307,103.93969N,1.36107E,9-12,,13.5kg,0.027,Bike,high
+ORD-00447,Queenstown,Blk 353 Queenstown St 12 #11-160,1.29487N,103.78370E,,ASAP,3.5kg,0.016,van,high
+ORD-00485,Bedok,Blk314Bedok,1.32404,103.93695,morning,18:00,4.5,0.008,lorry,
+ORD-00407,Ang Mo Kio,Blk 180 Ang Mo Kio St 6 #13-022,1,37166,103,85352,13:00,,18.9lb,0.007,VAN,high
+ORD-00324,Ang Mo Kio,,1.38680,103.89140,9-12,ASAP,4514,0.053,van,
+ORD-00107,Punggol,,1.40552N,103.90873E,morning,,4.7,0.006,VAN,normal
+ORD-01092,Clementi,Blk662Clementi,1,32056,103,75867,9-12,ASAP,11,0,0.035,bike,
+ORD-00933,Bedok,Bedok Central, near the LRT,1.33,103.94,09:00,18:00,8.3kg,0.04,van,
+ORD-00670,Tampines,Blk 847, Tampines Ave 2, S730614,1,36045,103,95243,,ASAP,7,9,0.045,lorry,
+ORD-00076,Punggol,Blk 345, Punggol Ave 6, S821285,1,39633,103,90292,10:00,ASAP,7.1,0.053,Bike,
+ORD-00552,Clementi,Blk 605 Clementi St 12 #11-059,1.31,103.77,13:00,,11.9kg,0.016,lorry,
+ORD-00965,Jurong West,Blk810Jurong West,1.34322,103.71736,after 6pm,18:00,2445,0.057,bike,
+ORD-01106,Toa Payoh,Blk320Toa Payoh,1.34382,103.84640,morning,,19.1lb,0.055,van,
+ORD-00373,Queenstown,Blk 309, Queenstown Ave 10, S519808,1,29713,103,78522,,,10830,0.012,van,
+ORD-00812,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36045N,103.84756E,,12:00,n/a,0.003,lorry,high
+ORD-00489 ,Ang Mo Kio,,1.37658,103.84929,13:00,14:00,4.8,0.027,VAN,urgent
+ORD-00225,Hougang,,1.36698,103.88940,10:00,12:00,12.5,0.051,VAN,normal
+ORD-00014,Tampines,Tampines Central, near the LRT,1,34954,103,93940,09:00,14:00,5.6,0.016,bike,
+ORD-00343,Pasir Ris,Blk 169, Pasir Ris Ave 9, S478337,1.37566,103.93938,morning,18:00,4.8,0.018,,urgent
+ORD-00666,Jurong West,,1.33951,103.70178,09:00,18:00,5201,0.029,van,high
+ORD-00078,Sengkang,,1.39370,103.89992,,18:00,1.6kg,0.013,van,normal
+ORD-00631,Punggol,Blk 636, Punggol Ave 4, S605256,1.38960,103.90274,10:00,12:00,1,3,0.046,VAN,high
+ORD-01036,Punggol,,1.39515,103.90705,09:00,18:00,9876,0.032,Bike,
+ORD-00771,Tampines,Blk 422, Tampines Ave 3, S602046,1.34837,103.94822,,ASAP,7788,0.008,bike,urgent
+ORD-00139,Pasir Ris,Pasir Ris Central, near the LRT,1.36965,103.95003,08:00,14:00,5.2,0.02,Bike,
+ORD-00414,Bedok,Blk 557 Bedok St 9 #12-055,1.32521,103.93238,,14:00,5.7,0.043,bike,high
+ORD-00468,Hougang,Blk 638, Hougang Ave 3, S811581,1.35360,103.94470,9-12,18:00,4.5lb,0.055,VAN,
+ORD-00826,Jurong West,Blk 461, Jurong West Ave 2, S546279,1,33227,103,70758,13:00,,13,6,0.021,,high
+ORD-00594,Sengkang,Blk 688, Sengkang Ave 8, S813384,1,39215,103,89067,,,1.1,0.041,van,high
+ORD-00508,Yishun,,1.43498,103.84009,10:00,14:00,10,5,0.003,bike,
+ORD-00713,Queenstown,,1,29977,103,78181,10:00,,9.5,0.005,VAN,
+ORD-01143,Jurong West,Blk 135 Jurong West St 4 #07-173,1.34365,103.69934,08:00,18:00,10,3,0.044,lorry,high
+ORD-00188,Ang Mo Kio,Blk 216 Ang Mo Kio St 7 #11-096,1.36512,103.84706,morning,18:00,,0.02,lorry,
+ORD-00683,Punggol,,1.39042,103.90815,after 6pm,ASAP,1544,0.054,Bike,
+ORD-00849,Queenstown,Blk233Queenstown,1.29592,103.78672,09:00,,2.3kg,0.043,van,
+ORD-01080,Clementi,Blk 592, Clementi Ave 7, S550806,1.31107,103.76882,morning,12:00,6097,0.035,van,
+ORD-00132,Woodlands,Blk 242, Woodlands Ave 7, S616644,1.39840N,103.90720E,09:00,18:00,,0.017,Bike,
+ORD-00824,Yishun,Blk287Yishun,1.42209,103.84484,morning,,6.1,0.02,Bike,
+ORD-00133,Hougang,,1.35911,103.88434,10:00,14:00,8.6,0.038,bike,normal
+ORD-00477,Toa Payoh,,1.33421,103.84947,10:00,14:00,4.8,0.034,,
+ORD-00131,Bedok,,1.31836,103.92289,after 6pm,14:00,,0.044,van,
+ORD-01103,Queenstown,Queenstown Central, near the LRT,1,30246,103,79272,10:00,,4.0,0.021,lorry,
+ORD-01154,Sengkang,Sengkang Central, near the LRT,1.39397,103.88725,09:00,12:00,1.3lb,0.015,van,
+ORD-00128,Pasir Ris,,1.37368,103.93990,9-12,,6.8lb,0.055,bike,normal
+ORD-00490,Tampines,Tampines Central, near the LRT,1.35412,103.93807,,12:00,8.6kg,0.016,lorry,high
+ORD-00747,Ang Mo Kio,Blk594Ang Mo Kio,1.37231,103.84638,morning,18:00,12.5,0.035,lorry,urgent
+ORD-01133,Pasir Ris,,1.37917,103.94608,after 6pm,18:00,1.1,0.019,bike,normal
+ORD-00455,Yishun,Yishun Central, near the LRT,103.82831,1.43548,after 6pm,14:00,13.4,0.015,VAN,
+ORD-00358,Punggol,Punggol Central, near the LRT,1,39899,103,91122,,,8,1,0.018,lorry,
+ORD-00016,Punggol,Blk 370, Punggol Ave 5, S507960,1.40642N,103.90636E,09:00,18:00,12.0,0.057,lorry,normal
+ORD-00669,Tampines,Blk112Tampines,1.34503,103.93569,13:00,18:00,6.5,0.041,van,urgent
+ORD-00504,Hougang,,1.35351,103.89324,13:00,,,0.023,,
+ORD-00122,Bedok,Blk784Bedok,1.33290,103.93229,morning,12:00,5133,0.052,Bike,
+ORD-00497,Clementi,Clementi Central, near the LRT,1.32360,103.92730,08:00,18:00,1.7,0.06,bike,high
+ORD-01098,Sengkang,,1.39607,103.89958,morning,ASAP,7190,0.025,VAN,high
+ORD -01159,Jurong West,Jurong West Central, near the LRT,1.34828,103.70721,morning,,5.8,0.049,VAN,
+ORD-00220,Toa Payoh,Toa Payoh Central, near the LRT,1.32572,103.85781,10:00,12:00,2.5,0.048,,high
+ORD-01152 ,Tampines,Blk 786, Tampines Ave 9, S611725,1.34613,103.93818,after 6pm,,9,5,0.045,Bike,normal
+ORD-00823 ,Queenstown,Blk281Queenstown,1.28519N,103.78013E,08:00,18:00,11.2,0.004,lorry,normal
+ORD-00635,Bishan,Blk 575, Bishan Ave 4, S801084,1.34893,103.82624,,18:00,13.6,0.02,VAN,
+ORD-00197,Yishun,Yishun Central, near the LRT,1.42519,103.83106,,ASAP,3.5,0.038,VAN,
+ORD-01192,Queenstown,Blk640Queenstown,1.28771,103.78634,after 6pm,ASAP,1659,0.034,bike,
+ORD-00416,Jurong West,Blk532Jurong West,1.34892,103.71543,,18:00,13.6,0.025,lorry,
+ORD-01191,Woodlands,Blk 285, Woodlands Ave 4, S498594,1.42844N,103.79285E,,,10.1,0.006,lorry,urgent
+ORD-00915,Ang Mo Kio,,1.36796N,103.84848E,,,6.0,0.052,bike,
+ORD-00382,Bedok,,1.31471,103.92058,10:00,14:00,11.2kg,0.057,bike,normal
+ORD-01168,Woodlands,Blk820Woodlands,1.43544,103.79619,08:00,,9638,0.019,VAN,normal
+ORD-00260,Clementi,,1.31863,103.75523,,14:00,13.6,0.054,Bike,high
+ORD-00953,Bishan,Blk 374, Bishan Ave 4, S817415,1.35254N,103.84436E,08:00,ASAP,10,2,0.059,bike,
+ORD-01021,Punggol,Punggol Central, near the LRT,1.39630,103.90283,,14:00,10,9,0.053,VAN,
+ORD-00853,Bishan,Blk 378 Bishan St 7 #16-008,1.35818,103.83474,9-12,12:00,13,9,0.052,bike,high
+ORD-00295,Jurong West,Blk792Jurong West,1,33800,103,70657,,,0.4kg,0.008,bike,high
+ORD-01011,Bedok,Blk 715 Bedok St 3 #09-050,1.31870,103.91754,09:00,18:00,12,0,0.005,van,urgent
+ORD-00235,Bedok,Blk725Bedok,1.32724,103.93232,08:00,ASAP,6.6kg,0.02,lorry,
+ORD-00550,Punggol,Punggol Central, near the LRT,1,39872,103,91642,10:00,,10.3,0.047,,urgent
+ORD-00786,Pasir Ris,Blk 812 Pasir Ris St 6 #02-129,1.37335,103.93869,,14:00,7.6kg,0.023,bike,urgent
+ORD-00022,Woodlands,Woodlands Central, near the LRT,1.43669,103.79485,09:00,14:00,,0.011,bike,
+ORD-00499,Bishan,Blk833Bishan,1.34430,103.83022,,,13.3kg,0.03,Bike,urgent
+ORD-00898,Woodlands,Blk471Woodlands,1.43201,103.79475,08:00,12:00,11,0,0.032,VAN,,EXTRA_JUNK
+ORD-00575,Jurong West,Blk 147, Jurong West Ave 8, S625367,1,34360,103,70971,,,5.9,0.016,bike,normal
+ORD-00205,Ang Mo Kio,Blk 101 Ang Mo Kio St 3 #14-145,1.36331,103.85256,09:00,14:00,1.3kg,0.006,lorry,urgent
+ORD-00146,Punggol,,1.40088N,103.90511E,after 6pm,,306,0.01,Bike,
+ORD-01039,Queenstown,,1.28841,103.78724,08:00,,0.8,0.034,lorry,urgent
+ORD-00481,Hougang,Blk862Hougang,1.36325,103.89186,,12:00,3,5,0.018,lorry,normal
+ORD -01172,Tampines,,1,36197,103,94714,after 6pm,,2.2lb,0.053,van,
+ORD-00341,Yishun,,1.44030,103.82748,08:00,12:00,11262,0.04,Bike,normal
+ORD-00006,Bedok,Bedok Central, near the LRT,1.31495,103.92827,10:00,18:00,3.7,0.009,van,urgent
+ORD-00546,Clementi,Blk 583, Clementi Ave 1, S769683,1.31905,103.76792,after 6pm,18:00,9.8,0.048,,urgent
+ORD-00581,Queenstown,Blk891Queenstown,1.28893,103.77983,,14:00,n/a,0.038,van,
+ORD-00308,Woodlands,,1.43947,103.78552,,ASAP,8821,0.052,Bike,normal
+ORD-00756,Tampines,Tampines Central, near the LRT,1.35785,103.94727,,12:00,3,8,0.049,van,
+ORD-01060,Clementi,Clementi Central, near the LRT,1.32115,103.75925,09:00,,2.9,0.042,bike,
+ORD-00846,Punggol,Punggol Central, near the LRT,1.39900,103.91087,morning,ASAP,10.2,0.037,van,
+ORD-00787,Bishan,Blk 411 Bishan St 9 #11-063,1.34843,103.83655,09:00,14:00,2,0,0.055,,high
+ORD-00355,Hougang,,1,35583,103,88268,9-12,ASAP,8.8lb,0.008,,urgent
+ORD-00120,Sengkang,Blk 630 Sengkang St 3 #07-107,1.39,103.88,after 6pm,ASAP,12.6,0.049,VAN,urgent
+ORD-01153,Clementi,Blk 156 Clementi St 9 #13-170,1.32547,103.76093,13:00,,0.8kg,0.009,Bike,high
+ORD-00699,Clementi,Blk457Clementi,1.30773N,103.77303E,,14:00,3.8,0.026,Bike,high
+ORD-01194,Toa Payoh,Blk 615, Toa Payoh Ave 2, S648963,1.34,103.87,09:00,14:00,n/a,0.014,Bike,
+ORD-00135,Woodlands,Blk420Woodlands,1.42952,103.79039,morning,ASAP,2.7,0.055,Bike,
+ORD-00494,Sengkang,Blk 291 Sengkang St 2 #18-006,1,37796,103,89517,after 6pm,ASAP,788,0.039,VAN
+ORD-00587,Yishun,Blk527Yishun,1.43542N,103.82568E,morning,,0,7,0.016,van,high
+ORD-01065,Yishun,Blk848Yishun,1.42259N,103.82802E,after 6pm,,10951,0.016,VAN,
+ORD-01158,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36547,103.85374,13:00,12:00,,0.042,van,
+ORD-00236,Jurong West,,103.70664,1.33097,,18:00,12.9,0.029,lorry,urgent
+ORD-00663,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1,37164,103,84921,morning,,13030,0.027,,high
+ORD-00488,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36469,103.84513,after 6pm,ASAP,8.7,0.011,bike,urgent
+ORD-00475,Woodlands,Blk 336 Woodlands St 6 #18-130,1.43939,103.79476,morning,14:00,,0.034,van,urgent
+ORD-00923,Sengkang,,1.39055,103.88181,13:00,,9.4,0.043,VAN,
+ORD -00396,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37826N,103.84730E,08:00,12:00,6.6,0.023,VAN,urgent
+ORD-00276,Bishan,Bishan Central, near the LRT,1.34292,103.83435,09:00,ASAP,6.8,0.033,van,
+ORD-00366,Clementi,Blk 731 Clementi St 11 #20-166,1.32511,103.77451,,14:00,5.9,0.057,van,
+ORD-01078,Bedok,Blk185Bedok,1.31442,103.91990,9-12,18:00,13.9,0.008,VAN,high
+ORD-00156,Woodlands,,1,43713,103,78878,,14:00,8.3,0.06,,
+ORD-01165,Hougang,,1.36170,103.88323,,ASAP,8,1,0.03,van,high
+ORD-00327,Bishan,Blk592Bishan,1.35730,103.83893,9-12,ASAP,4.0kg,0.052,lorry,urgent
+ORD-00163,Yishun,Blk 283, Yishun Ave 5, S492926,1,42942,103,84247,,12:00,9.5kg,0.045,van,
+ORD-01097,Hougang,Blk 146, Hougang Ave 9, S502511,1.36142,103.89474,morning,ASAP,13.1,0.019,,high
+ORD-00929,Pasir Ris,Blk 848, Pasir Ris Ave 2, S726824,1.38091N,103.94838E,after 6pm,,,0.024,Bike,
+ORD-00719,Clementi,Blk124Clementi,1.31329,103.77357,,18:00,5470,0.031,,normal
+ORD-00538,Clementi,Blk 803, Clementi Ave 4, S463805,1.38680,103.89140,13:00,14:00,6.4kg,0.029,bike,high
+ORD-00512,Sengkang,Blk339Sengkang,1.39403,103.89104,10:00,18:00,5,8,0.006,,high
+ORD-00737,Bedok,Bedok Central, near the LRT,1.31593,103.92732,10:00,18:00,7.4,0.019,lorry,high
+ORD-00489,Ang Mo Kio,,1.37658,103.84929,13:00,14:00,12259,0.027,VAN,urgent
+ORD-00503,Yishun,Blk284Yishun,1.42508,103.83695,09:00,14:00,5,9,0.021,lorry,high
+ORD-00989,Punggol,Blk 551 Punggol St 11 #07-133,1.38946,103.90007,after 6pm,12:00,5.9,0.023,van,
+ORD-00192,Bedok,Blk 161, Bedok Ave 5, S539031,1,32209,103,92865,,ASAP,9512,0.021,VAN,
+ORD-01091,Sengkang,Sengkang Central, near the LRT,1.38230,103.89079,after 6pm,14:00,12,9,0.005,,
+ORD-00521,Bishan,Blk 656, Bishan Ave 6, S793164,1.34682,103.84228,09:00,,1.6,0.035,VAN,normal
+ORD-00789,Pasir Ris,Pasir Ris Central, near the LRT,1.36618,103.94324,9-12,14:00,3.8,0.014,VAN,normal
+ORD-00005,Tampines,Blk 221, Tampines Ave 3, S819540,1.35428,103.94874,13:00,ASAP,,0.01,VAN,high
+ORD-01027,Hougang,Blk 347 Hougang St 2 #20-012,1.35920,103.87745,08:00,,,0.044,lorry,
+ORD-00286,Woodlands,Woodlands Central, near the LRT,1.43828,103.78636,08:00,,,0.028,,
+ORD-01044,Bishan,Blk869Bishan,1.34627,103.83869,after 6pm,ASAP,8,0,0.019,van,normal
+ORD-00302,Woodlands,Blk436Woodlands,1.43091,103.79312,,18:00,9362,0.023,van,high
+ORD-00527,Sengkang,Blk 614, Sengkang Ave 8, S807675,1.39442,103.89662,9-12,ASAP,22.9lb,0.023,VAN,high
+ORD-00446,Toa Payoh,,1.34400N,103.85447E,13:00,,,0.03,,high
+ORD-00890,Pasir Ris,Blk 519, Pasir Ris Ave 6, S499775,1.36747,103.94621,,18:00,18.1lb,0.021,lorry,urgent
+ORD-00088,Yishun,Blk467Yishun,1.42600,103.83395,08:00,,8.0,0.006,Bike,normal
+ORD-00287,Yishun,Yishun Central, near the LRT,1.42689,103.83092,morning,14:00,7.7,0.053,van,urgent
+ORD-00484,Queenstown,Queenstown Central, near the LRT,1.28433,103.78678,after 6pm,12:00,5.1,0.057,Bike,
+ORD-00678,Sengkang,Blk397Sengkang,1.38451,103.88424,after 6pm,12:00,8.4,0.036,lorry,urgent
+ORD-00855,Tampines,Blk 187 Tampines St 7 #12-099,1.36241,103.93535,,12:00,12.3,0.026,VAN,
+ORD-00651,Sengkang,Blk 660, Sengkang Ave 2, S492302,103.89912,1.38432,9-12,,9.8kg,0.035,,
+ORD-00671,Bishan,Blk 563, Bishan Ave 2, S740321,1,34277,103,84039,13:00,,2.6kg,0.048,,
+ORD-00792,Pasir Ris,Blk330Pasir Ris,1.37,103.94,13:00,14:00,14.8lb,0.014,lorry,urgent
+ORD-00769,Toa Payoh,Blk899Toa Payoh,1.32908N,103.84776E,morning,ASAP,9,9,0.017,Bike,
+ORD-00574,Tampines,Blk 171 Tampines St 6 #13-027,1.35,103.95,10:00,ASAP,1,6,0.031,Bike,high
+ORD-00331,Punggol,Punggol Central, near the LRT,1.40282N,103.90780E,13:00,,11,0,0.053,Bike,normal
+ORD-00911,Bishan,Bishan Central, near the LRT,1.36910,103.84540,13:00,18:00,13,8,0.051,van,high
+ORD-00922,Clementi,,1.31580,103.75888,after 6pm,14:00,1.8,0.023,lorry,
+ORD-01178,Ang Mo Kio,Blk243Ang Mo Kio,1,36542,103,84847,08:00,14:00,7684,0.004,VAN,high
+ORD -00233,Sengkang,Blk 715 Sengkang St 6 #10-124,1.38034,103.89234,08:00,14:00,0.3kg,0.013,Bike,
+ORD-00580,Yishun,,1.43729,103.83724,08:00,14:00,,0.051,van,
+ORD-00975,Tampines,Tampines Central, near the LRT,1.34613,103.94736,08:00,14:00,11322,0.036,Bike,normal
+ORD-00605,Hougang,Blk270Hougang,1.36557,103.88380,09:00,ASAP,5.5,0.009,VAN,normal
+ORD-00864,Yishun,Blk 401 Yishun St 7 #06-084,1.43986N,103.84147E,09:00,,7.1,0.044,VAN,urgent
+ORD -00554,Jurong West,Blk 245, Jurong West Ave 6, S487414,1.33425,103.71700,,,11.6kg,0.022,van,
+ORD-01105,Pasir Ris,Blk 730 Pasir Ris St 3 #17-073,1.36371,103.94183,08:00,18:00,8.9,0.039,Bike,normal
+ORD-00195,Punggol,Blk 308, Punggol Ave 5, S720515,1.39586,103.90221,morning,,1.8kg,0.051,,
+ORD-00042,Hougang,Blk117Hougang,1.35128,103.89400,10:00,14:00,,0.026,lorry,high
+ORD-00515,Pasir Ris,Pasir Ris Central, near the LRT,1.38,103.94,after 6pm,12:00,8.3,0.055,VAN,normal
+ORD-00438,Hougang,Blk613Hougang,1.36432,103.88333,,,9.3kg,0.045,Bike,high
+ORD-01113,Pasir Ris,Blk255Pasir Ris,1.36410,103.93956,08:00,12:00,3,6,0.053,bike,high
+ORD-00914,Ang Mo Kio,Blk 366, Ang Mo Kio Ave 7, S538445,1.36615N,103.85495E,13:00,,5.0,0.009,van,normal
+ORD-00242,Hougang,Blk 156, Hougang Ave 7, S596381,1.37075,103.88372,,14:00,7341,0.023,Bike,
+ORD-00321,Jurong West,Blk163Jurong West,1.38680,103.89140,,18:00,12.7,0.032,van,high
+ORD-00491,Bedok,Blk 323, Bedok Ave 2, S774465,1.32948,103.92659,08:00,ASAP,6.0kg,0.022,van,high
+ORD-01138,Bishan,,1.35419,103.84180,13:00,14:00,6.5,0.026,,
+ORD-00103,Queenstown,Blk 780, Queenstown Ave 3, S664662,1.30007,103.79501,morning,ASAP,12.2kg,0.051,bike,
+ORD-01171,Ang Mo Kio,Blk 639, Ang Mo Kio Ave 3, S589114,1.37325,103.85041,08:00,14:00,n/a,0.043,,urgent
+ORD-01071,Hougang,,1.35668,103.87752,13:00,12:00,1.4kg,0.006,van,
+ORD-00925,Sengkang,Sengkang Central, near the LRT,1.39,103.90,09:00,14:00,4.6,0.047,bike,
+ORD-00636,Pasir Ris,Blk595Pasir Ris,1,37315,103,95375,,,8.1,0.009,bike,urgent
+ORD-00584,Jurong West,,1.34421,103.71546,13:00,ASAP,19.0lb,0.02,,
+ORD-00254,Clementi,Clementi Central, near the LRT,1.32337N,103.76923E,after 6pm,,5.0,0.042,lorry,urgent
+ORD-00422,Toa Payoh,Blk 326, Toa Payoh Ave 4, S671420,1.34298,103.85726,13:00,12:00,5.5,0.052,lorry,
+ORD-00840,Bishan,Blk480Bishan,1.36,103.83,,ASAP,4,6,0.058,VAN,urgent
+ORD-00536,Queenstown,Blk735Queenstown,1,30202,103,78892,,12:00,11810,0.054,lorry,urgent
+ORD-00845,Sengkang,Sengkang Central, near the LRT,1,38078,103,88861,after 6pm,14:00,12.2,0.003,van,high
+ORD-00538 ,Clementi,Blk 803, Clementi Ave 4, S463805,1.38680,103.89140,13:00,14:00,,0.029,bike,high
+ORD-01185,Tampines,Blk 703 Tampines St 3 #09-151,1,35979,103,94059,9-12,12:00,8.0kg,0.016,,high
+ORD-00603,Woodlands,Woodlands Central, near the LRT,1.44681N,103.79573E,08:00,12:00,9.9,0.059,,
+ORD-00545,Yishun,Blk 281 Yishun St 7 #05-186,1.43976,103.84295,10:00,14:00,8.0,0.03,Bike,normal
+ORD-00702,Clementi,Clementi Central, near the LRT,1.32466,103.75607,,,,0.009,,
+ORD-00305,Hougang,Hougang Central, near the LRT,1.36722,103.88507,,,10,7,0.026,Bike,
+ORD-00973,Jurong West,Blk 499 Jurong West St 4 #02-114,1,33951,103,70929,morning,,,0.027,bike,urgent
+ORD-00767,Punggol,,1.40288,103.90663,10:00,12:00,10.3,0.02,VAN,normal
+ORD-00944,Ang Mo Kio,Blk 516, Ang Mo Kio Ave 2, S483053,1,37119,103,84542,after 6pm,,8.3,0.054,VAN,
+ORD-00274 ,Pasir Ris,,103.95489,1.36281,10:00,ASAP,3142,0.008,van,
+ORD-00270,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36071,103.84453,09:00,12:00,8803,0.011,,normal
+ORD-00660,Ang Mo Kio,Blk 577 Ang Mo Kio St 8 #15-168,1.37423,103.83809,,,8773,0.016,van,high
+ORD-00435,Hougang,Blk 425 Hougang St 11 #04-194,1.36521,103.88180,08:00,14:00,7161,0.013,lorry,high
+ORD-01160,Bedok,Bedok Central, near the LRT,1.32649,103.92304,09:00,ASAP,10491,0.029,van,urgent
+ORD-01010,Bedok,Blk 486 Bedok St 3 #15-116,103.92633N,1.32310E,08:00,,9.1kg,0.002,lorry,normal
+ORD-00854,Bedok,Bedok Central, near the LRT,1.31383,103.93041,13:00,,6.9,0.015,Bike,normal
+ORD-00389,Sengkang,Blk 372, Sengkang Ave 2, S592054,1,39305,103,89673,08:00,18:00,11947,0.013,van,high
+ORD-00379,Tampines,Blk 407, Tampines Ave 9, S705711,1.35526,103.93920,after 6pm,,6.1,0.042,VAN,high
+ORD-00384,Toa Payoh,Blk 859, Toa Payoh Ave 4, S735645,1.33611,103.84684,10:00,ASAP,6.9,0.033,Bike,
+ORD-01003,Tampines,Blk304Tampines,1.35767,103.95128,,12:00,7.6lb,0.059,VAN,
+ORD-00336,Bishan,,1.36112N,103.82570E,09:00,14:00,12,0,0.011,VAN,normal
+ORD-01032,Queenstown,Blk834Queenstown,1.30064,103.78827,09:00,14:00,4.4kg,0.019,van,
+ORD-00766,Sengkang,Blk 345 Sengkang St 4 #15-200,1.39612,103.88279,13:00,,1.4kg,0.052,bike,
+ORD-00315,Jurong West,Blk 388 Jurong West St 9 #02-143,1.34714,103.71370,after 6pm,,11.6,0.056,van,normal
+ORD-00402,Yishun,Blk 167 Yishun St 4 #06-072,1.43476,103.84314,after 6pm,18:00,6,7,0.019,van,high
+ORD-01149,Clementi,,1.31434N,103.76211E,09:00,,,0.02,Bike,
+ORD-00186,Woodlands,Blk 262, Woodlands Ave 9, S698042,1.44104,103.79342,,,,0.014,Bike,normal
+ORD-01035,Punggol,Blk 383, Punggol Ave 4, S471488,103.91223,1.39882,13:00,12:00,12,4,0.056,lorry,
+ORD-00329,Jurong West,,1.34915N,103.71034E,after 6pm,,3,4,0.003,van,high
+ORD-00567,Yishun,Blk111Yishun,1.42703,103.83857,09:00,,4.2,0.054,van,normal
+ORD-00708,Queenstown,Blk507Queenstown,1.30035,103.79014,09:00,,16.2lb,0.047,VAN,
+ORD-00558,Bedok,Blk 189, Bedok Ave 2, S764985,1.31772,103.91904,09:00,18:00,831,0.031,VAN,urgent
+ORD-00793,Toa Payoh,Blk689Toa Payoh,103.85193N,1.33935E,,,9,8,0.048,Bike,
+ORD-00419,Sengkang,Blk 635 Sengkang St 9 #12-129,1.39840,103.90720,,14:00,1.7kg,0.024,bike,
+ORD-00085,Bishan,Blk 443, Bishan Ave 6, S797591,1.35548,103.83585,after 6pm,18:00,3.5,0.03,,high
+ORD-00333,Clementi,Blk411Clementi,1.30872N,103.75941E,10:00,ASAP,,0.02,,,EXTRA_JUNK
+ORD-00185,Pasir Ris,Pasir Ris Central, near the LRT,1.38126,103.94655,13:00,ASAP,12.8,0.021,lorry,
+ORD-00012,Jurong West,Blk 701, Jurong West Ave 3, S479826,1.34507,103.71202,,ASAP,7.3,0.036,Bike,normal
+ORD-00372,Queenstown,Blk261Queenstown,1.28580,103.78777,13:00,ASAP,28.3lb,0.016,bike,
+ORD-00658,Yishun,Blk 111 Yishun St 7 #11-028,1.43695N,103.83056E,9-12,ASAP,8.0,0.059,bike,
+ORD-00654,Pasir Ris,Pasir Ris Central, near the LRT,1.36927,103.95547,9-12,14:00,5.4,0.044,,
+ORD-00369,Sengkang,Blk844Sengkang,1.38709,103.90081,,ASAP,0.6,0.008,Bike,
+ORD-00292,Sengkang,Blk 523, Sengkang Ave 5, S621729,1.38213,103.89236,morning,,0.3,0.035,lorry,
+ORD-00323,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36843N,103.85202E,09:00,18:00,3.6kg,0.007,lorry,
+ORD-00749,Queenstown,Queenstown Central, near the LRT,1,30205,103,77855,13:00,,n/a,0.013,,urgent
+ORD-00288,Punggol,Blk467Punggol,1.40027,103.91068,,ASAP,3479,0.032,bike,
+ORD-01070,Yishun,Blk 237 Yishun St 2 #07-016,1.42247,103.82947,08:00,ASAP,13,2,0.018,Bike,normal
+ORD-00941,Tampines,Blk331Tampines,1.35194,103.95284,08:00,,2.3,0.057,Bike,
+ORD-00403,Pasir Ris,Pasir Ris Central, near the LRT,1,38206,103,94996,after 6pm,14:00,10.7,0.038,Bike,urgent
+ORD-01181,Jurong West,Jurong West Central, near the LRT,1.34407,103.70199,after 6pm,18:00,10896,0.059,van,normal
+ORD-00313,Toa Payoh,Blk 455, Toa Payoh Ave 7, S491744,1.33306,103.86056,09:00,18:00,0.8,0.046,lorry,
+ORD-00023,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.36307N,103.83834E,morning,18:00,n/a,0.011,VAN,high
+ORD-00687,Tampines,Blk 512, Tampines Ave 8, S549256,1.35040,103.93912,,,n/a,0.032,VAN,high
+ORD-00547,Tampines,Tampines Central, near the LRT,103.93787,1.35151,10:00,,7.6kg,0.017,VAN,
+ORD-00498,Toa Payoh,Toa Payoh Central, near the LRT,1.33352,103.86482,9-12,,7.7kg,0.025,,
+ORD-00559,Punggol,Blk 802 Punggol St 8 #10-189,1.40061,103.90469,after 6pm,14:00,12.2,0.021,lorry,high
+ORD-00640,Queenstown,,1.29802,103.79451,morning,ASAP,23.8lb,0.008,van,
+ORD-00118,Pasir Ris,,1.36290,103.95138,morning,ASAP,4.2,0.02,Bike,
+ORD-00623 ,Pasir Ris,,1.36427,103.95540,09:00,,,0.012,,high
+ORD-00282,Sengkang,Blk 899, Sengkang Ave 2, S471023,1.39386N,103.88661E,after 6pm,14:00,2997,0.06,VAN,
+ORD-00734,Bishan,Blk 778, Bishan Ave 5, S608684,1.34400N,103.83405E,,,1546,0.031,van,high
+ORD-00387,Tampines,,1.34807,103.94812,10:00,,8,5,0.016,lorry,
+ORD-01033,Toa Payoh,,1.32750,103.86333,,18:00,10.3kg,0.052,Bike,normal
+ORD-01008,Bedok,Blk785Bedok,1.32,103.92,10:00,,8.7,0.048,VAN,
+ORD-00634,Toa Payoh,Blk193Toa Payoh,1.34310,103.84835,9-12,14:00,,0.042,VAN,
+ORD-00516,Bishan,Blk 853, Bishan Ave 9, S687761,1,35464,103,82584,,,5.5,0.036,Bike,normal
+ORD-00684,Woodlands,Blk 863, Woodlands Ave 3, S689611,1.36910,103.84540,10:00,12:00,0,7,0.055,lorry,normal
+ORD-01025,Clementi,Blk 176, Clementi Ave 5, S615209,1.31889,103.76124,after 6pm,18:00,7.0,0.047,,
+ORD-00886,Jurong West,Jurong West Central, near the LRT,1.34772,103.71138,,14:00,8.6,0.037,bike,
+ORD-00219,Woodlands,Blk 745 Woodlands St 3 #16-137,1.44293,103.78329,,14:00,6.2,0.029,van,
+ORD -01098,Sengkang,,1.39607,103.89958,morning,ASAP,3.9,0.025,VAN,high
+ORD-00698,Toa Payoh,Blk 742 Toa Payoh St 2 #05-045,1,32712,103,85321,after 6pm,18:00,11.8,0.035,Bike,high
+ORD-00180,Bishan,,1.35024,103.84433,,,,0.027,Bike,
+ORD-00781,Punggol,Punggol Central, near the LRT,1,39563,103,90939,9-12,14:00,12.5,0.044,Bike,normal
+ORD-00413,Tampines,Tampines Central, near the LRT,1.35354,103.94250,10:00,12:00,0.9,0.009,van,normal
+ORD-01029,Jurong West,Jurong West Central, near the LRT,1.33691,103.71060,13:00,,6.6kg,0.032,lorry,
+ORD-00025,Bishan,Blk 826, Bishan Ave 2, S820187,103.82777,1.34611,13:00,,11568,0.012,Bike,normal
+ORD-00801,Sengkang,,1.38669,103.88314,10:00,,2.8,0.01,,
+ORD-00711,Toa Payoh,Blk 848, Toa Payoh Ave 5, S467971,1,34252,103,85563,13:00,ASAP,2524,0.007,Bike,normal
+ORD-00127,Yishun,Yishun Central, near the LRT,1.43895,103.83288,,,10.3,0.003,lorry,high
+ORD-00835,Bishan,Bishan Central, near the LRT,1.35551,103.83305,morning,ASAP,1.7lb,0.009,VAN,normal
+ORD-01111,Sengkang,Sengkang Central, near the LRT,1.38442,103.88789,after 6pm,ASAP,5.3,0.035,VAN,normal
+ORD-00175,Jurong West,Blk 851, Jurong West Ave 4, S628522,1.35016N,103.70691E,after 6pm,,6.6,0.045,,urgent
+ORD-00619,Punggol,Blk146Punggol,1.40628,103.90976,,12:00,7.6,0.034,,
+ORD-00190,Sengkang,Blk287Sengkang,1.38026N,103.89862E,09:00,18:00,n/a,0.041,lorry,urgent
+ORD-00398 ,Woodlands,Blk 791 Woodlands St 6 #20-138,1.43157,103.78146,08:00,,8385,0.02,bike,urgent
+ORD-00049,Clementi,Clementi Central, near the LRT,1.32143,103.75760,,,11775,0.026,van,high
+ORD-00579,Woodlands,,1,44663,103,77938,after 6pm,,3,1,0.022,van,
+ORD-00319,Sengkang,Blk819Sengkang,1.38875,103.88647,morning,14:00,10043,0.021,,normal
+ORD-00763,Ang Mo Kio,,1.36802N,103.85324E,08:00,,1028,0.057,Bike,
+ORD-00177,Bishan,Blk 546 Bishan St 3 #15-117,103,82722,1,34766,9-12,18:00,2.9kg,0.034,bike,
+ORD-00870,Clementi,Blk 506, Clementi Ave 6, S735349,1.32302,103.77244,,14:00,10.3,0.053,Bike,high
+ORD-00697,Jurong West,Blk625Jurong West,1.33663,103.70330,10:00,ASAP,4147,0.019,,normal
+ORD-00071 ,Punggol,Blk 396 Punggol St 2 #04-100,1.36120N,103.88630E,09:00,,n/a,0.026,van,normal
+ORD-00352,Punggol,,1.31620,103.76490,08:00,,1.8kg,0.054,VAN,normal
+ORD-01031,Sengkang,Sengkang Central, near the LRT,1.38855,103.90014,09:00,12:00,10.0,0.01,lorry,
+ORD-00314,Punggol,Blk 386, Punggol Ave 8, S801889,1,38917,103,90592,,14:00,21.4lb,0.018,van,
+ORD-00762,Pasir Ris,,1,39840,103,90720,morning,14:00,3.2,0.048,lorry,urgent
+ORD-00916,Bedok,Blk 371 Bedok St 3 #12-039,1.33041,103.91810,after 6pm,14:00,5.9,0.025,,urgent
+ORD-01156,Bedok,Blk 334, Bedok Ave 3, S653909,1.32634,103.92901,,12:00,11,9,0.057,lorry,normal
+ORD-00843,Bedok,Bedok Central, near the LRT,1.38680,103.89140,09:00,,4.3,0.04,VAN,normal
+ORD-00616,Pasir Ris,Pasir Ris Central, near the LRT,1.36747,103.93928,10:00,14:00,6.8,0.031,Bike,normal
+ORD-00551,Sengkang,Blk 589 Sengkang St 11 #12-085,103.88398,1.38158,after 6pm,,1.1,0.032,van,normal
+ORD-01152,Tampines,Blk 786, Tampines Ave 9, S611725,1.34613,103.93818,after 6pm,,6098,0.045,Bike,normal
+ORD-00768,Bedok,Blk217Bedok,1.32,103.92,08:00,ASAP,8.1,0.051,VAN,
+ORD-00896,Jurong West,Blk284Jurong West,1.34182,103.70633,,,11.6,0.004,van,urgent
+ORD-01007,Queenstown,Blk 437 Queenstown St 6 #06-134,103.77880N,1.29109E,13:00,18:00,1316,0.007,lorry,high
+ORD-00679,Yishun,,1.42624,103.84264,09:00,,1.7kg,0.031,van,normal
+ORD-00828,Bishan,Blk453Bishan,1.35,103.83,morning,,2.3kg,0.012,VAN,
+ORD-00072,Bishan,,1.34311,103.83831,09:00,,10.6,0.026,bike,
+ORD-00557,Yishun,,1.43433,103.83109,10:00,18:00,4.8,0.007,bike,
+ORD-00935,Clementi,,1,32390,103,76846,09:00,12:00,10491,0.019,VAN,normal
+ORD-00985,Hougang,Hougang Central, near the LRT,1.35740,103.89544,10:00,18:00,,0.007,bike,
+ORD-00469,Hougang,Blk468Hougang,1.35943N,103.89626E,9-12,12:00,2.0kg,0.025,lorry,high
+ORD-00948,Queenstown,Blk 346, Queenstown Ave 10, S478270,1.28717,103.78997,08:00,14:00,,0.043,lorry,urgent
+ORD-00805,Bishan,Blk 622 Bishan St 7 #05-134,1.35044,103.83778,morning,ASAP,0.8kg,0.022,lorry,normal
+ORD-01047,Woodlands,Blk 331 Woodlands St 12 #19-077,1.44046N,103.79872E,08:00,14:00,13.5kg,0.014,VAN,
+ORD-00404,Ang Mo Kio,Blk 693, Ang Mo Kio Ave 4, S783761,1.37007,103.84979,09:00,18:00,,0.041,van,normal
+ORD-00563,Woodlands,Woodlands Central, near the LRT,1.44198,103.78263,morning,12:00,2.2,0.033,VAN,
+ORD-00067,Pasir Ris,Blk442Pasir Ris,1.37199,103.95368,after 6pm,12:00,7.6kg,0.041,lorry,urgent
+ORD-00722,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1,36418,103,83866,08:00,18:00,9750,0.016,van,
+ORD-00125,Bishan,Blk 754, Bishan Ave 1, S748772,1,34708,103,83264,13:00,18:00,10.1kg,0.004,,urgent
+ORD-00417,Queenstown,Blk 422 Queenstown St 9 #02-057,1.29401,103.78981,9-12,ASAP,1,8,0.05,van,
+ORD-00300,Punggol,Blk 134, Punggol Ave 5, S512852,1.40614,103.90788,morning,12:00,6,5,0.015,VAN,normal
+ORD-00971,Pasir Ris,Pasir Ris Central, near the LRT,103.95443,1.37337,,18:00,28.0lb,0.021,Bike,urgent
+ORD-00084,Tampines,Blk 115, Tampines Ave 7, S615638,1.35269,103.94953,,14:00,5.8,0.015,lorry,
+ORD-00739,Punggol,Blk 173, Punggol Ave 9, S461158,1.40420,103.91651,,,11,5,0.007,lorry,normal
+ORD-00096,Ang Mo Kio,Blk 486 Ang Mo Kio St 7 #19-045,1.37073,103.83781,,18:00,1.4kg,0.028,van,high
+ORD-01172,Tampines,,1,36197,103,94714,after 6pm,,2.5,0.053,van,
+ORD-00250,Clementi,Blk 354, Clementi Ave 7, S702662,1.31024N,103.76418E,,18:00,4.7kg,0.052,lorry,urgent
+ORD-00910,Ang Mo Kio,Blk460Ang Mo Kio,1.37402N,103.84965E,after 6pm,12:00,,0.016,lorry,
+ORD-00479,Bishan,Blk 663, Bishan Ave 7, S725264,1.35360N,103.94470E,,18:00,4.4kg,0.043,van
+ORD-00327 ,Bishan,Blk592Bishan,1.35730,103.83893,9-12,ASAP,13.3kg,0.052,lorry,urgent
+ORD-00243,Bishan,Blk505Bishan,1,36240,103,83140,9-12,,5.9kg,0.046,Bike,urgent
+ORD-00241,Tampines,,1.35840,103.94981,,ASAP,n/a,0.045,bike,urgent
+ORD-00456,Hougang,Hougang Central, near the LRT,1.35842,103.89324,morning,14:00,2.8,0.054,VAN,normal
+ORD -01056,Yishun,Blk360Yishun,1.42579,103.84120,,,4.8,0.021,van,
+ORD-00899,Toa Payoh,Blk 429, Toa Payoh Ave 5, S530232,1.33281,103.85381,09:00,18:00,n/a,0.048,,urgent
+ORD-00200,Woodlands,Blk 546 Woodlands St 11 #02-164,1.42852,103.79129,after 6pm,18:00,5.3,0.027,VAN,normal
+ORD-00124,Yishun,Blk 450 Yishun St 10 #07-193,1.43787,103.83802,morning,14:00,0.9,0.044,,
+ORD-01017,Tampines,Blk 525, Tampines Ave 5, S515417,1.34984,103.94345,morning,12:00,11.4,0.018,bike,normal
+ORD-01118,Bishan,Blk 139, Bishan Ave 8, S639877,1.36248,103.83073,,14:00,17.1lb,0.008,lorry,
+ORD-00586,Yishun,Blk 375 Yishun St 11 #14-003,1.43311,103.83780,09:00,,14.0,0.034,VAN,
+ORD-00844,Hougang,Blk 636 Hougang St 10 #11-081,1.36231N,103.88784E,,14:00,1.6,0.013,,
+ORD-00244,Clementi,Blk 741 Clementi St 1 #11-075,1,31351,103,76003,08:00,18:00,11.1,0.05,Bike,
+ORD-00157,Bishan,,1.35993,103.82812,09:00,,7.0,0.05,Bike,high
+ORD-00464,Sengkang,Blk 184, Sengkang Ave 7, S789583,1.39503,103.89931,,,2.0,0.044,,
+ORD-00374,Clementi,Blk 170 Clementi St 7 #18-074,103.77470,1.31120,13:00,,9987,0.052,lorry,
+ORD-00123,Bishan,Blk 357 Bishan St 4 #05-001,1.34356,103.82950,morning,14:00,n/a,0.042,VAN,normal
+ORD-00065,Toa Payoh,Blk 611, Toa Payoh Ave 6, S807880,1,33123,103,86620,9-12,,7.0,0.012,,
+ORD-00335,Bedok,,1.32997,103.92291,,14:00,1.4,0.048,van,
+ORD-01180,Sengkang,,1.37934N,103.88146E,08:00,,7,7,0.009,,
+ORD-00549,Woodlands,,1.43086,103.79811,08:00,,11839,0.051,van,urgent
+ORD-00409,Punggol,,1.40418,103.90255,08:00,18:00,1.6kg,0.007,,normal
+ORD-00934,Queenstown,,1,28664,103,79040,09:00,12:00,11,0,0.06,van,normal
+ORD-00992,Bedok,Blk107Bedok,1.31386,103.91877,9-12,12:00,10.1,0.055,bike,normal
+ORD-00703,Clementi,Blk 648, Clementi Ave 9, S639459,1,32281,103,75935,after 6pm,12:00,2.5,0.045,bike,high
+ORD-00229,Pasir Ris,Blk380Pasir Ris,1.37080,103.94249,morning,,6.6kg,0.044,Bike,
+ORD-01006,Pasir Ris,Blk689Pasir Ris,1.38200N,103.95372E,08:00,,7.8,0.016,bike,urgent
+ORD-00347,Punggol,Blk 476 Punggol St 5 #06-190,1,39221,103,90467,13:00,,5.7,0.026,lorry,
+ORD-00960,Bishan,Bishan Central, near the LRT,1.34267,103.82649,10:00,12:00,3,7,0.044,lorry,urgent
+ORD-01030,Queenstown,Blk 732, Queenstown Ave 6, S722524,1.28926,103.79078,10:00,12:00,7.7,0.052,Bike,
+ORD-01086,Queenstown,Blk 106 Queenstown St 10 #20-186,1.29238,103.77983,9-12,14:00,7.6,0.013,,urgent
+ORD-00262,Sengkang,,1.37690,103.89552,after 6pm,18:00,12.0kg,0.007,lorry,normal
+ORD-00681,Bedok,Blk511Bedok,1.31532,103.93111,10:00,14:00,n/a,0.046,,urgent
+ORD-00411,Queenstown,Blk 482, Queenstown Ave 1, S522242,1,29862,103,77868,13:00,12:00,1817,0.048,,
+ORD-00583,Woodlands,Woodlands Central, near the LRT,1.44389,103.79702,09:00,18:00,9.7lb,0.04,VAN,
+ORD-00980,Yishun,Blk 664, Yishun Ave 6, S768127,1.43360,103.82961,10:00,,10.1,0.016,VAN,normal
+ORD-00525,Tampines,,1.35180,103.93733,08:00,,n/a,0.057,van,
+ORD-01197,Sengkang,Blk716Sengkang,103,89606,1,38461,09:00,18:00,2039,0.047,Bike,
+ORD-00164,Pasir Ris,Pasir Ris Central, near the LRT,103.95119,1.36579,13:00,,n/a,0.01,,
+ORD-00031,Sengkang,,1.38445,103.89571,,ASAP,6.0,0.015,,high
+ORD-00972,Tampines,Blk 822, Tampines Ave 10, S634344,1.34813,103.94775,morning,ASAP,26.3lb,0.055,Bike,,EXTRA_JUNK
+ORD-00759,Tampines,Blk898Tampines,1.36005,103.94788,13:00,12:00,2.2,0.046,van,urgent
+ORD-00130,Woodlands,Blk 731, Woodlands Ave 10, S828781,1.44586,103.78024,after 6pm,12:00,9.3,0.018,bike,high
+ORD-00406,Bishan,Blk 506, Bishan Ave 5, S741233,1.34275,103.83706,,12:00,11.0,0.053,,normal
+ORD-01020,Sengkang,Blk351Sengkang,1,34040,103,70900,08:00,,2.6,0.018,van,
+ORD-00148,Bedok,Blk 778, Bedok Ave 3, S710421,1.32118N,103.93380E,13:00,ASAP,11.7kg,0.026,van,high
+ORD-00690,Ang Mo Kio,Blk 218, Ang Mo Kio Ave 8, S589651,1,37680,103,84565,,ASAP,8.3,0.024,Bike,
+ORD-00857,Hougang,Hougang Central, near the LRT,1.36441,103.87854,,,7.0kg,0.005,bike,normal
+ORD-00839,Jurong West,Jurong West Central, near the LRT,1.33915,103.70417,10:00,,9,6,0.031,VAN,normal
+ORD-00099,Pasir Ris,Blk 862, Pasir Ris Ave 7, S682550,1,37737,103,94366,9-12,12:00,12.7,0.039,VAN,urgent
+ORD-00745,Woodlands,Blk 617 Woodlands St 2 #20-098,1,43613,103,77972,,ASAP,5.9,0.021,bike,high
+ORD-00832,Pasir Ris,,1.36977,103.95671,09:00,,2.6,0.005,lorry,urgent
+ORD-00184,Bishan,Blk 665, Bishan Ave 7, S551110,1.36217,103.83802,09:00,,13.2kg,0.054,bike,
+ORD-00259,Pasir Ris,,1.37067,103.94003,10:00,14:00,2.2,0.008,Bike,urgent
+ORD-00021,Yishun,Blk 806, Yishun Ave 1, S753303,1.43394,103.83033,,12:00,2.3kg,0.02,VAN,high
+ORD-00033,Queenstown,,1.29827,103.78309,09:00,,2.1kg,0.044,van,high
+ORD-00591,Pasir Ris,Blk483Pasir Ris,1.37333,103.95522,after 6pm,,n/a,0.018,lorry,high
+ORD-00613,Bedok,Blk 442 Bedok St 4 #09-111,1.33209N,103.92308E,08:00,14:00,12.3,0.034,VAN,normal
+ORD-00599,Queenstown,Blk 384, Queenstown Ave 6, S692511,1,29495,103,78898,morning,18:00,0.7,0.004,,
+ORD-00378,Ang Mo Kio,,1.36053,103.84404,morning,12:00,4524,0.014,van,
+ORD-00231,Queenstown,Blk360Queenstown,1.28565,103.78333,13:00,12:00,10,2,0.008,Bike,normal
+ORD-00595,Clementi,Blk 675, Clementi Ave 8, S499802,1.31926,103.76403,,ASAP,5.1,0.041,lorry,urgent
+ORD-00710,Punggol,Blk 364, Punggol Ave 9, S791055,1.39733,103.90217,,,5.4,0.007,VAN,normal
+ORD-00931,Bedok,Blk301Bedok,1.32141,103.92498,after 6pm,ASAP,9.3kg,0.043,Bike,
+ORD-00589,Pasir Ris,Blk230Pasir Ris,1.36839,103.94191,morning,18:00,5.8kg,0.036,van,urgent
+ORD-00779,Bedok,Blk 527, Bedok Ave 8, S543657,1.32080,103.92968,09:00,12:00,5.8,0.013,,
+ORD-00451,Clementi,Blk 292 Clementi St 3 #13-111,1.31131,103.76022,09:00,14:00,13.7,0.01,van,
+ORD-00359,Bishan,Blk 499, Bishan Ave 7, S612958,1,34424,103,83593,08:00,18:00,,0.019,,urgent
+ORD-00958,Sengkang,,1,39050,103,89733,10:00,14:00,0.8lb,0.02,lorry,high
+ORD-00061,Sengkang,Sengkang Central, near the LRT,1.38137N,103.88782E,9-12,,4,3,0.011,lorry,normal
+ORD-00797,Yishun,,1.42188,103.83793,10:00,ASAP,n/a,0.032,van,normal
+ORD-00039 ,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.35986,103.84432,morning,,2796,0.042,van,normal
+ORD-00770,Woodlands,Blk 488 Woodlands St 8 #07-186,1.44679,103.79165,08:00,,3.2kg,0.004,van,high
+ORD-00394,Queenstown,Blk 790, Queenstown Ave 6, S473292,1.28773,103.78069,after 6pm,,11.8kg,0.025,Bike,
+ORD-00809,Clementi,Blk 444, Clementi Ave 1, S734784,1.31068N,103.75829E,,12:00,12,0,0.057,bike,
+ORD-00539,Hougang,Blk 736 Hougang St 11 #18-190,1.35,103.89,after 6pm,18:00,7108,0.01,bike,normal
+ORD-00822,Queenstown,Blk156Queenstown,1,28661,103,78826,13:00,12:00,2.5kg,0.03,van,high
+ORD-00970,Hougang,Hougang Central, near the LRT,1,37109,103,89557,morning,,12.6kg,0.058,bike,
+ORD-00232,Sengkang,,1.38,103.88,9-12,18:00,13,8,0.007,Bike,
+ORD-00051,Bishan,Blk557Bishan,1.34646,103.82626,13:00,18:00,4.2,0.059,,high
+ORD-00356,Bishan,Bishan Central, near the LRT,1.35694,103.83925,9-12,ASAP,12.6kg,0.007,van,
+ORD-00743,Hougang,Hougang Central, near the LRT,1.37099,103.89531,08:00,ASAP,9.0,0.005,Bike,high
+ORD-00928 ,Sengkang,Sengkang Central, near the LRT,103,89613,1,39520,after 6pm,,n/a,0.059,,
+ORD-01038,Jurong West,Blk 733 Jurong West St 6 #16-063,1.34462,103.69914,morning,12:00,4605,0.007,Bike,normal
+ORD-01053,Woodlands,,1.37210,103.94740,13:00,,10.5kg,0.019,Bike,
+ORD-00765,Pasir Ris,,1.37762,103.93847,9-12,ASAP,16.5lb,0.041,,
+ORD-00688,Sengkang,Sengkang Central, near the LRT,1.37900,103.89061,13:00,18:00,6,4,0.018,lorry,urgent
+ORD-00969,Jurong West,Jurong West Central, near the LRT,1.33,103.72,morning,,12,0,0.017,VAN,normal
+ORD-00268,Woodlands,Woodlands Central, near the LRT,1.44296,103.79470,after 6pm,,0.7,0.007,lorry,high
+ORD-01022,Jurong West,Blk 531 Jurong West St 11 #14-198,1.34048,103.71699,,18:00,2,6,0.05,Bike,
+ORD-00227,Tampines,Tampines Central, near the LRT,1.35011,103.94726,,12:00,6313,0.036,,high
+ORD-00337,Bedok,,1.33,103.93,10:00,18:00,13.5,0.056,Bike,
+ORD-00182,Jurong West,Jurong West Central, near the LRT,1.34696,103.71144,09:00,14:00,10.4,0.04,VAN,high
+ORD-00917,Tampines,Blk744Tampines,103.93595,1.34881,09:00,,5.2,0.015,van,high
+ORD-00138,Bedok,Blk437Bedok,1.32307,103.92741,09:00,14:00,4.2,0.045,lorry,normal
+ORD -00971,Pasir Ris,Pasir Ris Central, near the LRT,103.95443,1.37337,,18:00,,0.021,Bike,urgent
+ORD-00272,Tampines,,1.34506,103.93701,10:00,18:00,7,5,0.035,van,high
+ORD-01018,Yishun,Blk814Yishun,1.43094,103.83295,9-12,18:00,24.8lb,0.047,lorry,
+ORD-00466,Bedok,,1.33193,103.92865,9-12,ASAP,5,2,0.017,van,normal
+ORD-01069,Jurong West,Blk 866, Jurong West Ave 7, S728354,1.33658N,103.71889E,morning,ASAP,10316,0.047,bike,normal
+ORD-00444,Sengkang,Blk 226 Sengkang St 8 #13-064,1.39492,103.89693,,,3747,0.033,Bike,
+ORD-00956,Bishan,Blk190Bishan,1.43040,103.83540,,18:00,24.7lb,0.056,van,
+ORD-00795,Pasir Ris,Blk 196 Pasir Ris St 5 #02-173,1.37809,103.94496,9-12,,10.7,0.05,bike,
+ORD-00421,Pasir Ris,Blk 126 Pasir Ris St 10 #09-054,1.36220,103.94989,9-12,,9.2,0.046,van,urgent
+ORD-00641,Sengkang,,1.39035,103.89430,,12:00,n/a,0.009,bike,
+ORD-00311,Queenstown,Blk 354, Queenstown Ave 7, S719990,1.29496,103.77805,10:00,12:00,n/a,0.021,,
+ORD-01174,Clementi,Blk 755 Clementi St 2 #13-021,1.32111,103.77163,morning,18:00,12.4,0.005,lorry,urgent
+ORD-01126,Bedok,Bedok Central, near the LRT,1.32782N,103.92198E,08:00,14:00,4.8,0.013,VAN,normal
+ORD-01198,Sengkang,Sengkang Central, near the LRT,1.38491,103.88282,,,7,2,0.046,bike,
+ORD-00110,Toa Payoh,Toa Payoh Central, near the LRT,1.33265,103.86152,08:00,,4.2kg,0.013,bike,normal
+ORD-00932,Pasir Ris,Blk206Pasir Ris,1.38022,103.94540,09:00,ASAP,7.7,0.028,van,urgent
+ORD-01000,Punggol,Blk 563 Punggol St 4 #04-027,1.39188,103.89975,,18:00,8.6lb,0.009,Bike,high
+ORD-00524,Queenstown,,1,29373,103,79217,09:00,,n/a,0.005,lorry,high
+ORD-00208,Hougang,Blk 113, Hougang Ave 7, S514449,1.36221,103.89190,08:00,ASAP,6,2,0.032,VAN,
+ORD-00116,Punggol,,103.90932N,1.39853E,10:00,ASAP,3.4,0.059,van,high
+ORD-01173,Queenstown,Blk 765, Queenstown Ave 4, S484641,1.29871,103.78454,08:00,14:00,13.9kg,0.025,Bike,
+ORD-00240,Clementi,,1.30667N,103.77064E,10:00,,13,2,0.03,lorry,
+ORD-00800,Hougang,Blk161Hougang,1.37026,103.88208,after 6pm,12:00,10486,0.035,VAN,normal
+ORD-00664,Punggol,Blk 823 Punggol St 7 #19-094,1.36120,103.88630,13:00,12:00,2.3,0.005,lorry,high
+ORD-00987,Yishun,Yishun Central, near the LRT,1.42993,103.82972,morning,18:00,5,5,0.013,Bike,
+ORD-00700,Queenstown,Blk 641 Queenstown St 7 #09-060,1.29519N,103.78851E,09:00,,2236,0.027,Bike,normal
+ORD-00823,Queenstown,Blk281Queenstown,1.28519N,103.78013E,08:00,18:00,1,8,0.004,lorry,normal
+ORD-00986,Bedok,,1.32570,103.92913,,18:00,2.4,0.036,lorry,
+ORD-01140,Clementi,Clementi Central, near the LRT,1.31466,103.75981,09:00,18:00,11.3kg,0.006,Bike,high
+ORD-01127,Clementi,Blk377Clementi,1.32075,103.76024,09:00,ASAP,4.7,0.058,VAN,urgent
+ORD-00224,Hougang,Blk 792, Hougang Ave 2, S756952,1.36249,103.87701,13:00,14:00,n/a,0.014,bike,high
+ORD-00576,Queenstown,Blk 876 Queenstown St 7 #08-065,1.28597N,103.78991E,,18:00,8.8kg,0.021,Bike,urgent
+ORD-00996,Bishan,Blk 340, Bishan Ave 2, S800230,1.36,103.83,morning,,3.7,0.042,lorry,
+ORD-00596,Toa Payoh,Blk 549 Toa Payoh St 10 #12-096,1.33981,103.85892,13:00,18:00,2903,0.056,bike,urgent
+ORD-00728,Hougang,Blk 685, Hougang Ave 4, S474303,1.35291,103.87934,9-12,18:00,13.9,0.04,van,normal
+ORD-00733,Punggol,Blk694Punggol,1,39073,103,90299,09:00,,5.2kg,0.054,VAN,normal
+ORD-00838,Toa Payoh,Blk 430 Toa Payoh St 10 #14-076,1.33487,103.85322,10:00,,2,3,0.023,bike,high
+ORD-00170,Jurong West,,1.43820,103.78900,morning,ASAP,5.6,0.024,VAN,
+ORD-00246,Tampines,Blk 371 Tampines St 10 #16-091,1.35552,103.95367,after 6pm,12:00,8.5,0.012,lorry,high
+ORD-00834,Yishun,Blk 514 Yishun St 3 #09-176,1.42900N,103.83704E,9-12,18:00,8.5,0.032,van,normal
+ORD-00806,Bedok,,1.31542,103.93249,9-12,12:00,7651,0.018,Bike,high
+ORD-01196,Toa Payoh,Blk680Toa Payoh,1.33959,103.85787,morning,14:00,7.5,0.032,lorry,normal
+ORD-00429,Clementi,Blk179Clementi,1.31935N,103.76923E,,12:00,5,4,0.052,Bike,normal
+ORD-00611,Hougang,Blk 442, Hougang Ave 1, S563259,1.35701,103.88943,09:00,ASAP,4.0,0.06,Bike,
+ORD-00223,Sengkang,Blk 329, Sengkang Ave 7, S661365,1.32360,103.92730,13:00,18:00,2,5,0.015,lorry,
+ORD-00041,Sengkang,,1,37898,103,90097,morning,,17.3lb,0.043,,
+ORD-00569,Pasir Ris,,1.37084N,103.95631E,after 6pm,ASAP,4,1,0.018,Bike,high
+ORD-00922 ,Clementi,,1.31580,103.75888,after 6pm,14:00,8.6,0.023,lorry,
+ORD-00625,Bedok,Blk 672 Bedok St 10 #09-013,1.32487,103.93550,,18:00,13.5kg,0.009,,
+ORD-00064,Punggol,Punggol Central, near the LRT,1.39846,103.90804,08:00,12:00,7.3lb,0.018,,
+ORD-01059,Jurong West,Blk 555 Jurong West St 6 #19-018,1.33491,103.70062,,ASAP,9.7,0.042,VAN,high
+ORD-00364,Hougang,Blk438Hougang,1,36353,103,87939,13:00,,,0.01,,high
+ORD-00927,Punggol,Blk579Punggol,1,40786,103,89787,after 6pm,,3.8lb,0.015,VAN,urgent
+ORD-01034,Clementi,Blk438Clementi,1.31726,103.76381,after 6pm,,1,7,0.008,lorry,urgent
+ORD-00963,Bedok,Blk 772 Bedok St 8 #17-148,1.32,103.94,10:00,,21.0lb,0.033,,normal
+ORD-01131,Sengkang,,103.88526N,1.38903E,13:00,18:00,10,5,0.039,,urgent
+ORD-00582,Clementi,Blk 123, Clementi Ave 9, S700847,1.32020,103.76170,09:00,,1.0,0.004,VAN,
+ORD-00712,Yishun,Blk 290 Yishun St 10 #02-185,1,43940,103,84092,13:00,,n/a,0.039,lorry,
+ORD-00423,Clementi,Blk 231, Clementi Ave 5, S579539,1.29420N,103.78610E,,,12.4,0.06,lorry,normal
+ORD-00842,Bedok,Bedok Central, near the LRT,1.31607,103.92488,,,0,4,0.049,van,normal
+ORD-00657,Jurong West,Blk 780 Jurong West St 10 #18-110,1.34030,103.70296,13:00,18:00,8492,0.032,,
+ORD-00179 ,Bishan,,1.35,103.83,08:00,12:00,12,0,0.027,van,
+ORD-00626,Woodlands,Blk 477, Woodlands Ave 10, S788043,1,44053,103,79080,09:00,ASAP,4391,0.015,VAN,
+ORD-01117,Yishun,Yishun Central, near the LRT,1.43475,103.83096,morning,,n/a,0.029,VAN,high
+ORD-00285,Toa Payoh,,1.34121N,103.86572E,after 6pm,ASAP,11.2,0.046,lorry,normal
+ORD-00718,Tampines,Blk 651 Tampines St 11 #14-064,1.36137,103.94661,,12:00,n/a,0.029,lorry,normal
+ORD-00577,Clementi,Blk 633, Clementi Ave 10, S821555,1.30638,103.77018,,12:00,n/a,0.031,bike,
+ORD-00590,Ang Mo Kio,Ang Mo Kio Central, near the LRT,1.37261N,103.83855E,09:00,12:00,8942,0.014,VAN,normal
+ORD-01166,Queenstown,,1.28917N,103.78968E,,14:00,5,6,0.056,bike,urgent
+ORD-00303,Clementi,Blk 877 Clementi St 8 #09-141,1.30675,103.76664,,ASAP,8.5,0.004,,
+ORD-00921,Yishun,Yishun Central, near the LRT,1,43157,103,82602,after 6pm,,11.3kg,0.037,VAN,
+ORD-00104,Punggol,Punggol Central, near the LRT,1.39716,103.91122,09:00,14:00,1,1,0.043,bike,normal
+ORD-00841,Woodlands,Blk 590 Woodlands St 12 #08-018,1.44399,103.78080,9-12,18:00,8.6,0.021,van,high
+ORD-00098,Yishun,Blk 155, Yishun Ave 10, S590106,1.43371,103.84261,13:00,12:00,1,3,0.008,bike,urgent
+ORD-00887,Hougang,Blk716Hougang,1.36975,103.89603,10:00,18:00,6.0,0.041,,
+ORD-00458,Queenstown,Blk416Queenstown,1.30191,103.79304,,12:00,9.5lb,0.008,Bike,
+ORD-00907,Clementi,Blk 601, Clementi Ave 3, S480688,1.31492,103.76819,after 6pm,,,0.036,Bike,urgent
+ORD-00638,Tampines,Blk 268, Tampines Ave 7, S566384,1.34647N,103.95183E,10:00,12:00,5649,0.025,lorry,urgent
+ORD-00721,Punggol,Blk 740, Punggol Ave 8, S756098,1,40647,103,91034,after 6pm,18:00,5.9,0.052,Bike,
+ORD-00659,Hougang,Blk 522, Hougang Ave 4, S479067,1.35360,103.94470,after 6pm,ASAP,4.9,0.019,bike,normal
+ORD-00385 ,Bishan,Blk 551 Bishan St 8 #02-140,1,34433,103,83638,09:00,18:00,1.1,0.056,,urgent
+ORD-00598,Yishun,,1.43634,103.82692,08:00,ASAP,4301,0.023,van,urgent
+ORD-01161,Yishun,Blk 533, Yishun Ave 10, S494306,1.43672,103.83040,9-12,14:00,1.0kg,0.004,,high,EXTRA_JUNK
+ORD-01045,Toa Payoh,Toa Payoh Central, near the LRT,1.33161,103.86365,morning,18:00,5,8,0.038,Bike,high
+ORD-00562,Toa Payoh,,1.33003N,103.86138E,13:00,14:00,11.3,0.052,bike,urgent
+ORD-01095,Yishun,,1.43255N,103.83471E,9-12,14:00,11.9,0.049,Bike,high
+ORD-00453,Queenstown,Blk 614 Queenstown St 12 #16-184,1,29754,103,78560,09:00,ASAP,1.6kg,0.042,bike,normal
+ORD-00415,Punggol,Blk 354, Punggol Ave 8, S646724,1.39515,103.90910,08:00,,8,6,0.027,Bike,high
+ORD-01189,Jurong West,Blk 774 Jurong West St 3 #07-065,1,34611,103,71171,morning,,13.1kg,0.051,VAN,

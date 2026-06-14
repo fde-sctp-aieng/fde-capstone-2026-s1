@@ -1,0 +1,321 @@
+RETAILFLOW PRODUCT CATALOG - SIZING AND FIT DATA
+================================================
+
+PRODUCT: Classic Cotton T-Shirt
+SKU: TSH-001
+Price: $24.99
+Description: Everyday classic cotton t-shirt
+Sizes Available: XS, S, M, L, XL, XXL
+Fit Type: Regular/Standard
+Fit Description: 
+- True to size
+- Sits comfortably at chest and hips
+- Sleeves end mid-shoulder
+- Length: ends at hip for most builds
+
+Sizing Guide:
+- XS: Chest 32-34", Length 27"
+- S: Chest 35-37", Length 28"
+- M: Chest 38-40", Length 29"
+- L: Chest 41-43", Length 30"
+- XL: Chest 44-46", Length 31"
+- XXL: Chest 47-49", Length 32"
+
+Return Rate by Size: XS(28%), S(15%), M(8%), L(12%), XL(18%), XXL(22%)
+Common Complaints: "Shrunk after washing" (35%), "Tighter than expected" (20%), "Length too long" (15%)
+Care Instructions: Wash cold, lay flat to dry to prevent shrinkage
+
+---
+
+PRODUCT: Slim-Fit Jeans
+SKU: JNS-002
+Price: $79.99
+Description: Modern slim-fit denim with stretch
+Sizes Available: 28-40 (waist), 30-36 (inseam)
+Fit Type: Slim/Tailored
+Fit Description:
+- Runs slightly small (size up 1 size)
+- Stretchy fabric allows comfortable movement
+- Sits low on hips
+- Tapers to ankle
+- Contains 2% elastane for comfort
+
+Sizing Guide:
+- Size up 1 from normal jeans size
+- Waist: measure at natural waistline
+- Inseam: measure inside leg from crotch to ankle
+- First wash will shrink ~1" in length - account for this
+
+Fit Notes by Body Type:
+- Athletic/Muscular: May be tight in thighs, consider straight fit instead
+- Curvy/Pear Shape: Good hip coverage, accommodates curves
+- Tall: Full range of inseams available
+- Petite: May need hemming even in shortest inseam
+
+Return Rate by Size: 24%, higher for sizes below 30 and above 36
+Common Complaints: "Too tight in thighs" (40%), "Shrunk after wash" (25%), "Not enough stretch" (15%)
+Care Instructions: Cold wash, hang dry preferred, or tumble dry low
+
+---
+
+PRODUCT: Oversized Flannel Shirt
+SKU: SHT-003
+Price: $64.99
+Description: Cozy oversized flannel for layering
+Sizes Available: XS, S, M, L, XL, XXL
+Fit Type: Oversized/Relaxed
+Fit Description:
+- Intentionally oversized
+- Sits away from body
+- Perfect for layering
+- Sleeves run long for cuffing
+- Room through shoulders and chest
+
+Sizing Guide:
+- One or two sizes larger than usual shirt size
+- XS fits like regular S-M
+- S fits like regular M-L
+- Check chest measurement rather than just label size
+- Sleeves intentionally long (cuff recommended)
+
+Styling Tips:
+- Wear open over tee
+- Knot at waist for fitted look
+- Works for all body types
+- Great for broad shoulders (less constraint)
+
+Return Rate by Size: 12% (lowest return rate in catalog)
+Common Complaints: "Sleeves too long" (30%, but easily addressed), "Fits great" (70% positive feedback)
+Care Instructions: Warm wash, tumble dry medium
+
+---
+
+PRODUCT: Yoga Leggings - High Waist
+SKU: LEG-001
+Price: $89.99
+Description: Performance yoga leggings with high waistband
+Sizes Available: XS, S, M, L, XL
+Fit Type: Fitted/Compression
+Fit Description:
+- Runs true to size
+- High waistband (sits at true waist)
+- Compression/supportive feel
+- 4-way stretch fabric
+- Opaque (fully coverage)
+
+Sizing Guide:
+- Base on waist measurement, not dress size
+- XS: Waist 24-26", Hips 33-35"
+- S: Waist 26-28", Hips 36-38"
+- M: Waist 28-30", Hips 39-41"
+- L: Waist 30-32", Hips 42-44"
+- XL: Waist 32-34", Hips 45-47"
+
+Fit Notes:
+- For pear shapes (larger lower half): true to size or size up once
+- For apple shapes: runs comfortably at true size
+- For petite with curves: M might work better than sizing down
+- High waist = good stomach support
+
+Return Rate by Size: S(18%), M(15%), L(20%), XL(25%), XS(22%)
+Common Complaints: "Waistband too loose" (35%), "Rolls down" (20%), "Too tight at hips" (25%)
+Positive Feedback: "Perfect support" (65%), "Opaque is great" (80%)
+Care Instructions: Gentle wash, hang dry to maintain elasticity
+
+---
+
+PRODUCT: Casual Blazer
+SKU: BLZ-001
+Price: $199.99
+Description: Unstructured linen blazer for work and casual
+Sizes Available: XS, S, M, L, XL, XXL
+Fit Type: Relaxed/Unstructured
+Fit Description:
+- Soft, unstructured design
+- Sits comfortably through shoulders
+- Intentional drape (not tailored)
+- Runs slightly large (size down 1 if between sizes)
+- Sleeves can be rolled/pushed up
+
+Sizing Guide:
+- Base on chest measurement
+- XS: Chest 32-34"
+- S: Chest 35-37"
+- M: Chest 38-40"
+- L: Chest 41-43"
+- XL: Chest 44-46"
+- XXL: Chest 47-49"
+
+Fit Notes:
+- For pear shapes: good definition without being fitted
+- For apple shapes: drapes nicely, hides midsection
+- For athletic build: works well, good shoulder room
+- For curvy: emphasizes curves, can be styled over A-line dresses
+
+Shoulder Fit Critical: Sleeves should end at wrist crease, shoulder seam at natural shoulder point
+
+Return Rate by Size: 28% (higher - fit varies with body shape)
+Common Complaints: "Sleeves too long" (30%), "Not structured enough" (15%), "Runs too big" (25%)
+Positive: "Works with everything" (60%), "Comfortable all day" (55%)
+Care Instructions: Dry clean recommended for best results, spot clean acceptable
+
+---
+
+PRODUCT: Athletic Shorts
+SKU: SHT-004
+Price: $44.99
+Description: Lightweight moisture-wicking athletic shorts
+Sizes Available: XS, S, M, L, XL
+Fit Type: Athletic/Fitted
+Fit Description:
+- Runs true to size (some note slightly snug in thighs)
+- Built-in compression shorts (no separate lining)
+- High waistband (sits at natural waist)
+- Inseam: 5" (hits mid-thigh)
+- Moisture-wicking fabric
+
+Sizing Guide:
+- XS: Waist 24-26"
+- S: Waist 26-28"
+- M: Waist 28-30"
+- L: Waist 30-32"
+- XL: Waist 32-34"
+
+Fit Notes:
+- For athletic/muscular legs: true to size
+- For curvy lower half: size up for comfort
+- For pear shapes: consider size up in hips
+- Short inseam works best for taller athletes (above knee look)
+
+Return Rate by Size: 22% (size S and L highest)
+Common Complaints: "Too tight in thighs" (35%), "Waistband cuts in" (15%), "Too short/too long" (20%)
+Positive: "Great for running" (75%), "Stays in place" (80%)
+Care Instructions: Cold wash, hang dry to preserve stretch
+
+---
+
+PRODUCT: Maxi Dress
+SKU: DRS-001
+Price: $129.99
+Description: Flowy maxi dress for all seasons
+Sizes Available: XS, S, M, L, XL, XXL
+Fit Type: A-Line/Flowing
+Fit Description:
+- Runs small (size up 1-2 sizes)
+- Fitted bodice, flowy skirt
+- A-line silhouette flatters all shapes
+- Adjustable spaghetti straps (ties at shoulders)
+- Maxi length (reaches ankle)
+
+Sizing Guide:
+- Runs 1-2 sizes small
+- If you wear size M normally, try L or XL
+- Bust/Bodice measurement critical
+- Skirt intentionally loose (not tight)
+
+Fit Notes:
+- For pear shapes: A-line hides lower half width (excellent fit)
+- For apple shapes: fitted top balances, flowing skirt minimizes waist
+- For curvy: emphasizes curves nicely, very flattering
+- For tall: get XL minimum to avoid showing ankles
+
+Inseam/Length Note: Made for 5'8" average. Petite may need hemming, tall may be short.
+
+Return Rate by Size: 32% (highest in category - fit highly variable)
+Common Complaints: "Ran smaller than expected" (40%), "Bodice too loose/tight" (25%), "Length issues" (20%)
+Positive: "Flattering on all shapes" (75%), "Perfect for events" (70%)
+Care Instructions: Hand wash or gentle cycle, hang dry, may need steaming
+
+---
+
+PRODUCT: Denim Jacket
+SKU: JKT-001
+Price: $149.99
+Description: Classic denim jacket with stretch
+Sizes Available: XS, S, M, L, XL, XXL
+Fit Type: Standard/Classic
+Fit Description:
+- True to size
+- Relaxed fit through shoulders (good for broader builds)
+- Tapers slightly at waist
+- Sleeves end mid-wrist
+- Contains 3% elastane for give
+
+Sizing Guide:
+- Base on chest measurement
+- XS: Chest 32-34"
+- S: Chest 35-37"
+- M: Chest 38-40"
+- L: Chest 41-43"
+- XL: Chest 44-46"
+- XXL: Chest 47-49"
+
+Fit Notes:
+- For broad shoulders/athletic: excellent fit
+- For petite: XS-S recommended
+- For curvy: waist taper flatters
+- For tall: length may be slightly short (classic jacket length 24-25")
+
+Layering: Works over most shirt types, comfortable when buttoned or unbuttoned
+
+Return Rate by Size: 15% (solid fit across all sizes)
+Common Complaints: "Sleeves too short" (20%), "Too stiff initially" (15%)
+Positive: "Perfect classic fit" (80%), "Durable" (85%)
+Care Instructions: Wash cold, dry cool, will soften with time/washing
+
+---
+
+SIZING RECOMMENDATIONS BY BODY TYPE
+====================================
+
+Apple Shape (Weight around midsection):
+- Avoid fitted tops, choose flowing/oversized
+- High-waisted bottoms (pulls in waist)
+- Maxi dresses (A-line shape)
+- Blazers that drape
+- GOOD FITS: Oversized Flannel (SHT-003), Casual Blazer (BLZ-001), Maxi Dress (DRS-001)
+- AVOID: Yoga Leggings in high-waist, fitted t-shirts
+
+Pear Shape (Heavier lower half):
+- A-line bottoms, flowing skirts
+- Tops that hit at hip or longer
+- Avoid tight leggings (unless size up)
+- Darker colors/patterns on bottom
+- GOOD FITS: Maxi Dress (DRS-001), Oversized Flannel (SHT-003), Yoga Leggings sized up
+- AVOID: Slim-fit jeans in true size
+
+Hourglass (Balanced proportions):
+- Everything tends to work
+- Emphasize waist with belts/fitted tops
+- Can wear both fitted and oversized
+- GOOD FITS: All products generally work
+- Consider: Yoga Leggings, Slim-fit Jeans (true size)
+
+Athletic/Muscular (Less curves):
+- Fitted styles work well
+- Can pull off boyish fits
+- Avoid oversized (can drown figure)
+- GOOD FITS: Slim-fit Jeans, Athletic Shorts, Yoga Leggings
+- AVOID: Heavily oversized items
+
+Curvy (Balanced with pronounced curves):
+- Fitted styles emphasize shape
+- A-line/flowing for balance
+- High-waisted options
+- GOOD FITS: Maxi Dress, Yoga Leggings, Slim-fit Jeans (size up), Casual Blazer
+- AVOID: Super oversized (loses definition)
+
+Petite (Under 5'4"):
+- Fitted/tailored better than oversized
+- Shorter inseams important
+- Avoid maxi (need hemming)
+- Crops and shorter lengths work
+- GOOD FITS: Classic Cotton T-shirt, Athletic Shorts, Slim-fit Jeans (proper inseam)
+- AVOID: Maxi Dress, long oversized items
+
+Tall (Over 5'9"):
+- Full length bottoms essential
+- Avoid cropped items
+- Oversized can work well
+- GOOD FITS: Maxi Dress (XL+), Oversized Flannel, Slim-fit Jeans (full range available)
+- AVOID: Standard inseam jeans (too short)

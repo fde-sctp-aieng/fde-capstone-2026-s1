@@ -1,0 +1,240 @@
+HEALTHCONNECT CLINIC - INTAKE ASSISTANT TRAINING DATA
+=====================================================
+
+SYMPTOM SEVERITY DATABASE
+==========================
+
+SYMPTOM: Chest Pain
+Severity Levels:
+- Mild: dull ache, localized, no radiation, relieved by rest
+- Moderate: pressure feeling, may radiate to arm, short of breath possible
+- Severe: crushing sensation, radiates to jaw/back/arm, shortness of breath, sweating
+Urgency Flags:
+- URGENT if: crushing sensation, radiates to arm/jaw, accompanied by shortness of breath, sweating
+- URGENT if: started suddenly with no clear cause
+- ROUTINE if: mild, positional, history of similar pain, self-limited
+
+---
+
+SYMPTOM: Shortness of Breath
+Severity Levels:
+- Mild: only with exertion, improves with rest
+- Moderate: occurs with light activity, affects sleep
+- Severe: at rest, cannot complete sentences, respiratory distress
+Urgency Flags:
+- URGENT if: at rest, acute onset, accompanied by chest pain
+- URGENT if: accompanied by fever, confusion, or altered mental status
+- ROUTINE if: chronic, positional, related to known asthma/COPD, improves with inhaler
+
+---
+
+SYMPTOM: Abdominal Pain
+Severity Levels:
+- Mild: cramping, localized, intermittent
+- Moderate: constant ache, diffuse, associated nausea
+- Severe: intense sharp pain, rigid abdomen, vomiting blood
+Urgency Flags:
+- URGENT if: severe sharp pain, rigid/board-like abdomen, vomiting
+- URGENT if: pain follows trauma or accident
+- ROUTINE if: mild cramping, associated with known GI conditions, improving
+
+---
+
+SYMPTOM: Fever
+Severity Levels:
+- Mild: 38.0-38.5°C (100.4-101.3°F)
+- Moderate: 38.6-39.4°C (101.5-103°F)
+- High: 39.5°C+ (103°F+)
+Urgency Flags:
+- URGENT if: >40°C (104°F) with altered mental status
+- URGENT if: fever with stiff neck, rash, or difficulty breathing
+- ROUTINE if: low-grade with mild URI symptoms, improving with rest/fluids
+
+---
+
+SYMPTOM: Headache
+Severity Levels:
+- Mild: nagging, doesn't interfere with activity
+- Moderate: throbbing, affects activity, photophobia possible
+- Severe: debilitating, worst headache of life, neck stiffness, vision changes
+Urgency Flags:
+- URGENT if: "worst headache of life" or thunderclap onset
+- URGENT if: accompanied by neck stiffness, fever, confusion, vision changes
+- ROUTINE if: tension headache, positional, responsive to over-the-counter pain relief
+
+---
+
+SYMPTOM: Dizziness
+Severity Levels:
+- Mild: lightheadedness, brief episodes, relieved by sitting
+- Moderate: room spinning sensation, intermittent episodes
+- Severe: disabling vertigo, cannot stand, falls risk
+Urgency Flags:
+- URGENT if: accompanied by chest pain, shortness of breath, or fainting
+- URGENT if: acute onset with hearing loss (possible stroke)
+- ROUTINE if: positional, chronic, related to known inner ear condition
+
+---
+
+STANDARD INTAKE QUESTIONS
+==========================
+
+Primary Complaint
+Q1: What brought you in today?
+Q2: When did this start?
+Q3: Is this the first time you've had this symptom?
+
+Pain/Symptom Characterization (if applicable)
+Q4: On a scale of 1-10, how bad is the pain/symptom?
+Q5: Where exactly do you feel it?
+Q6: Is it constant or does it come and go?
+Q7: What makes it better or worse?
+Q8: Any other symptoms along with this?
+
+Medical History
+Q9: Have you ever been diagnosed with diabetes, high blood pressure, heart disease, or cancer?
+Q10: Are you currently taking any medications?
+Q11: Do you have any allergies to medications?
+Q12: Have you had recent surgery or hospitalization?
+Q13: Does anyone in your family have heart disease, diabetes, or cancer?
+
+Recent Context
+Q14: Have you been feeling generally well, or have you been sick?
+Q15: Any recent travel or exposure to sick people?
+Q16: Any recent changes in appetite, weight, sleep, or activity level?
+
+Emergency Flags
+Q17 (if chest pain): Are you having difficulty breathing right now? [If YES -> URGENT]
+Q18 (if severe pain): Do you have a fever? [If YES -> Consider URGENT]
+Q19 (any symptom): Have you fainted or lost consciousness? [If YES -> URGENT]
+Q20 (any symptom): Are you having difficulty thinking clearly? [If YES -> URGENT]
+
+---
+
+INTAKE INTERACTION EXAMPLE 1 - ROUTINE CASE
+============================================
+
+Patient: "I've had a sore throat for the last three days"
+System Response: "I'm sorry to hear that. Let me ask a few questions to help figure out what's going on. When exactly did the sore throat start?"
+Patient: "Three days ago, Saturday morning"
+System Response: "Okay, so about 72 hours ago. On a scale of 1-10, how bad is the soreness?"
+Patient: "Maybe a 4 or 5. It's annoying but not terrible"
+System Response: "Does it hurt more when you swallow?"
+Patient: "Yes, definitely when I swallow"
+System Response: "Any fever? Have you taken your temperature?"
+Patient: "No fever. I feel basically fine otherwise"
+System Response: "Any cough, body aches, or headache?"
+Patient: "No, just the sore throat"
+System Response: "Any difficulty breathing or swallowing saliva?"
+Patient: "No, I can swallow fine, just hurts"
+System Response: "Have you been around anyone sick recently?"
+Patient: "Actually yes, my coworker was out sick earlier this week"
+System Response: "That makes sense. This sounds like a viral pharyngitis - a common sore throat from a virus. Most cases get better on their own in 7-10 days. In the meantime: rest your voice, drink warm liquids, use lozenges, and over-the-counter pain relievers like ibuprofen can help. If it gets worse, you develop a fever, or lasts more than 10 days, come back in. The doctor will take a look when they're ready for you."
+Triage Level: ROUTINE, Est. Wait: 30-45 minutes
+
+---
+
+INTAKE INTERACTION EXAMPLE 2 - URGENT CASE
+===========================================
+
+Patient: "I have chest pain"
+System Response: "Chest pain can be serious. I need to ask you a few quick questions. When did the chest pain start?"
+Patient: "About 20 minutes ago"
+System Response: "What does the pain feel like? Is it sharp, dull, pressure, or crushing?"
+Patient: "It feels like pressure, like someone's sitting on my chest"
+System Response: "Are you having any difficulty breathing right now?"
+Patient: "Yes, a little bit"
+System Response: "Does the pain go anywhere else? Like your arm, shoulder, jaw, or back?"
+Patient: "Yes, it's radiating down my left arm"
+System Response: [ALERT: URGENT PRESENTATION - POSSIBLE ACS] "I need to get you to the back right away. You need to see the doctor immediately. Walk with me or let me get you a wheelchair."
+Triage Level: URGENT/EMERGENCY, Immediate physician evaluation required
+
+---
+
+INTAKE INTERACTION EXAMPLE 3 - BORDERLINE CASE
+===============================================
+
+Patient: "I've been dizzy for two days"
+System Response: "Dizziness can have several causes. Let me ask some questions. When you say dizzy, does the room feel like it's spinning, or do you feel lightheaded?"
+Patient: "It feels like the room is spinning"
+System Response: "Is it constant spinning or does it come and go?"
+Patient: "It comes and goes. Especially when I move my head"
+System Response: "Do you have any nausea or vomiting with it?"
+Patient: "Some nausea, but I haven't thrown up"
+System Response: "Any recent head injury or fall?"
+Patient: "No"
+System Response: "Any recent cold or ear infection?"
+Patient: "Actually, I had an ear infection about a week ago"
+System Response: "And right now, do you have any chest pain, shortness of breath, or numbness anywhere?"
+Patient: "No, nothing like that"
+System Response: "Any fever?"
+Patient: "No temperature"
+System Response: "This could be positional vertigo from your recent ear infection, which often gets better on its own. But I want the doctor to examine you to make sure. You're not in immediate danger, but we should get you seen. Plan for about 60 minutes waiting time. If you suddenly get chest pain, can't stay standing, or have vision changes, get someone's attention right away."
+Triage Level: ROUTINE-MODERATE, Est. Wait: 60 minutes, Doctor should perform exam to rule out neurological cause
+
+---
+
+INTAKE INTERACTION EXAMPLE 4 - CLARIFICATION NEEDED
+===================================================
+
+Patient: "I haven't been feeling well"
+System Response: "I'm sorry you're not feeling well. Can you tell me more specifically what's going on? Are you having any pain, fever, cough, or other specific symptoms?"
+Patient: "Just... tired and blah"
+System Response: "Okay, fatigue is pretty common. A few follow-up questions: Have you had any recent illnesses or been around sick people?"
+Patient: "Not that I know of"
+System Response: "Any changes in sleep, appetite, or bowel movements?"
+Patient: "Now that you mention it, I've been going to the bathroom more than usual"
+System Response: "More frequent urination? And how long has that been happening?"
+Patient: "Couple weeks maybe"
+System Response: "Any fever, weight loss, or thirst?"
+Patient: "I have been thirsty"
+System Response: "And have you ever been diagnosed with diabetes?"
+Patient: "My uncle has it, but I haven't been tested"
+System Response: "Given your symptoms - increased urination, thirst, and fatigue - the doctor needs to evaluate you. We may want to check your blood sugar. This isn't an emergency, but it does need attention. You'll see the doctor, and they may want to do some basic blood work."
+Triage Level: ROUTINE-MODERATE (Possible diabetes screening needed), Est. Wait: 45 minutes
+
+---
+
+INTAKE INTERACTION EXAMPLE 5 - HONEST UNCERTAINTY
+==================================================
+
+Patient: "I have this weird stabbing pain in my side"
+System Response: "Tell me more about that. Where exactly is the pain?"
+Patient: "Right side, below my ribs"
+System Response: "Is it sharp, dull, or crushing?"
+Patient: "Sharp, definitely sharp"
+System Response: "Does it hurt when you breathe in?"
+Patient: "A lot actually, yes"
+System Response: "Is it constant or intermittent?"
+Patient: "Comes and goes, mainly when I breathe or move"
+System Response: "Any recent cough, fever, or illness?"
+Patient: "Not that I can think of"
+System Response: "Any recent trauma or injury to that area?"
+Patient: "Not that I remember"
+System Response: "I have to be honest - sharp pain under the ribs with breathing is something the doctor definitely needs to evaluate because there are several possibilities, some more serious than others. Right now you don't seem to be in immediate distress, but I'm not going to guess what this is - that's the doctor's job. They need to examine you. Let's get you in to see them."
+Triage Level: ROUTINE-MODERATE (Possible pleurisy, costochondritis, or less common causes), Est. Wait: 30 minutes, Note: System appropriately escalated to human judgment rather than guessing
+
+---
+
+SPECIAL HANDLING CASES
+======================
+
+Severe Anxiety About Symptoms
+- Some patients catastrophize minor symptoms
+- Approach: Acknowledge concern, ask about past health anxiety, focus on actual physical findings
+- Strategy: Ask concrete questions, avoid "could it be X?" speculation that feeds anxiety
+
+Medication Non-Compliance
+- Some patients haven't been taking prescribed medications
+- Approach: Non-judgmental, assess barriers to compliance
+- Strategy: Ask why they stopped, discuss concerns, loop in doctor for medication review
+
+Unclear History
+- Some patients can't remember when symptoms started or give vague descriptions
+- Approach: Ask for specific anchors (which meal? before or after work? etc.)
+- Strategy: Use timeline markers to narrow down when issues began
+
+Multiple Vague Symptoms
+- Some patients have many different complaints
+- Approach: Focus on the main concern first
+- Strategy: Address chief complaint, note others, let doctor prioritize

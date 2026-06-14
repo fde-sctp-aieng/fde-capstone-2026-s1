@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv -diff
+*.txt -diff linguist-documentation
+*.svg text
+*.png binary
+docs/** linguist-documentation
+instructor_docs/** linguist-documentation

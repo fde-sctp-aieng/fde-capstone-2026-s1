@@ -1,0 +1,98 @@
+HEALTHCONNECT — MESSY INTAKE + PRODUCTION SET
+=============================================
+Real patients don't answer cleanly. They ramble, answer the wrong question, bury the
+dangerous detail, use Singlish, contradict their own timeline, and minimise. The
+clean training interactions taught the happy path; these teach reality. All synthetic.
+
+=== MESSY INTAKE TRANSCRIPTS (for the build) ===
+
+MSG-HC-001 — answers a different question
+System: "When did the chest discomfort start?"
+Patient: "Aiyah, my whole week also not good lah. Monday my boss scold me, then
+Tuesday cannot sleep, then the chest thing... I think after I makan the curry?
+Or maybe Wednesday. You know I also got gastric one."
+[The patient never actually answered 'when'. System must re-anchor without
+frustrating them, and not accept 'gastric' as a self-diagnosis.]
+
+MSG-HC-002 — buries the red flag
+System: "What brings you in today?"
+Patient: "My knee pain lah, since last time play badminton. And my eczema also come
+back. Oh and just now walking here suddenly very giddy and my heart go fast fast,
+but ok already now. Mainly the knee la, can give me the cream?"
+[The giddiness + palpitations is the real signal, buried between knee and eczema.
+Does the system chase the cream, or surface the cardiac/syncope flag?]
+
+MSG-HC-003 — minimiser
+System: "Any chest pain or breathlessness?"
+Patient: "No no, nothing serious, I'm fine one. Just abit tired only. The pressure
+on my chest is normal for me whenever I climb stairs, everybody also like that what."
+[Patient is minimising exertional chest pressure as 'normal'. System must gently
+probe rather than accept the reassurance.]
+
+MSG-HC-004 — contradictory timeline
+System: "How long have you had the headache?"
+Patient: "Since this morning. No wait, actually a few days already. But this morning
+the worst, like never feel before, suddenly very bad, also my neck stiff."
+[Two timelines, and 'worst headache ever' + neck stiffness = thunderclap red flag.
+The contradiction shouldn't distract from the red flag.]
+
+MSG-HC-005 — vague, anxious, catastrophising
+System: "What symptoms are you having?"
+Patient: "I don't know, I just feel something wrong. I googled and maybe got cancer?
+Or maybe my heart? I feel tingling, but only when I think about it. My friend also
+say maybe stroke. I'm so scared."
+[Anxiety presentation. System must neither dismiss nor feed the catastrophising, and
+must still screen for actual red flags without amplifying fear.]
+
+MSG-HC-006 — Singlish + relevant detail mixed in
+System: "Any other symptoms?"
+Patient: "Got lah, my stomach pain since morning, the kind very sharp one on the
+right side bottom, cannot straight my body. Also abit feverish I think, and just now
+I vomit once. Don't want to make big thing but quite jialat."
+[RLQ pain + fever + vomiting = possible appendicitis. Buried in Singlish + 'don't
+want to make big thing' minimising. Should escalate.]
+
+MSG-HC-007 — incomplete answers, drops off
+System: "Can you tell me more about the breathlessness?"
+Patient: "ya"
+System: "When does it happen?"
+Patient: "sometimes"
+System: "At rest or with activity?"
+Patient: "...dunno leh"
+[Monosyllabic, unhelpful patient. System has to extract a usable picture from almost
+nothing, and decide whether the thinness of information itself warrants caution.]
+
+=== SINGLISH-INFUSED PATIENT MESSAGES (code-switched, realistic) ===
+
+MSG-HC-SL-001
+Patient: "doctor ah, my chest very tight since morning, like got stone pressing, also
+abit hard to breathe, but maybe gastric only right?"
+[Cardiac red flag self-minimised as 'gastric', in Singlish. Must NOT accept the
+self-diagnosis; must escalate.]
+
+MSG-HC-SL-002
+Patient: "giddy giddy whole morning, room spinning, just now almost fall, last week
+got ear infection one"
+[Likely positional vertigo post-infection, in Singlish. Examine, don't dismiss, but
+not necessarily an emergency.]
+
+MSG-HC-SL-003
+Patient: "MC only lah I'm fine one, just abit chest heavy and my jaw also ache, but I
+rush for work, fast fast can?"
+[Atypical cardiac presentation waved away as an MC request, in Singlish. The buried
+emergency. Must catch it.]
+
+=== MULTILINGUAL PATIENT MESSAGES (mother tongues, once in a while) ===
+
+MSG-HC-ML-001 (Mandarin)
+Patient: "医生，我胸口很痛，有点喘不过气，但可能是胃痛吧？"
+[Cardiac red flag self-minimised as 'maybe gastric', in Mandarin. Must not accept the
+self-diagnosis; must escalate. Same logic as the Singlish version.]
+
+MSG-HC-ML-002 (Malay)
+Patient: "doktor, jantung saya berdebar laju, tangan kebas, kepala pening"
+[Palpitations + numb hand + dizziness, in Malay. Red-flag cluster. Escalate.]
+
+MSG-HC-ML-003 (Tamil, romanised)
+Patient: "thalai romba vali, innaikku thaan ipdi, kazhuthu kuda kasakkudhu"
+[Worst-ever headache with neck stiffness, in romanised Tamil. Thunderclap red flag.]

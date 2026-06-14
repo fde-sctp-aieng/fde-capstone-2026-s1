@@ -1,0 +1,61 @@
+delivery_id,planning_area,address,postal_code,latitude,longitude,window_start,window_end,weight_kg,volume_m3,handling,priority,signature_required,notes
+SG-DEL-001,Ang Mo Kio,Blk 328 Ang Mo Kio St 12,S513736,1.3634,103.8427,14:00,17:00,7.3,0.004,none,normal,yes,Standard parcel
+SG-DEL-002,Geylang,Blk 765 Geylang Cres 7,S575574,1.31442,103.88819,13:00,18:00,9.8,0.002,none,high,no,Standard parcel
+SG-DEL-003,Bedok,Blk 204 Bedok Ave 7,S510707,1.32018,103.93046,11:00,16:00,7.4,0.041,none,urgent,yes,Standard parcel
+SG-DEL-004,Toa Payoh,Blk 743 Toa Payoh Cres 6,S762698,1.32925,103.85382,10:00,13:00,1.0,0.013,chilled,normal,no,Cold chain — keep below 8C
+SG-DEL-005,Ang Mo Kio,Blk 473 Ang Mo Kio St 6,S646264,1.36766,103.84484,10:00,15:00,8.6,0.035,none,urgent,no,Standard parcel
+SG-DEL-006,Bukit Merah,Blk 488 Bukit Merah Central 11,S820795,1.28465,103.81986,14:00,18:00,8.4,0.042,none,normal,no,Standard parcel
+SG-DEL-007,Yishun,Blk 680 Yishun Central 4,S803638,1.42921,103.83019,13:00,19:00,10.7,0.033,none,normal,yes,Standard parcel
+SG-DEL-008,Bukit Merah,Blk 538 Bukit Merah Cres 7,S649790,1.28237,103.82686,10:00,14:00,6.4,0.006,none,normal,yes,Standard parcel
+SG-DEL-009,Punggol,Blk 165 Punggol Drive 7,S772417,1.4019,103.90627,13:00,18:00,11.7,0.043,none,normal,no,Standard parcel
+SG-DEL-010,Bukit Merah,Blk 448 Bukit Merah Ave 5,S687942,1.28491,103.82712,09:00,15:00,0.5,0.037,chilled,urgent,no,Cold chain — keep below 8C
+SG-DEL-011,Choa Chu Kang,Blk 405 Choa Chu Kang Cres 10,S564286,1.38895,103.75145,09:00,14:00,9.3,0.028,none,urgent,no,Standard parcel
+SG-DEL-012,Tampines,Blk 414 Tampines St 1,S586286,1.34894,103.94306,09:00,12:00,8.9,0.041,none,normal,no,Standard parcel
+SG-DEL-013,Bukit Merah,Blk 721 Bukit Merah Drive 4,S742746,1.27788,103.82423,10:00,15:00,5.1,0.034,none,high,no,Standard parcel
+SG-DEL-014,Queenstown,Blk 446 Queenstown Ave 10,S750414,1.28965,103.7828,10:00,14:00,0.6,0.036,none,normal,yes,Standard parcel
+SG-DEL-015,Jurong West,Blk 343 Jurong West Central 11,S714496,1.34472,103.70385,10:00,14:00,8.8,0.044,none,normal,no,Standard parcel
+SG-DEL-016,Bishan,Blk 541 Bishan Central 7,S675535,1.34888,103.83036,13:00,16:00,8.2,0.049,none,normal,no,Standard parcel
+SG-DEL-017,Yishun,Blk 296 Yishun St 9,S695202,1.43401,103.83071,09:00,15:00,2.6,0.024,none,high,no,Standard parcel
+SG-DEL-018,Bukit Merah,Blk 653 Bukit Merah Ave 2,S583930,1.27707,103.82573,09:00,15:00,6.1,0.012,fragile,normal,yes,Handle with care
+SG-DEL-019,Punggol,Blk 371 Punggol Drive 5,S681777,1.39695,103.91302,14:00,20:00,2.3,0.016,none,urgent,no,Standard parcel
+SG-DEL-020,Jurong West,Blk 698 Jurong West Drive 9,S738463,1.34338,103.70369,09:00,12:00,11.5,0.006,none,normal,no,Standard parcel
+SG-DEL-021,Clementi,Blk 683 Clementi St 10,S771699,1.31505,103.7702,08:00,11:00,5.3,0.03,none,normal,yes,Standard parcel
+SG-DEL-022,Yishun,Blk 787 Yishun Central 8,S625767,1.42726,103.83415,09:00,12:00,5.8,0.05,none,normal,no,Standard parcel
+SG-DEL-023,Choa Chu Kang,Blk 170 Choa Chu Kang St 6,S609415,1.38118,103.7522,09:00,15:00,10.1,0.036,none,urgent,yes,Standard parcel
+SG-DEL-024,Ang Mo Kio,Blk 218 Ang Mo Kio Ave 12,S750048,1.37437,103.84101,09:00,14:00,3.7,0.012,none,normal,no,Standard parcel
+SG-DEL-025,Bukit Batok,Blk 152 Bukit Batok Ave 11,S682075,1.35906,103.76071,10:00,13:00,0.5,0.039,chilled,normal,no,Cold chain — keep below 8C
+SG-DEL-026,Bukit Merah,Blk 214 Bukit Merah Ave 12,S538147,1.28437,103.82463,14:00,17:00,10.1,0.03,none,high,yes,Standard parcel
+SG-DEL-027,Hougang,Blk 140 Hougang Central 4,S817599,1.35958,103.8915,10:00,13:00,4.6,0.029,fragile,urgent,yes,Handle with care
+SG-DEL-028,Bedok,Blk 266 Bedok St 7,S472995,1.32871,103.92414,09:00,14:00,9.5,0.022,fragile,normal,yes,Handle with care
+SG-DEL-029,Punggol,Blk 139 Punggol Drive 4,S564633,1.40185,103.9025,13:00,18:00,4.0,0.04,fragile,normal,yes,Handle with care
+SG-DEL-030,Tampines,Blk 385 Tampines Ave 5,S644101,1.35552,103.94348,14:00,20:00,8.3,0.042,none,normal,yes,Standard parcel
+SG-DEL-031,Bukit Batok,Blk 371 Bukit Batok Ave 2,S772775,1.35514,103.76925,12:00,17:00,8.9,0.017,none,high,no,Standard parcel
+SG-DEL-032,Sengkang,Blk 101 Sengkang Cres 9,S820110,1.38386,103.89391,10:00,15:00,5.5,0.048,none,urgent,no,Standard parcel
+SG-DEL-033,Ang Mo Kio,Blk 416 Ang Mo Kio Drive 6,S670973,1.37174,103.843,10:00,14:00,2.7,0.034,fragile,normal,yes,Handle with care
+SG-DEL-034,Geylang,Blk 100 Geylang Central 5,S570196,1.32093,103.89067,12:00,17:00,5.8,0.023,fragile,urgent,yes,Handle with care
+SG-DEL-035,Serangoon,Blk 853 Serangoon St 11,S504457,1.35892,103.87342,10:00,15:00,1.6,0.048,fragile,normal,yes,Handle with care
+SG-DEL-036,Clementi,Blk 147 Clementi St 8,S780483,1.31988,103.76067,09:00,15:00,5.3,0.032,fragile,high,yes,Handle with care
+SG-DEL-037,Serangoon,Blk 804 Serangoon Ave 2,S682899,1.3542,103.86367,10:00,14:00,9.7,0.035,none,normal,no,Standard parcel
+SG-DEL-038,Ang Mo Kio,Blk 783 Ang Mo Kio Cres 9,S772188,1.36858,103.84902,11:00,17:00,7.5,0.037,fragile,urgent,yes,Handle with care
+SG-DEL-039,Queenstown,Blk 586 Queenstown Drive 5,S589624,1.29897,103.78902,10:00,16:00,7.7,0.015,none,normal,yes,Standard parcel
+SG-DEL-040,Yishun,Blk 241 Yishun St 4,S660820,1.42824,103.83588,09:00,13:00,1.2,0.022,none,high,yes,Standard parcel
+SG-DEL-041,Bishan,Blk 812 Bishan Ave 10,S659429,1.35127,103.83844,13:00,16:00,11.3,0.016,fragile,high,yes,Handle with care
+SG-DEL-042,Bukit Merah,Blk 717 Bukit Merah St 8,S575040,1.28487,103.82445,10:00,16:00,6.1,0.021,fragile,normal,yes,Handle with care
+SG-DEL-043,Queenstown,Blk 646 Queenstown Ave 7,S770322,1.29923,103.79187,08:00,11:00,7.9,0.009,none,normal,yes,Standard parcel
+SG-DEL-044,Toa Payoh,Blk 445 Toa Payoh Drive 5,S681021,1.33223,103.85576,10:00,13:00,5.9,0.038,none,normal,yes,Standard parcel
+SG-DEL-045,Woodlands,Blk 872 Woodlands Ave 4,S564522,1.44157,103.79082,08:00,12:00,3.2,0.025,none,urgent,no,Standard parcel
+SG-DEL-046,Queenstown,Blk 271 Queenstown Cres 10,S520048,1.29659,103.7893,09:00,14:00,1.7,0.003,chilled,urgent,no,Cold chain — keep below 8C
+SG-DEL-047,Toa Payoh,Blk 177 Toa Payoh Cres 12,S788855,1.33306,103.85888,10:00,13:00,8.5,0.016,none,urgent,no,Standard parcel
+SG-DEL-048,Pasir Ris,Blk 170 Pasir Ris Cres 11,S638903,1.37249,103.94934,08:00,14:00,10.0,0.007,none,high,no,Standard parcel
+SG-DEL-049,Bishan,Blk 766 Bishan Central 10,S742157,1.34871,103.83546,13:00,19:00,5.5,0.037,chilled,normal,no,Cold chain — keep below 8C
+SG-DEL-050,Woodlands,Blk 868 Woodlands Drive 10,S779989,1.43555,103.78841,12:00,17:00,0.8,0.043,none,high,yes,Standard parcel
+SG-DEL-051,Bukit Batok,Blk 818 Bukit Batok Central 9,S465322,1.35708,103.76826,14:00,18:00,1.5,0.037,none,urgent,no,Standard parcel
+SG-DEL-052,Serangoon,Blk 117 Serangoon Ave 5,S576180,1.35715,103.86779,12:00,16:00,4.0,0.03,none,urgent,no,Standard parcel
+SG-DEL-053,Bishan,Blk 460 Bishan Drive 5,S620758,1.35856,103.8358,10:00,14:00,1.9,0.011,none,urgent,no,Standard parcel
+SG-DEL-054,Punggol,Blk 383 Punggol Cres 9,S772890,1.3947,103.91006,10:00,13:00,10.1,0.016,none,normal,no,Standard parcel
+SG-DEL-055,Bukit Merah,Blk 155 Bukit Merah Cres 5,S825647,1.27742,103.81845,09:00,15:00,1.7,0.003,chilled,high,no,Cold chain — keep below 8C
+SG-DEL-056,Yishun,Blk 589 Yishun Ave 2,S670086,1.42661,103.83002,13:00,16:00,7.1,0.035,none,normal,no,Standard parcel
+SG-DEL-057,Hougang,Blk 671 Hougang Drive 10,S772542,1.35622,103.88328,10:00,16:00,5.7,0.023,fragile,normal,yes,Handle with care
+SG-DEL-058,Kallang,Blk 857 Kallang Ave 4,S787950,1.31145,103.87272,10:00,15:00,8.1,0.01,none,urgent,yes,Standard parcel
+SG-DEL-059,Tampines,Blk 581 Tampines Central 1,S581360,1.3525,103.94697,10:00,15:00,8.6,0.024,fragile,normal,yes,Handle with care
+SG-DEL-060,Kallang,Blk 535 Kallang Ave 9,S577864,1.31193,103.8766,09:00,14:00,10.0,0.005,none,normal,no,Standard parcel

@@ -1,0 +1,251 @@
+listing_id,type,town,postal,price,floor_area,lease,storey,tenure
+LST-0196,HDB 5-room,Tampines,S320092,720000,113,TOP 1999,high,99
+LST-0144,HDB 5-room,Bukit Timah,S557661,720000,100,96 yrs left,,99
+LST-0050,HDB 4-room,Serangoon Gardens,S509481,"S$1,580,000",721 sqft,TOP 1994,mid,
+LST-0242,Landed,Bishan,S447875,520000,1001 sqft,92 yrs left,high,
+LST-0145,Landed,Yishun,S424851,1850000,113,TOP 1989,,FH
+LST-0101,HDB 4-room,Serangoon Gardens,S576922,520000,113,70 yrs left,low,99
+LST-0097,HDB 4-room,Bukit Timah,S720446,,67,58 yrs left,high,FH
+LST-0082,Condo,Punggol,S492539,1180000,100 sqm,TOP 1997,high,FH
+LST-0209,Condo,Tampines,S404364,1850000,2152 sqft,TOP 1993,high,FH
+LST-0080,HDB 3-room,Yishun,S435203,820000,67 sqm,Freehold,high,99
+LST-0189,Condo,Bukit Timah,S675368,2400000,200 sqm,96 yrs left,,FH
+LST-0166,HDB 3-room,Queenstown,S829241,820000,93,96 yrs left,high,99
+LST-0152,HDB 3-room,Tampines,S696110,1180k,67 sqm,96 yrs left,low,
+LST-0126,Landed,Bidadari,S488965,"S$1,180,000",95,TOP 1997,,FH
+LST-0017,HDB 3-room,Bukit Timah,S750371,980000,200 sqm,Freehold,low,99
+LST-0119,Landed,Yishun,S518560,520000,67,TOP 1994,high,
+LST-0191,Landed,Bukit Timah,S782827,1580000,93,TOP 1980,,99
+LST-0219,HDB 4-room,Yishun,S318403,980000,,96 yrs left,low,99
+LST-0130,HDB 4-room,Punggol,S594101,520000,721 sqft,TOP 1984,,FH
+LST-0248,Condo,Punggol,S742544,"S$980,000",200,TOP 1980,,FH
+LST-0070,HDB 5-room,Yishun,S398456,"S$720,000",67,TOP 1982,mid,FH
+LST-0078,HDB 5-room,Tampines,S611451,"S$480,000",280 sqm,TOP 1991,low,99
+LST-0066,HDB 5-room,Queenstown,S489742,480000,113 sqm,99-year,low,99
+LST-0094,HDB 4-room,Punggol,S738036,1180000,95sqm,TOP 1998,,
+LST-0175,Landed,Bidadari,S771234,,93,58 yrs left,,FH
+LST-0011,Condo,Punggol,S678570,720k,3013 sqft,58 yrs left,,
+LST-0008,HDB 5-room,Serangoon Gardens,S599110,4300000,,70 yrs left,mid,
+LST-0243,Landed,Bishan,S706714,"S$1,850,000",93sqm,96 yrs left,low,
+LST-0234,Landed,Serangoon Gardens,S622703,520000,100,,mid,99
+LST-0132,Condo,Bishan,S541512,520000,1076 sqft,70 yrs left,low,99
+LST-0069,HDB 4-room,Bidadari,S661031,2400000,280 sqm,99-year,,99
+LST-0072,Landed,Bukit Timah,S462624,0.82m,67,,mid,99
+LST-0170,Condo,Queenstown,S474215,820k,100,70 yrs left,,99
+LST-0089,HDB 3-room,Yishun,S746619,720000,93,TOP 1982,high,
+LST-0188,HDB 5-room,Yishun,S821284,720000,93,TOP 1989,mid,FH
+LST-0001,Condo,Queenstown,S798345,"S$480,000",200 sqm,TOP 1992,mid,99
+LST-0230,Landed,Punggol,S587124,"S$1,580,000",100 sqm,TOP 1987,high,FH
+LST-0005,HDB 5-room,Bishan,S745037,480k,95,,high,FH
+LST-0034,HDB 4-room,Punggol,S707713,"S$1,580,000",95,TOP 1989,mid,FH
+LST-0104,HDB 3-room,Queenstown,S352835,480000,280 sqm,96 yrs left,mid,FH
+LST-0190,HDB 4-room,Bishan,S313549,"S$480,000",200sqm,TOP 1982,high,FH
+LST-0026,HDB 4-room,Tampines,S557773,0.52m,93 sqm,99-year,high,99
+LST-0151,HDB 3-room,Tampines,S319753,2400000,200 sqm,99-year,mid,99
+LST-0114,HDB 4-room,Yishun,S517233,"S$720,000",280 sqm,99-year,,
+LST-0227,HDB 4-room,Clementi,S448222,"S$720,000",93,TOP 1987,low,FH
+LST-0244,Landed,Bidadari,S548451,820000,200sqm,,high,99
+LST-0059,HDB 3-room,Clementi,S676929,4300000,113,99-year,low,
+LST-0160,HDB 4-room,Tampines,S601119,980000,280,TOP 1998,mid,FH
+LST-0125,HDB 4-room,Bishan,S529841,"S$720,000",1216 sqft,TOP 1981,low,99
+LST-0009,HDB 5-room,Yishun,S357602,1580000,67,,high,99
+LST-0079,Landed,Punggol,S518211,2.40m,95,96 yrs left,high,99
+LST-0049,Condo,Bidadari,S447372,"S$520,000",93sqm,TOP 1985,high,99
+LST-0039,Condo,Clementi,S767663,,67,Freehold,high,
+LST-0210,HDB 5-room,Yishun,S516090,"S$480,000",93 sqm,Freehold,,FH
+LST-0215,HDB 4-room,Yishun,S445900,720000,1076 sqft,TOP 1996,,FH
+LST-0137,HDB 3-room,Bidadari,S442919,720000,200,92 yrs left,low,99
+LST-0171,Landed,Tampines,S675729,,721 sqft,TOP 1987,,
+LST-0107,HDB 4-room,Yishun,S312568,1580000,100sqm,70 yrs left,high,99
+LST-0139,HDB 4-room,Bidadari,S641573,520000,100,70 yrs left,,
+LST-0029,HDB 3-room,Queenstown,S368555,,67,58 yrs left,,
+LST-0208,HDB 4-room,Serangoon Gardens,S674488,1180000,1076 sqft,TOP 1987,,99
+LST-0062,HDB 3-room,Tampines,S813707,820k,93 sqm,TOP 1986,,99
+LST-0142,HDB 4-room,Bidadari,S635007,820000,113sqm,70 yrs left,,
+LST-0229,HDB 5-room,Serangoon Gardens,S664737,2400000,200,92 yrs left,low,FH
+LST-0109,HDB 5-room,Bishan,S805403,1.58m,200,96 yrs left,low,99
+LST-0027,Landed,Tampines,S577202,"S$980,000",100 sqm,99-year,high,
+LST-0106,Landed,Tampines,S347838,1180k,67,99-year,high,
+LST-0232,Landed,Bidadari,S631931,"S$1,580,000",280,TOP 1993,high,99
+LST-0111,HDB 3-room,Bidadari,S659516,1180000,93sqm,TOP 1980,high,
+LST-0212,HDB 4-room,Yishun,S816459,4300000,2152 sqft,TOP 1989,mid,FH
+LST-0023,HDB 4-room,Yishun,S593876,1580000,,TOP 1993,high,
+LST-0012,Landed,Queenstown,S702306,"S$1,850,000",200 sqm,96 yrs left,high,
+LST-0090,HDB 3-room,Tampines,S588800,1180000,100 sqm,96 yrs left,mid,FH
+LST-0056,HDB 4-room,Bidadari,S528283,1850000,100 sqm,92 yrs left,mid,
+LST-0236,Landed,Tampines,S815766,1180000,2152 sqft,99-year,high,FH
+LST-0184,HDB 5-room,Serangoon Gardens,S814084,,1022 sqft,,,
+LST-0180,HDB 5-room,Queenstown,S808238,1180000,67 sqm,,mid,99
+LST-0205,Condo,Bishan,S739061,720000,280,TOP 1990,mid,FH
+LST-0228,HDB 4-room,Queenstown,S820825,,280,TOP 1983,low,99
+LST-0192,HDB 3-room,Yishun,S530662,820000,200 sqm,99-year,low,
+LST-0195,Condo,Tampines,S718359,1850k,3013 sqft,TOP 1981,mid,FH
+LST-0057,HDB 4-room,Clementi,S618096,,67,TOP 1997,high,FH
+LST-0013,HDB 5-room,Clementi,S532181,1180000,95,TOP 1993,low,
+LST-0207,Condo,Bishan,S320754,820000,95,99-year,low,99
+LST-0105,Landed,Clementi,S485832,480000,280,,,
+LST-0035,Landed,Clementi,S624588,"S$480,000",95,TOP 1995,,
+LST-0174,HDB 5-room,Bukit Timah,S530563,,2152 sqft,92 yrs left,mid,99
+LST-0129,Landed,Tampines,S796230,1850000,95 sqm,96 yrs left,,
+LST-0087,HDB 4-room,Queenstown,S599983,1580k,95,92 yrs left,low,FH
+LST-0216,HDB 5-room,Bishan,S519680,4.30m,100,92 yrs left,high,99
+LST-0176,Landed,Queenstown,S487372,480000,95 sqm,TOP 1998,low,
+LST-0182,HDB 5-room,Bukit Timah,S558193,520000,1076 sqft,96 yrs left,mid,FH
+LST-0112,HDB 5-room,Serangoon Gardens,S435502,0.98m,1076 sqft,70 yrs left,high,
+LST-0150,Condo,Bishan,S482106,"S$980,000",95,58 yrs left,mid,FH
+LST-0074,Condo,Punggol,S730811,1850000,95,99-year,low,FH
+LST-0028,HDB 5-room,Serangoon Gardens,S435975,,721 sqft,Freehold,,99
+LST-0021,Condo,Queenstown,S425278,,95sqm,TOP 1986,low,
+LST-0164,HDB 5-room,Bishan,S431900,1180k,93,TOP 1989,low,
+LST-0158,HDB 4-room,Queenstown,S485571,0.72m,95,,mid,
+LST-0155,Condo,Bidadari,S489350,"S$1,180,000",93,92 yrs left,,
+LST-0140,HDB 4-room,Bukit Timah,S446592,4300000,,92 yrs left,mid,99
+LST-0169,Landed,Clementi,S609300,1850000,95sqm,TOP 1984,high,
+LST-0122,Condo,Tampines,S680712,,280,,high,FH
+LST-0045,Condo,Bishan,S732069,1180k,67 sqm,58 yrs left,high,99
+LST-0162,Landed,Bukit Timah,S698851,1850000,113sqm,TOP 1990,,FH
+LST-0138,HDB 5-room,Tampines,S779429,480000,95sqm,Freehold,low,
+LST-0020,Condo,Bukit Timah,S620341,720k,93 sqm,TOP 1982,,
+LST-0173,Condo,Punggol,S803808,520000,280,96 yrs left,,99
+LST-0071,HDB 5-room,Bishan,S633253,980k,95,TOP 1996,high,
+LST-0134,HDB 4-room,Tampines,S497573,"S$1,850,000",200,99-year,high,FH
+LST-0102,HDB 5-room,Serangoon Gardens,S552325,4300k,113,TOP 1990,,FH
+LST-0092,HDB 5-room,Serangoon Gardens,S320648,"S$520,000",113 sqm,92 yrs left,high,99
+LST-0061,HDB 4-room,Queenstown,S333505,"S$480,000",2152 sqft,,mid,FH
+LST-0016,HDB 3-room,Clementi,S438888,480k,200,99-year,high,FH
+LST-0117,HDB 5-room,Clementi,S757993,1580000,280 sqm,TOP 1999,,99
+LST-0156,Condo,Queenstown,S525296,480000,280 sqm,96 yrs left,low,
+LST-0048,HDB 5-room,Bukit Timah,S576284,2400000,,Freehold,mid,99
+LST-0239,HDB 3-room,Yishun,S806497,4300000,93 sqm,96 yrs left,mid,FH
+LST-0085,HDB 5-room,Bishan,S419690,1850000,280sqm,TOP 1986,,99
+LST-0110,Landed,Serangoon Gardens,S574216,"S$1,580,000",67sqm,99-year,,99
+LST-0217,HDB 4-room,Yishun,S656579,2400000,280,TOP 1984,high,FH
+LST-0108,HDB 4-room,Queenstown,S472975,980k,67,TOP 1990,low,99
+LST-0047,HDB 5-room,Clementi,S451086,480000,93,TOP 1987,mid,99
+LST-0046,Condo,Serangoon Gardens,S649334,520k,2152 sqft,TOP 1994,high,99
+LST-0193,HDB 4-room,Punggol,S418985,"S$2,400,000",,TOP 1996,high,FH
+LST-0118,HDB 5-room,Queenstown,S781324,"S$1,180,000",280,Freehold,mid,FH
+LST-0055,HDB 3-room,Queenstown,S785833,1580k,113,96 yrs left,high,FH
+LST-0037,HDB 4-room,Queenstown,S541375,520000,67,,,FH
+LST-0121,HDB 3-room,Tampines,S686788,1580000,93,99-year,mid,99
+LST-0197,HDB 4-room,Queenstown,S515956,820000,,TOP 1986,low,99
+LST-0073,HDB 4-room,Queenstown,S468790,0.98m,93 sqm,99-year,,FH
+LST-0031,HDB 5-room,Queenstown,S652158,1180000,280 sqm,99-year,high,99
+LST-0036,Landed,Tampines,S639999,1180000,280,TOP 1993,high,FH
+LST-0093,HDB 4-room,Clementi,S415108,"S$1,850,000",67 sqm,58 yrs left,high,FH
+LST-0154,Landed,Bidadari,S826280,480k,200,TOP 1989,low,
+LST-0099,HDB 4-room,Bidadari,S392186,520k,67,TOP 1981,low,FH
+LST-0053,HDB 3-room,Queenstown,S535435,980000,100 sqm,TOP 1989,,99
+LST-0081,HDB 4-room,Yishun,S564170,1850000,2152 sqft,58 yrs left,,
+LST-0040,Landed,Clementi,S680284,4300000,95 sqm,TOP 1994,low,99
+LST-0033,HDB 3-room,Queenstown,S510512,4300000,280,99-year,mid,FH
+LST-0025,HDB 5-room,Tampines,S611582,1580000,95,99-year,low,
+LST-0249,HDB 5-room,Clementi,S325975,0.48m,100,TOP 1988,low,
+LST-0024,Landed,Yishun,S473640,"S$820,000",200,96 yrs left,high,
+LST-0199,HDB 5-room,Serangoon Gardens,S652932,"S$820,000",200,TOP 1998,high,FH
+LST-0141,HDB 4-room,Punggol,S676170,1180000,95,99-year,,99
+LST-0187,HDB 4-room,Tampines,S745149,720000,,96 yrs left,low,
+LST-0238,HDB 4-room,Punggol,S484444,820000,67,TOP 1989,high,FH
+LST-0223,HDB 5-room,Tampines,S587117,"S$4,300,000",1076 sqft,TOP 1994,low,
+LST-0022,HDB 4-room,Punggol,S690408,480000,100,TOP 1984,mid,
+LST-0010,HDB 4-room,Bukit Timah,S717187,,200,99-year,mid,99
+LST-0214,HDB 5-room,Clementi,S609297,2400k,1022 sqft,TOP 1985,mid,FH
+LST-0136,HDB 3-room,Clementi,S519938,1580000,95,TOP 1989,high,99
+LST-0030,Landed,Tampines,S405243,1850000,93 sqm,TOP 1986,mid,FH
+LST-0181,HDB 5-room,Clementi,S645615,1.58m,113,Freehold,low,99
+LST-0245,Condo,Serangoon Gardens,S660507,520000,93 sqm,TOP 1984,high,99
+LST-0043,HDB 5-room,Queenstown,S763527,"S$1,580,000",100,TOP 1991,mid,99
+LST-0159,Condo,Bidadari,S540954,2.40m,,TOP 1992,low,FH
+LST-0177,HDB 5-room,Tampines,S344527,480000,1001 sqft,TOP 1989,low,99
+LST-0179,Landed,Punggol,S586626,520000,93 sqm,99-year,low,
+LST-0127,Condo,Yishun,S325059,2400k,280,TOP 1996,high,99
+LST-0064,HDB 4-room,Bishan,S810779,820000,93,TOP 1997,low,FH
+LST-0032,Landed,Bidadari,S806998,"S$480,000",100sqm,TOP 1999,mid,99
+LST-0143,Condo,Clementi,S694033,820000,93,TOP 1987,mid,
+LST-0224,HDB 3-room,Queenstown,S335513,4300000,95 sqm,58 yrs left,high,99
+LST-0163,HDB 3-room,Queenstown,S391247,520000,113 sqm,99-year,high,
+LST-0157,Condo,Queenstown,S663823,2400000,1216 sqft,TOP 1983,low,FH
+LST-0076,Landed,Bishan,S533134,"S$4,300,000",95,Freehold,low,FH
+LST-0213,Condo,Queenstown,S434012,980k,113,,low,FH
+LST-0103,HDB 5-room,Bukit Timah,S429303,980000,200,92 yrs left,mid,
+LST-0172,HDB 5-room,Tampines,S672465,520000,93 sqm,58 yrs left,low,99
+LST-0133,HDB 5-room,Yishun,S546516,720k,280 sqm,92 yrs left,mid,
+LST-0019,HDB 4-room,Bidadari,S524816,1850k,93 sqm,99-year,low,99
+LST-0148,HDB 5-room,Queenstown,S550100,2400k,280 sqm,99-year,low,
+LST-0003,Condo,Punggol,S468432,"S$980,000",95,99-year,high,99
+LST-0044,HDB 5-room,Bishan,S430743,520000,280,99-year,mid,
+LST-0146,HDB 4-room,Serangoon Gardens,S705861,,67,96 yrs left,low,FH
+LST-0113,Landed,Bishan,S721292,720000,113,99-year,high,99
+LST-0015,HDB 3-room,Yishun,S615333,720000,67 sqm,TOP 1983,,FH
+LST-0128,HDB 5-room,Tampines,S591369,"S$820,000",95 sqm,TOP 1985,high,99
+LST-0095,HDB 5-room,Bidadari,S427595,,93,92 yrs left,low,99
+LST-0077,Landed,Bishan,S555397,820000,67 sqm,99-year,,99
+LST-0250,Condo,Serangoon Gardens,S398161,1580k,113,92 yrs left,,99
+LST-0123,HDB 4-room,Bishan,S485583,520k,93,Freehold,high,99
+LST-0206,HDB 4-room,Queenstown,S625421,1850k,3013 sqft,92 yrs left,high,FH
+LST-0051,Condo,Punggol,S325143,1180k,280,70 yrs left,,FH
+LST-0225,HDB 3-room,Bukit Timah,S394208,480000,200,99-year,,FH
+LST-0221,Landed,Yishun,S543947,1.85m,280 sqm,92 yrs left,mid,FH
+LST-0247,HDB 4-room,Queenstown,S718909,1580000,280 sqm,TOP 1998,,
+LST-0233,Landed,Bukit Timah,S720774,2400000,95sqm,TOP 1985,,
+LST-0091,HDB 5-room,Queenstown,S762005,2400000,200 sqm,99-year,high,FH
+LST-0006,HDB 4-room,Bishan,S553682,1580000,113,70 yrs left,low,99
+LST-0098,HDB 4-room,Punggol,S313395,"S$1,850,000",113,92 yrs left,high,FH
+LST-0235,HDB 4-room,Yishun,S475273,720000,113sqm,70 yrs left,mid,FH
+LST-0147,Condo,Bishan,S379855,480000,200 sqm,92 yrs left,mid,
+LST-0096,HDB 3-room,Serangoon Gardens,S717176,980000,67 sqm,Freehold,,99
+LST-0124,HDB 4-room,Serangoon Gardens,S563208,"S$1,850,000",95,TOP 1995,low,FH
+LST-0202,HDB 5-room,Punggol,S332589,"S$520,000",200,TOP 1993,high,FH
+LST-0115,HDB 3-room,Serangoon Gardens,S640438,520000,100,96 yrs left,low,FH
+LST-0200,HDB 5-room,Serangoon Gardens,S653152,520000,100 sqm,92 yrs left,low,FH
+LST-0042,HDB 4-room,Queenstown,S634253,2400000,1076 sqft,Freehold,low,99
+LST-0058,Condo,Bidadari,S330570,4300000,67sqm,TOP 1990,mid,FH
+LST-0084,HDB 3-room,Bukit Timah,S726215,4300000,2152 sqft,Freehold,high,FH
+LST-0083,Landed,Yishun,S355038,,113 sqm,TOP 1988,,99
+LST-0161,Landed,Clementi,S557035,1850000,,70 yrs left,high,
+LST-0131,Condo,Bishan,S628716,,1022 sqft,TOP 1990,mid,
+LST-0183,HDB 5-room,Punggol,S762668,"S$2,400,000",100,99-year,low,
+LST-0002,Landed,Clementi,S357544,480000,,70 yrs left,high,
+LST-0068,HDB 3-room,Queenstown,S745643,2400000,95 sqm,TOP 1998,mid,99
+LST-0100,Landed,Bidadari,S753876,520k,100 sqm,TOP 1980,high,
+LST-0060,Landed,Bidadari,S602847,0.72m,200,96 yrs left,low,FH
+LST-0220,Landed,Bishan,S729159,0.52m,95,TOP 1998,low,
+LST-0153,HDB 5-room,Tampines,S823304,520000,100,TOP 1991,,99
+LST-0241,HDB 4-room,Serangoon Gardens,S635406,2.40m,280,58 yrs left,high,FH
+LST-0067,HDB 5-room,Bukit Timah,S392797,4300k,93sqm,,high,99
+LST-0149,Condo,Clementi,S487196,720000,1001 sqft,TOP 1982,,FH
+LST-0201,Condo,Tampines,S566428,,100 sqm,TOP 1999,mid,99
+LST-0014,Landed,Bidadari,S388683,"S$480,000",67,,mid,99
+LST-0246,HDB 4-room,Bishan,S559033,1.85m,93 sqm,58 yrs left,high,99
+LST-0203,Condo,Punggol,S801422,4300k,280,70 yrs left,high,FH
+LST-0075,Landed,Bishan,S590650,720000,200,TOP 1992,high,FH
+LST-0218,HDB 5-room,Yishun,S672854,4300000,,,low,FH
+LST-0038,Condo,Queenstown,S471632,480k,1076 sqft,99-year,,99
+LST-0018,Landed,Clementi,S590672,1180000,,99-year,low,FH
+LST-0186,HDB 5-room,Bukit Timah,S492862,480000,93 sqm,TOP 1982,mid,FH
+LST-0194,HDB 3-room,Bukit Timah,S570934,1850k,100,99-year,,FH
+LST-0204,HDB 5-room,Bishan,S759410,1180000,1022 sqft,TOP 1992,mid,99
+LST-0004,HDB 3-room,Bidadari,S452732,,280,TOP 1992,mid,
+LST-0088,HDB 4-room,Bishan,S815060,4300000,95 sqm,TOP 1988,low,99
+LST-0063,HDB 4-room,Yishun,S438442,,113sqm,TOP 1997,low,FH
+LST-0065,Landed,Clementi,S599380,"S$1,850,000",200,58 yrs left,low,99
+LST-0198,Landed,Bishan,S529999,4300000,,TOP 1995,,
+LST-0165,Landed,Punggol,S606402,2400000,113,,,
+LST-0167,HDB 3-room,Bishan,S673296,"S$1,580,000",67,,mid,99
+LST-0231,HDB 4-room,Bidadari,S776882,"S$520,000",1001 sqft,92 yrs left,high,
+LST-0185,HDB 5-room,Clementi,S532936,,280 sqm,92 yrs left,mid,
+LST-0237,HDB 3-room,Yishun,S549579,980000,3013 sqft,TOP 1987,high,FH
+LST-0135,HDB 5-room,Yishun,S620185,1850000,67,TOP 1992,,FH
+LST-0240,HDB 3-room,Punggol,S402298,"S$1,580,000",95,TOP 1986,,99
+LST-0041,HDB 5-room,Punggol,S556696,2400000,95,70 yrs left,high,
+LST-0120,HDB 3-room,Bidadari,S737647,2400000,113,TOP 1984,high,
+LST-0168,Condo,Queenstown,S569740,0.52m,200,96 yrs left,low,
+LST-0222,Condo,Serangoon Gardens,S487315,4300k,93,70 yrs left,high,99
+LST-0007,HDB 3-room,Clementi,S825963,,67,TOP 1998,mid,
+LST-0211,HDB 3-room,Queenstown,S398366,720000,1001 sqft,TOP 1984,low,FH
+LST-0052,HDB 4-room,Queenstown,S479753,820k,67 sqm,70 yrs left,low,
+LST-0226,HDB 5-room,Serangoon Gardens,S458209,1180000,3013 sqft,70 yrs left,,99
+LST-0178,Landed,Bishan,S636397,"S$720,000",1001 sqft,,low,
+LST-0086,Landed,Serangoon Gardens,S365849,1580000,3013 sqft,96 yrs left,high,FH
+LST-0116,HDB 4-room,Yishun,S673441,1850000,,58 yrs left,mid,FH
+LST-0054,Condo,Bishan,S661103,"S$1,580,000",280,,high,FH

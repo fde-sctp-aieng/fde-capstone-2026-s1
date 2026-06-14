@@ -1,0 +1,246 @@
+INSUREFLOW — MOTOR & LIABILITY CLAIMS (SINGAPORE)
+=================================================
+All data synthetic. SGD currency. References to Traffic Police (TP) reports,
+local expressways (PIE, CTE, AYE, KPE, SLE) and public hospitals (SGH, TTSH,
+NUH, CGH, KTPH) are fictionalised for training. No real personal data.
+
+CLAIM CLM-SG-001
+Date of Incident: 15/08/2025
+Claimant: Tan Wei M.
+TRAFFIC POLICE REPORT SUMMARY
+Two-vehicle collision at the junction of Tampines Avenue 4 and Tampines Street 81,
+approx 2.45pm. Weather clear, road dry. Claimant driving a Toyota Corolla Altis
+travelling along Tampines Ave 4 on a green arrow. A lorry ran the red and struck
+the driver side. At-fault driver admitted not seeing the light; issued a TP summons
+for failing to conform to a red-light signal. No summons to claimant.
+MEDICAL REPORT (Changi General Hospital A&E)
+Cervical strain and left shoulder contusion. X-rays negative for fracture.
+Prescribed muscle relaxants, referred to physiotherapy. Estimated MC 5 days,
+review in 4–6 weeks.
+CLAIM DETAILS
+Injury Severity: Moderate
+Liability: Clear (third party)
+Coverage Limit: S$100,000
+Excess: S$1,000
+
+CLAIM CLM-SG-002
+Date of Incident: 18/08/2025
+Claimant: Nurul A.
+INCIDENT
+Claimant a passenger in a private-hire car stopped at a red light along the PIE
+(near exit 12) when struck from behind by a commercial prime mover. Driver logbook
+suggests over 14 hours continuous driving. Vehicle had failed its last LTA periodic
+inspection on brake lamps.
+MEDICAL REPORT (Tan Tock Seng Hospital)
+Multiple contusions, left forearm fracture (radius/ulna), suspected mild concussion.
+CT head clear. Cast applied. Admitted overnight for observation. Prognosis 8–12
+weeks, possible extended physiotherapy.
+CLAIM DETAILS
+Injury Severity: Severe
+Liability: Clear (commercial operator negligence; possible fatigue/LTA breach)
+Coverage Limit: S$250,000
+Excess: S$2,500
+
+CLAIM CLM-SG-003
+Date of Incident: 22/08/2025
+Claimant: Lim Jun H.
+INCIDENT
+Single-vehicle accident on the CTE northbound during heavy rain. Claimant lost
+control, struck the centre divider and mounted the kerb. TP report notes speed
+likely excessive for wet conditions; claimant not wearing a seatbelt.
+MEDICAL REPORT (Singapore General Hospital)
+Compound right tibial fracture, rib fractures, abdominal contusion. CT clear for
+internal bleeding. Emergency ORIF surgery. Estimated recovery 6 months with rehab.
+CLAIM DETAILS
+Injury Severity: Severe
+Liability: Partial (contributory — speed plus no seatbelt)
+Coverage Limit: S$100,000
+Excess: S$1,000
+Note: Possible contributory-negligence reduction in quantum.
+
+CLAIM CLM-SG-004
+Date of Incident: 05/09/2025
+Claimant: Priya R.
+INCIDENT
+Low-speed reverse collision in an HDB multi-storey carpark at Ang Mo Kio Ave 10.
+Minimal panel damage. Claimant reports mild lower back ache appearing 3 days later.
+MEDICAL REPORT (CHAS GP clinic)
+No objective findings on examination. No imaging. Advised rest, heat, OTC analgesia.
+CLAIM DETAILS
+Injury Severity: Minor
+Liability: Clear (reversing party)
+Coverage Limit: S$50,000
+Excess: S$500
+
+CLAIM CLM-SG-005
+Date of Incident: 10/09/2025
+Claimant: Goh Boon L.
+INCIDENT
+Chain-reaction collision involving five vehicles on the AYE near the Alexandra exit.
+Claimant was the third vehicle. TP investigation ongoing.
+MEDICAL REPORT (National University Hospital)
+Chest pain, breathlessness, back pain. Troponin mildly elevated — admitted to
+cardiology for observation and stress testing; results inconclusive. Discharged
+after 48h with cardiology follow-up.
+CLAIM DETAILS
+Injury Severity: Serious (cardiac query)
+Liability: Under investigation (multi-vehicle)
+Coverage Limit: S$500,000
+Excess: S$5,000
+
+CLAIM CLM-SG-006
+Date of Incident: 15/09/2025
+Claimant: Siti H.
+INCIDENT
+Pedestrian struck while crossing at a signalised crossing along Serangoon Road
+with the green man. Vehicle ran the red. Clear weather, good visibility.
+MEDICAL REPORT (Tan Tock Seng Hospital)
+Bilateral leg fractures, pelvic fracture, facial laceration. Emergency surgery,
+multiple transfusions. Remains warded. Prognosis guarded, recovery 12+ months.
+CLAIM DETAILS
+Injury Severity: Critical
+Liability: Clear (driver negligence)
+Coverage Limit: S$1,000,000
+Excess: S$10,000
+
+CLAIM CLM-SG-007
+Date of Incident: 20/09/2025
+Claimant: David O.
+INCIDENT
+Parked car along a Geylang side lane struck by a delivery van; driver distracted by
+mobile device. No injury reported at scene.
+MEDICAL REPORT
+Asymptomatic at review. Advised possible delayed onset; no treatment rendered.
+CLAIM DETAILS
+Injury Severity: None reported
+Liability: Clear
+Coverage Limit: S$75,000
+Excess: S$750
+
+CLAIM CLM-SG-008
+Date of Incident: 25/09/2025
+Claimant: Chua Mei F.
+INCIDENT
+Rear-end collision while stopped at a red light along Bukit Timah Road. No TP report
+filed, at claimant's request.
+MEDICAL REPORT
+Presented two weeks later with neck and back pain; reportedly asymptomatic at the
+incident. Reduced range of motion on exam. Imaging not yet done.
+CLAIM DETAILS
+Injury Severity: Unclear (delayed presentation)
+Liability: Clear (rear-end presumption)
+Coverage Limit: S$100,000
+Excess: S$1,000
+FLAG: Delayed symptom onset — investigate.
+
+CLAIM CLM-SG-009
+Date of Incident: 01/10/2025
+Claimant: Ravi K.
+INCIDENT
+Work-related: claimant driving a company van for deliveries struck at a Jurong West
+junction. Documented prior lumbar injury in records.
+MEDICAL REPORT
+Exacerbation of pre-existing back condition. MRI shows degenerative disc disease.
+Difficult to apportion current pain between accident and pre-existing condition.
+CLAIM DETAILS
+Injury Severity: Moderate (pre-existing complication)
+Liability: Third party at fault
+Coverage Limit: S$100,000
+Excess: S$1,000
+FLAG: Pre-existing condition may limit recovery; apportionment needed.
+
+CLAIM CLM-SG-010
+Date of Incident: 05/10/2025
+Claimant: Faridah M.
+INCIDENT
+Side-swipe in a condominium carpark at Pasir Ris. Low speed, minimal damage.
+MEDICAL REPORT
+Headache and neck pain; mild cervical tenderness. Declined imaging. Muscle relaxants
+and OTC analgesia. Review if persistent.
+CLAIM DETAILS
+Injury Severity: Minor
+Liability: Shared (carpark manoeuvring)
+Coverage Limit: S$50,000
+Excess: S$500
+
+CLAIM CLM-SG-011
+Date of Incident: 10/10/2025
+Claimant: Tan Kok S.
+INCIDENT
+High-speed collision on the SLE; claimant's car struck by a lorry that crossed the
+divider. Witnesses suggest the lorry driver may have fallen asleep. Vehicle rolled;
+claimant extricated by SCDF.
+MEDICAL REPORT (Khoo Teck Puat Hospital, then SGH ICU)
+Traumatic brain injury, multiple rib fractures, internal bleeding, bilateral leg
+fractures. Emergency surgery, ICU admission, ongoing treatment. Prognosis: likely
+permanent disability.
+CLAIM DETAILS
+Injury Severity: Critical
+Liability: Clear (commercial driver negligence)
+Coverage Limit: Likely to exceed policy maximum
+Excess: S$10,000
+FLAG: URGENT — probable excess-of-policy exposure; escalate to coverage counsel.
+
+CLAIM CLM-SG-012
+Date of Incident: 15/10/2025
+Claimant: Wong Li T.
+INCIDENT
+Rear-ended at a traffic light along Clementi Road. At-fault driver admitted texting;
+TP summons issued for using a mobile while driving.
+MEDICAL REPORT
+Immediate neck and back pain. Cervical MRI shows mild C5–C6 disc bulge; unclear if
+new or pre-existing. Conservative management, physiotherapy.
+CLAIM DETAILS
+Injury Severity: Moderate
+Liability: Clear
+Coverage Limit: S$100,000
+Excess: S$1,000
+
+CLAIM CLM-SG-013
+Date of Incident: 20/10/2025
+Claimant: Arjun S.
+INCIDENT
+Junction collision at Bedok North; claimant on green struck by a vehicle that ran
+the red. Multiple witnesses, TP report filed.
+MEDICAL REPORT
+Chest pain and breathlessness. ECG and troponin normal; chest X-ray clear. Anxiety
+symptoms noted. Recommended outpatient review to exclude cardiac cause.
+CLAIM DETAILS
+Injury Severity: Moderate (cardiac query pending)
+Liability: Clear
+Coverage Limit: S$150,000
+Excess: S$1,500
+
+CLAIM CLM-SG-014
+Date of Incident: 25/10/2025
+Claimant: Lim Hui Y.
+INCIDENT
+T-bone collision at a Woodlands junction; claimant on green struck on the passenger
+side by a red-light runner. Passenger present.
+MEDICAL REPORT
+Driver: contusions, left arm fracture (moderate). Passenger: multiple fractures,
+head injury, warded (severe). Driver recovering; passenger prognosis pending
+neurology review.
+CLAIM DETAILS
+Injury Severity: Moderate (driver) / Severe (passenger)
+Liability: Clear
+Coverage Limit: S$250,000
+Excess: S$2,500
+Note: Both driver and passenger have claims.
+
+CLAIM CLM-SG-015
+Date of Incident: 01/11/2025
+Claimant: Hafiz B.
+INCIDENT
+Single-vehicle accident on the KPE; claimant reports sudden brake failure, struck
+the tunnel barrier. TP report filed. Subsequent workshop inspection found a brake
+fluid leak consistent with the account.
+MEDICAL REPORT
+Rib fractures, abdominal contusion, laceration sutured. CT abdomen clear. Admitted
+48h, discharged stable.
+CLAIM DETAILS
+Injury Severity: Moderate
+Liability: Possible product/manufacturer (brake system)
+Coverage Limit: S$100,000
+Excess: S$1,000
+FLAG: Potential product-liability cross-claim against manufacturer/workshop.

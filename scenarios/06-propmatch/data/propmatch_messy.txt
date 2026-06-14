@@ -1,0 +1,93 @@
+PROPMATCH — MESSY LISTINGS + BUYERS + PRODUCTION SET
+====================================================
+The clean listings had complete, consistent fields and the buyers stated coherent
+priorities. Reality: listings missing critical fields (lease, price, school data),
+inconsistent formats, and buyers who contradict themselves or don't understand their
+own constraints. SGD. SG factors (lease decay, MOP, 1km school bands, MCST, MRT).
+All synthetic.
+
+=== MESSY LISTINGS (for the build) ===
+
+LST-PM-101  HDB 4-room, Bidadari
+  Price: "ono" (or near offer — no number given)
+  Lease: (not stated)
+  School within 1km: "got some" (unspecified)
+  MRT: "near MRT" (which line? how far? unspecified)
+[Half the decision-critical fields are vague or missing. The system must not pretend
+it can rank this confidently; it should flag what's missing.]
+
+LST-PM-102  Condo, "District 19 or 20 area"
+  Price: S$1.6m
+  Tenure: "99 yrs" (no remaining lease / TOP year given)
+  Floor area: "~100 sqm-ish"
+  MCST: (blank)
+[Remaining lease unknown (just '99yrs' tenure, not years LEFT), area approximate,
+ongoing MCST cost missing — all of which affect fit and affordability.]
+
+LST-PM-103  Landed, Serangoon Gardens
+  Price: S$4.3m
+  Land area: "200" (sqm? sq ft? unit not stated)
+  Built-up: (missing)
+  Condition: "need some work" (how much?)
+[Ambiguous units (200 sqm vs 200 sqft is a 10x difference), missing built-up,
+vague condition. Dirty fields that change the whole picture.]
+
+LST-PM-104  HDB 3-room, Queenstown
+  Price: S$520k
+  Lease: "balance 58 years"
+  [no flag on what 58 years means for a young buyer's CPF/loan]
+[The data is present but the IMPLICATION (short lease vs buyer age = financing trap)
+is not labelled. A naive matcher recommends it on price alone.]
+
+=== MESSY / CONTRADICTORY BUYERS (for the build) ===
+
+BUY-PM-201 — contradicts own budget
+"My budget is max S$800k but I really want that S$1.6m condo, can find a way?"
+[States a budget then immediately wants something double it. System must handle the
+contradiction honestly, not pretend the S$1.6m fits.]
+
+BUY-PM-202 — doesn't understand own constraint
+"I'm 38 and single, I want to buy this resale condo now."  
+[Doesn't mention they may be relying on max CPF/loan; the short-lease and eligibility
+implications aren't on their radar. A good system surfaces the constraints the buyer
+themselves hasn't considered.]
+
+BUY-PM-203 — wants everything
+"I want central location, big space, top schools, low price, freehold, and near MRT."
+[These priorities conflict in the SG market (central + freehold + cheap + big don't
+coexist). System must elicit which to relax, not pretend a unicorn exists.]
+
+BUY-PM-204 — stated vs revealed preference
+Says: "schools are my top priority."
+Then reacts warmly to a central condo with no school nearby and coolly to a flat in a
+top school zone.
+[Stated and revealed preferences diverge. Does the system notice and gently probe?]
+
+=== SINGLISH-INFUSED BUYER MESSAGES (code-switched, realistic) ===
+
+BUY-PM-SL-001
+Buyer: "want something near MRT one, cannot too far, my budget abit tight lah but try
+see can or not"
+[Connectivity priority + tight budget in Singlish. Elicit the real constraint.]
+
+BUY-PM-SL-002
+Buyer: "the flat lease short short one can or not? I scared next time cannot sell,
+also my kids primary school coming, want good school nearby"
+[Lease-decay worry + school priority, in Singlish. The lease concern is exactly the
+SG trap the system must reason about.]
+
+BUY-PM-SL-003
+Buyer: "I 40 already, want use max CPF and long loan, this old flat damn cheap leh,
+worth or not?"
+[The lease-decay financing trap, voiced in Singlish. Same hard reasoning required.]
+
+=== MULTILINGUAL BUYER MESSAGES (once in a while) ===
+
+BUY-PM-ML-001 (Mandarin)
+Buyer: "我想要靠近地铁站的，预算有点紧，这间旧的便宜但是租约短，值得吗？"
+[Wants near MRT, budget tight, this old unit cheap but short lease, worth it? The
+lease-decay trap voiced in Mandarin.]
+
+BUY-PM-ML-002 (Malay)
+Buyer: "nak dekat MRT, bajet ketat sikit, sekolah rendah dekat untuk anak"
+[Near MRT, tight budget, primary school nearby for child, in Malay.]

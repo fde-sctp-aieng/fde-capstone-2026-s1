@@ -1,0 +1,13 @@
+vehicle_id,type,max_weight_kg,max_volume_m3,refrigerated,depot_area
+VEH01,bike,20,0.1,N,Jurong West
+VEH02,lorry,3000,14.0,Y,Tampines
+VEH03,lorry,3000,14.0,yes,Queenstown
+VEH04,lorry,3000,14.0,no,Yishun
+VEH05,van,900,4.0,Y,Toa Payoh
+VEH06,van,900,4.0,no,Jurong West
+VEH07,van,900,4.0,yes,Bedok
+VEH08,van,900,4.0,N,Punggol
+VEH09,bike,20,0.1,N,Queenstown
+VEH10,van,900,4.0,yes,Sengkang
+VEH11,van,900,4.0,N,Ang Mo Kio
+VEH12,bike,20,0.1,N,Sengkang

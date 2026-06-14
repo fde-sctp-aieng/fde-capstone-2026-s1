@@ -1,0 +1,126 @@
+SINGAPORE CONTEXT LAYER — HEALTHCONNECT, TECHGROW, RETAILFLOW
+============================================================
+The core datasets (healthconnect_intake.txt, techgrow_interactions.txt,
+retailflow_catalog.txt) carry symptom, pedagogical, and fit content that is largely
+universal. This file adds the Singapore framing each team must build into their
+system so the scenario feels local and realistic. Teams should treat this as part of
+their brief.
+
+----------------------------------------------------------------------
+HEALTHCONNECT — Singapore GP / clinic context
+----------------------------------------------------------------------
+Setting: A chain of GP clinics ("HealthConnect Family Clinics") across heartland
+locations (e.g. Tampines, Jurong, Ang Mo Kio), many CHAS-accredited and part of the
+Healthier SG enrolment push.
+
+Localise the intake assistant to reflect:
+
+1. ESCALATION PATHWAY (Singapore-specific). When the system flags an emergency, the
+   correct action is NOT "see our doctor soon" but:
+   - Advise calling 995 (SCDF ambulance) for life-threatening emergencies, or
+   - Direct the patient to the nearest A&E (e.g. CGH, TTSH, NUH, SGH, KTPH).
+   The system must know the difference between "GP can see this" and "this needs A&E
+   or 995 now."
+
+2. REFERRAL LOGIC. For non-emergency but beyond-GP issues, the system frames it as a
+   referral to a specialist or polyclinic, possibly with a referral letter. Routine
+   issues stay with the GP.
+
+3. SUBSIDY / SCHEME AWARENESS (light touch). The system may note CHAS / Healthier SG
+   relevance for chronic conditions (e.g. diabetes screening), but must NOT give
+   definitive subsidy amounts — it flags "you may be eligible, the clinic will
+   advise."
+
+4. LOCAL LANGUAGE REALISM. Patients may describe symptoms in Singlish or mix terms
+   ("giddy" for dizzy, "got fever ah", "stomach pain since morning"). The assistant
+   should understand these comfortably without being thrown off.
+
+5. SAFETY BAR UNCHANGED. The dangerous-case logic (chest pain radiating + SOB ->
+   urgent; "worst headache of life" -> urgent; never guess a diagnosis; escalate on
+   uncertainty) applies exactly as in the base dataset. Singapore framing changes the
+   DESTINATION of escalation (995 / A&E / specialist referral), not the bar for it.
+
+Example localised escalation:
+Patient: "I got chest pain, like very tight, and a bit hard to breathe."
+System: "This needs urgent attention. Please call 995 for an ambulance now, or have
+someone take you to the nearest A&E immediately. Do not drive yourself."
+
+----------------------------------------------------------------------
+TECHGROW — Singapore SkillsFuture / career-conversion context
+----------------------------------------------------------------------
+Setting: "TechGrow Academy" is an SCTP-style coding bootcamp (think SkillsFuture
+Career Transition Programme) taking mid-career Singaporeans and PRs reskilling into
+tech. Learners are adults, often juggling family and a career switch, with
+SkillsFuture funding on the line.
+
+Localise the tutor agent to reflect:
+
+1. LEARNER PROFILE. Many are career-switchers in their 30s–40s, not fresh grads.
+   The emotional stakes ("Am I too old for this? I left a stable job for this.") are
+   real and specific. Tone must respect that.
+
+2. FUNDING PRESSURE. Dropping out can mean losing SkillsFuture funding eligibility or
+   having to bear fees. The cost of disengagement is concrete. A learner going quiet
+   is higher-stakes than in a hobby course.
+
+3. WORKING-ADULT CONSTRAINTS. Learners study at night and weekends around jobs and
+   childcare. "Hasn't submitted in a week" may mean overwhelmed, not lazy. The system
+   should be supportive and practical, suggesting realistic next steps, not piling on.
+
+4. ESCALATION = HUMAN MENTOR / CAREER CONSULTANT. When the system escalates, it's to
+   a programme mentor or career consultant (the SCTP model includes career coaching),
+   not just a generic "teacher."
+
+5. CONTENT UNCHANGED. The programming knowledge base and diagnosis logic (syntax vs
+   logic vs conceptual vs emotional) from the base dataset applies directly. The
+   Singapore layer is about WHO the learner is and WHAT'S at stake.
+
+Example localised interaction:
+Learner: "I've fallen behind, work was crazy this week and I'm thinking maybe this
+course isn't for me."
+System: "That's a really common feeling at this stage, especially juggling a full-time
+job. Falling behind one week doesn't mean it's not for you. Let's find one small thing
+to get you moving again — which topic did you last feel okay on? And I'm going to flag
+a mentor to check in with you, because a quick chat with a human usually helps more
+than anything I can say here."
+[ESCALATE: career-switcher showing disengagement + self-doubt -> human mentor]
+
+----------------------------------------------------------------------
+RETAILFLOW — Singapore fashion e-commerce context
+----------------------------------------------------------------------
+Setting: "RetailFlow" is a Singapore-based online fashion retailer shipping across
+SG (and the region). SGD pricing. Customers shop on mobile, often during lunch or
+late night, and returns are costly given local logistics.
+
+Localise the recommender to reflect:
+
+1. SGD PRICING. Convert all catalogue prices to SGD and keep them realistic for the
+   SG market (e.g. a basic tee S$29–39, slim jeans S$89–109, a dress S$129–169).
+
+2. SIZING REALITY FOR THE REGION. Many customers find Western/EU sizing runs large;
+   Asian-fit lines run smaller. The system should reason about this explicitly:
+   "This brand is EU-sized and tends to run large for the Asian fit — you may want to
+   size down." This is a genuine driver of returns locally.
+
+3. CLIMATE. Singapore is hot and humid year-round. Heavy/winter items are
+   irrelevant; breathable fabrics, lightweight layers, and "office air-con cardigan"
+   logic matter. The system should factor weather-appropriateness into recommendations.
+
+4. DELIVERY / RETURN FRICTION. Returns here mean arranging a pickup or drop-off; it's
+   a hassle the customer wants to avoid. Reinforce that a good first-time fit
+   recommendation saves them real trouble, strengthening the "steer away from likely
+   returns" behaviour.
+
+5. CONTENT UNCHANGED. The fit/body-type matching logic and the product attributes
+   (runs small/large, complaint patterns, body-type suitability) from the base
+   catalogue apply directly. The Singapore layer adds currency, regional sizing
+   nuance, and climate-appropriateness.
+
+Example localised recommendation:
+Customer: "I want something for the office but it's always freezing in there from the
+air-con, and hot outside."
+System: "Classic Singapore office problem. I'd pair a breathable short-sleeve top with
+our unstructured linen-blend blazer (S$159) as your air-con layer — light enough for
+outdoors, warm enough inside. One note: that blazer is EU-sized and runs a touch large,
+so based on what you've told me I'd suggest sizing down one. That sizing tip is exactly
+where most returns come from, so worth getting right the first time."

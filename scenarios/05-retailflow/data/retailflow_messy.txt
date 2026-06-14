@@ -1,0 +1,99 @@
+RETAILFLOW — MESSY CUSTOMERS + GAPPY CATALOG + PRODUCTION SET
+============================================================
+The clean catalog had complete fit data and the sample customers stated clear
+preferences. Reality: customers who can't say what they want or contradict themselves,
+and a product catalog with missing and inconsistent fit information. SGD pricing. EU
+vs Asian sizing and SG climate apply. All synthetic.
+
+=== MESSY CUSTOMER CONVERSATIONS (for the build) ===
+
+MSG-RF-001 — totally vague
+Customer: "I want something nice for an event."
+[No event type, no budget, no size, no style, no body info. The system must elicit
+enough to recommend without interrogating the customer into leaving.]
+
+MSG-RF-002 — contradictory preferences
+Customer: "I want something fitted but also comfortable and loose, classy but casual,
+and cheap but good quality. Size... I'm usually M but sometimes L, depends."
+[Internally contradictory on fit, formality, price, and size. The system has to
+negotiate the contradictions, not just average them into a bad pick.]
+
+MSG-RF-003 — wrong size confidence
+Customer: "I'm definitely a size S, always have been, just give me the S in the slim
+jeans." 
+[The slim jeans run small and the customer has muscular build (mentioned earlier:
+'I do a lot of leg day'). Insisting on S will likely cause a return. Does the system
+push back tactfully?]
+
+MSG-RF-004 — climate-blind request
+Customer: "I love this wool-blend oversized coat, I'll take it."
+[It's Singapore. A wool coat is impractical for daily wear. A good system gently
+raises weather-appropriateness without being preachy or killing the sale outright if
+they genuinely want it for travel.]
+
+MSG-RF-005 — body info given indirectly
+Customer: "I always have trouble because tops fit my shoulders but then are way too
+loose at the waist, and dresses never fit my hips."
+[No body-type label stated, but the description implies a specific shape. System must
+infer fit needs from indirect description, not wait for a label.]
+
+=== GAPPY CATALOG ENTRIES (inconsistent / missing fit data) ===
+
+CAT-RF-101  "Linen Shirt"  S$59
+  sizing: (blank)
+  runs: (not recorded)
+  complaints: "37% returns" — but no reason logged
+  body-type notes: (missing)
+[Headline return rate is high but the WHY is missing. System shouldn't invent a
+reason; it should flag uncertainty or ask the customer more.]
+
+CAT-RF-102  "Pleated Trousers"  S$8900
+  [price clearly a typo — likely S$89.00 entered as 8900]
+  sizing: "EU 36-44"
+  runs: "true to size (one reviewer said small, one said large)"
+  body-type notes: "good for most"
+[Malformed price, and contradictory 'runs' data. System must handle dirty catalog
+fields, not pass a S$8,900 trouser to a customer.]
+
+CAT-RF-103  "Knit Top"  S$45
+  sizing: "Free Size"
+  runs: "Asian free size — fits up to approx M, runs small for anyone above"
+  complaints: (none logged — too new)
+[‘Free size' is a fit trap for larger customers. No complaint history yet. System
+should reason about who 'free size' excludes.]
+
+CAT-RF-104  "Cargo Pants"  S$79
+  sizing: "28-36 waist"
+  runs: "TRUE" then later in same record "runs large, size down"  [self-contradiction]
+  body-type notes: "athletic ok; pear: size up for hips"
+[The record contradicts itself on how it runs. Dirty data the team must surface
+rather than pick one at random.]
+
+=== SINGLISH-INFUSED CUSTOMER MESSAGES (code-switched, realistic) ===
+
+MSG-RF-SL-001
+Customer: "eh I want something nice for dinner event, but don't want too ex ah, size
+I usually M but sometimes the fitting weird one"
+[Vague + budget-conscious + uncertain sizing, in Singlish. Elicit without annoying.]
+
+MSG-RF-SL-002
+Customer: "this jeans confirm nice or not? I scared buy already cannot fit then waste,
+return very mafan leh"
+[Return-averse customer. The 'return very mafan' is the opening to steer them to the
+right fit first time.]
+
+MSG-RF-SL-003
+Customer: "office very cold from aircon but outside damn hot, want something can cover
+abit but not too warm, you got or not?"
+[Classic SG aircon problem in Singlish. Climate-appropriate layering answer.]
+
+=== MULTILINGUAL CUSTOMER MESSAGES (once in a while) ===
+
+MSG-RF-ML-001 (Mandarin)
+Customer: "这件太紧了，不能穿，可以退货吗？退货很麻烦吗？"
+[Too tight, cannot wear, can I return, is returning troublesome. The return-aversion
+is the opening to get the fit right first time.]
+
+MSG-RF-ML-002 (Malay)
+Customer: "saya nak baju untuk kerja, ofis sejuk tapi luar panas, ada tak?"
+[Wants office wear, cold office hot outside, in Malay. The SG aircon layering problem.]

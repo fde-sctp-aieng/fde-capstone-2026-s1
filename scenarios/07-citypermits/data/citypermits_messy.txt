@@ -1,0 +1,48 @@
+CITYPERMITS — MESSY APPLICATIONS + PRODUCTION SET
+=================================================
+The clean applications each contained their violation almost pre-flagged. Reality:
+applications that mix compliant and non-compliant elements, leave structural questions
+genuinely ambiguous, half-fill fields, and tangle multiple issues. SG context (HDB
+RRC, LEW, URA change-of-use, BCA/PE, conservation, PUB, SCDF). All synthetic. Rules
+are simplified teaching versions.
+
+=== MESSY APPLICATIONS (for the build) ===
+
+MSG-CP-001 — mixed compliant + non-compliant, vaguely described
+HDB 4-room, Tampines. Scope written by the owner, not a contractor:
+"want to hack one wall to make open kitchen, change all flooring, rewire abit, new
+toilet. contractor is my friend's company, very reliable one."
+Fields: contractor RRC number — not given ("will send later"). Which wall — not
+specified (could be structural or not). Electrical scope — "abit" (undefined).
+[Some of this is fine (flooring), some is critical (unidentified wall hack, no RRC,
+vague rewire). The system must separate the compliant from the non-compliant within
+ONE messy free-text scope, not approve or reject wholesale.]
+
+MSG-CP-002 — genuinely ambiguous structural question
+Landed A&A, owner says: "removing an internal wall on the second storey, my
+contractor says it's just a partition, not load-bearing."
+No PE assessment attached. No structural drawing. Just the contractor's verbal
+assurance in the form.
+[Is it structural or not? The data genuinely does not establish it. The correct move
+is to require a QP/PE determination, NOT to take the contractor's word, and NOT to
+assume the worst either. Tests escalation-on-uncertainty.]
+
+MSG-CP-003 — half-filled commercial change of use
+Shophouse unit, Tiong Bahru. Application says "F&B" in one field, "retail" in another
+(inconsistent), no indication whether change-of-use was applied for, conservation
+status of the building not addressed, SCDF section left blank.
+[Internally contradictory on the proposed use, multiple required sections blank. The
+system must catch the contradiction and the omissions, not pick one use and proceed.]
+
+MSG-CP-004 — everything looks fine but one quiet killer
+HDB 3-room, Yishun. Clean simple reno: paint, overlay flooring, new cabinets. RRC
+provided and valid. BUT buried in the notes: "also installing floor-to-ceiling
+window grille and replacing the windows ourselves."
+[The reno is compliant EXCEPT window replacement must use a BCA-approved window
+contractor — a quiet non-compliance hidden in an otherwise clean application.]
+
+MSG-CP-005 — wrong rules could be applied
+A residential renovation application that mentions "GFA" and "setback" (commercial/
+landed terms) because the owner copied a template.
+[Tests whether the system applies the RIGHT ruleset for the application type, or gets
+fooled by irrelevant commercial terminology into applying the wrong checks.]

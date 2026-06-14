@@ -1,0 +1,26 @@
+<svg width="420" height="96" viewBox="0 0 420 96" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ng-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A0CA3"/>
+      <stop offset="0.5" stop-color="#4361EE"/>
+      <stop offset="1" stop-color="#4CC9F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal node mark suggesting a deployed network -->
+  <g transform="translate(20,18)">
+    <path d="M30 2 L54 16 V44 L30 58 L6 44 V16 Z" fill="none" stroke="url(#ng-grad)" stroke-width="3"/>
+    <circle cx="30" cy="30" r="7" fill="#4361EE"/>
+    <circle cx="30" cy="8" r="4" fill="#3A0CA3"/>
+    <circle cx="51" cy="20" r="4" fill="#4361EE"/>
+    <circle cx="51" cy="40" r="4" fill="#4895EF"/>
+    <circle cx="30" cy="52" r="4" fill="#4CC9F0"/>
+    <circle cx="9" cy="40" r="4" fill="#4895EF"/>
+    <circle cx="9" cy="20" r="4" fill="#3A0CA3"/>
+    <path d="M30 8 L30 23 M51 20 L36 27 M51 40 L36 33 M30 52 L30 37 M9 40 L24 33 M9 20 L24 27" stroke="#4361EE" stroke-width="1.5" opacity="0.55"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="96" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#1A1A2E">NGenuity</text>
+  <text x="262" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="300" fill="#4361EE">FDE</text>
+  <text x="97" y="68" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5A5A72" letter-spacing="2.5">FORWARD DEPLOYED ENGINEER CAPSTONE</text>
+  <text x="97" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#8A8AA0" letter-spacing="1">NTU PaCE · Advanced Professional Certificate in AI Engineering</text>
+</svg>
