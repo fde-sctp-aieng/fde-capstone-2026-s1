@@ -1,8 +1,7 @@
 <div align="center">
-  <img src="docs/assets/ngenuity-fde-logo.svg" alt="NGenuity FDE Capstone" width="420"/>
 
-  # NGenuity FDE Capstone
-  ### Forward Deployed Engineer Simulation · NTU PaCE · Advanced Professional Certificate in AI Engineering
+  # SCTP Capstone
+  ### Forward Deployed Engineer (FDE) Simulation · NTU PaCE · Advanced Professional Certificate in AI Engineering
 
   Seven teams. Seven customers. One shared codebase.
 </div>
