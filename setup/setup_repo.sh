@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 #
-# setup_repo.sh — stand up the NGenuity FDE Capstone on GitHub.
+# setup_repo.sh — stand up the SCTP Capstone on GitHub.
 # Idempotent: safe to re-run. Requires the GitHub CLI (gh) authenticated
 # with `gh auth login`, and git.
 #
 # Usage:
-#   ./setup/setup_repo.sh --org YOUR_ORG --repo ngenuity-fde-capstone \
+#   ./setup/setup_repo.sh --org YOUR_ORG --repo sctp-fde-capstone \
 #       --students setup/students.csv --visibility private
 #
 # What it does:
@@ -16,7 +16,7 @@
 #
 set -euo pipefail
 
-ORG=""; REPO="ngenuity-fde-capstone"; STUDENTS=""; VIS="private"; SEED="yes"
+ORG=""; REPO="sctp-fde-capstone"; STUDENTS=""; VIS="private"; SEED="yes"
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --org) ORG="$2"; shift 2;;
@@ -40,7 +40,7 @@ if gh repo view "$FULL" >/dev/null 2>&1; then
   echo "==> Repo already exists, skipping creation."
 else
   echo "==> Creating repo..."
-  gh repo create "$FULL" --"$VIS" --description "NGenuity FDE Capstone — NTU PaCE Advanced Professional Certificate in AI Engineering" --disable-wiki
+  gh repo create "$FULL" --"$VIS" --description "SCTP Capstone — NTU PaCE Advanced Professional Certificate in AI Engineering" --disable-wiki
 fi
 
 # 2) Push scaffolding (run from the repo root that contains this setup/ folder)
@@ -51,7 +51,7 @@ if [[ ! -d .git ]]; then
   git branch -M main
 fi
 git add -A
-git commit -q -m "Scaffold NGenuity FDE Capstone" || echo "==> Nothing new to commit."
+git commit -q -m "Scaffold SCTP Capstone" || echo "==> Nothing new to commit."
 git remote remove origin 2>/dev/null || true
 git remote add origin "https://github.com/$FULL.git"
 echo "==> Pushing to main..."
@@ -73,17 +73,23 @@ else
 fi
 
 # 4) Protect main: require 1 PR review, block direct pushes
+# The protection endpoint needs a single JSON body (not -f form fields), or the
+# API rejects it with a 422 type error ("1" is not an integer / null is not an object).
 echo "==> Applying branch protection to main..."
 gh api -X PUT "repos/$FULL/branches/main/protection" \
   -H "Accept: application/vnd.github+json" \
-  -f "required_status_checks=null" \
-  -F "enforce_admins=false" \
-  -f "required_pull_request_reviews[required_approving_review_count]=1" \
-  -f "restrictions=null" \
-  -F "allow_force_pushes=false" \
-  -F "allow_deletions=false" >/dev/null \
+  --input - >/dev/null <<'JSON' \
   && echo "    main is protected (1 review required, no direct pushes)." \
   || echo "    WARN: branch protection call failed (needs admin rights; some plans require public repo or GitHub Team)."
+{
+  "required_status_checks": null,
+  "enforce_admins": false,
+  "required_pull_request_reviews": { "required_approving_review_count": 1 },
+  "restrictions": null,
+  "allow_force_pushes": false,
+  "allow_deletions": false
+}
+JSON
 
 # 5) Seed starter issues
 if [[ "$SEED" == "yes" && -f "setup/seed_issues.sh" ]]; then

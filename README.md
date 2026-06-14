@@ -39,7 +39,7 @@ New to the capstone? Read [`docs/STUDENT_BRIEFING.md`](docs/STUDENT_BRIEFING.md)
 ## Repository layout
 
 ```
-ngenuity-fde-capstone/
+sctp-fde-capstone/
 ├── core/          # Shared utilities — use them, improve them
 ├── scenarios/     # One folder per team
 └── docs/          # Shared design docs and brand assets
@@ -73,5 +73,5 @@ And before you design anything, read [`docs/ARCHITECTURE_CONSTRAINTS.md`](docs/A
 ---
 
 <div align="center">
-  <sub>Built by the NGenuity Lab teaching team · NTU School of Materials Science & Engineering · NTU PaCE</sub>
+  <sub>Built by the teaching team · NTU PaCE</sub>
 </div>
