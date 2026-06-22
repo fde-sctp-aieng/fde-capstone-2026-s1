@@ -5,13 +5,13 @@ You set up one repository for the whole cohort. The students work inside it; the
 
 ## What you need first
 
-A GitHub organisation or account to host the repository, ideally an NTU PaCE or NGenuity org. The GitHub CLI installed and authenticated, which means running `gh auth login` once. The list of your students' GitHub usernames, in a CSV. And this scaffolding, which is the folder this file sits in.
+A GitHub organisation or account to host the repository, ideally your NTU PaCE org. The GitHub CLI installed and authenticated, which means running `gh auth login` once. The list of your students' GitHub usernames, in a CSV. And this scaffolding, which is the folder this file sits in.
 
 Prepare your students file by copying `setup/students.example.csv` to `setup/students.csv` and filling in one row per student with their GitHub username and name. The username is what matters; the name is just for your reference.
 
 ## Option A: drive it through Claude Code (recommended)
 
-Open this folder in Claude Code. Because there is a `CLAUDE.md` at the root, Claude Code already understands what this repository is and what the setup involves. Tell it something like: "Set up this capstone repository on GitHub under the org NGENUITY, named ngenuity-fde-capstone, private, using setup/students.csv." Claude Code will confirm the details with you, then run the setup script, which creates the repo, pushes the scaffolding, adds your students, protects the main branch, and seeds starter issues. Confirm the values when it asks, because creating a repo and adding people is not something to guess at.
+Open this folder in Claude Code. Because there is a `CLAUDE.md` at the root, Claude Code already understands what this repository is and what the setup involves. Tell it something like: "Set up this capstone repository on GitHub under the org fde-sctp-aieng, named fde-master, public, using setup/students.csv." Claude Code will confirm the details with you, then run the setup script, which creates the repo, pushes the scaffolding, adds your students, protects the main branch, and seeds starter issues. Confirm the values when it asks, because creating a repo and adding people is not something to guess at.
 
 If anything fails, Claude Code can read the error and fix it, for example a mistyped username or a permissions issue, which is the main reason this path is easier than running the script blind.
 
@@ -20,7 +20,7 @@ If anything fails, Claude Code can read the error and fix it, for example a mist
 From this folder, run:
 
 ```
-./setup/setup_repo.sh --org YOUR_ORG --repo ngenuity-fde-capstone \
+./setup/setup_repo.sh --org YOUR_ORG --repo sctp-fde-capstone \
     --students setup/students.csv --visibility private
 ```
 

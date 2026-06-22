@@ -4,7 +4,7 @@ Guidance for Claude Code working in this repository. Read this fully before acti
 
 ## What this repository is
 
-This is the NGenuity FDE Capstone, a forward deployed engineer simulation for the NTU PaCE Advanced Professional Certificate in AI Engineering. One repository serves the whole cohort of 35 students in 7 teams of 5. Each team works in one folder under `scenarios/`. Students follow a branch and pull request workflow; their individual contribution is graded from the Git history.
+This is the SCTP Capstone, a forward deployed engineer simulation for the NTU PaCE Advanced Professional Certificate in AI Engineering. One repository serves the whole cohort of 35 students in 7 teams of 5. Each team works in one folder under `scenarios/`. Students follow a branch and pull request workflow; their individual contribution is graded from the Git history.
 
 ## Your role
 

@@ -2,21 +2,22 @@
 # seed_issues.sh — create a couple of starter issues per scenario so teams
 # have an on-ramp and a model of what a good issue looks like.
 # Usage: bash setup/seed_issues.sh ORG/REPO
+#
+# Note: uses indexed arrays (not associative) for compatibility with the
+# bash 3.2 that ships on macOS.
 set -euo pipefail
 FULL="${1:?Usage: seed_issues.sh ORG/REPO}"
 
-declare -A SCEN=(
- ["01-insureflow"]="InsureFlow"
- ["02-techgrow"]="TechGrow"
- ["03-logisticspro"]="LogisticsPro"
- ["04-healthconnect"]="HealthConnect"
- ["05-retailflow"]="RetailFlow"
- ["06-propmatch"]="PropMatch"
- ["07-citypermits"]="CityPermits"
-)
+# Parallel arrays: SLUGS[i] <-> NAMES[i]
+SLUGS=( "01-insureflow" "02-techgrow" "03-logisticspro" "04-healthconnect" "05-retailflow" "06-propmatch" "07-citypermits" )
+NAMES=( "InsureFlow" "TechGrow" "LogisticsPro" "HealthConnect" "RetailFlow" "PropMatch" "CityPermits" )
 
-for slug in "${!SCEN[@]}"; do
-  name="${SCEN[$slug]}"
+# Ensure the "task" label exists (default repos don't ship it).
+gh label create "task" -R "$FULL" --color "0e8a16" --description "Starter task for a scenario team" >/dev/null 2>&1 \
+  && echo "  + created label: task" || echo "  (label 'task' already exists)"
+
+for i in "${!SLUGS[@]}"; do
+  name="${NAMES[$i]}"
   gh issue create -R "$FULL" \
     --title "[$name] Set up data ingestion and validation" \
     --label "task" \

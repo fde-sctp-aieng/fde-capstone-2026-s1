@@ -1,17 +1,28 @@
 <div align="center">
-  <img src="docs/assets/ngenuity-fde-logo.svg" alt="NGenuity FDE Capstone" width="420"/>
 
-  # NGenuity FDE Capstone
-  ### Forward Deployed Engineer Simulation · NTU PaCE · Advanced Professional Certificate in AI Engineering
+  # SCTP Capstone
+  ### Forward Deployed Engineer (FDE) Simulation · NTU PaCE · Advanced Professional Certificate in AI Engineering
 
   Seven teams. Seven customers. One shared codebase.
 </div>
 
 ---
 
+## Briefing — read this first
+
+Welcome. For the next three weeks **you are a forward deployed engineer.** Your team of five is embedded with a (fictional, Singapore-based) customer who has a real problem and a messy real dataset, and your job is to ship a working AI system that solves it — then present it to that customer, who will be skeptical and will push you hard.
+
+- **Pick your engagement.** Your team takes one of the seven customer scenarios below. Everything you need is in your scenario folder: the README, the customer brief, the data, and the shared guides in [`docs/`](docs/).
+- **The data is messy on purpose.** Missing fields, contradictions, multiple files to join on dirty keys, mixed units, and Singlish mixed with standard English. Engineering this is the job — don't paste raw data into a model. The model is a *component* of your system, not the system.
+- **You own your architecture.** The obvious design may not survive contact with the data. Decide deliberately, keep track of *why*, and be ready on demo day to defend it — including what you tried that failed and where it breaks.
+- **Everything flows through this repository.** Claim an issue, branch, commit, open a pull request, get a teammate to review, merge. **No direct pushes to `main`.** Your individual contribution is graded from the Git history, so contribute steadily and review your teammates properly.
+- **Demo day is a customer presentation, and it is graded.** You whiteboard your solution live, run a working demo, and answer hard questions. Your system will be run on cases you have not seen.
+
+The full version of this briefing is in [`docs/STUDENT_BRIEFING.md`](docs/STUDENT_BRIEFING.md) — read it before you write any code.
+
 ## What this is
 
-This repository is the shared workspace for the capstone of the SCTP Advanced Professional Certificate in AI Engineering. It simulates forward deployed engineering: each team is embedded with a (fictional, Singapore-based) customer, given a real problem and a real dataset, and tasked with shipping a working AI system in three weeks.
+This repository is the shared workspace for the capstone of the SCTP Advanced Professional Certificate in AI Engineering. It simulates forward deployed engineering: each team is embedded with a customer, given a real problem and a real dataset, and tasked with shipping a working AI system in three weeks.
 
 Everything here works the way a professional engineering team works. Issues track the work. Branches and pull requests move it forward. Code review gates every merge. Your contribution is visible, and it counts.
 
@@ -37,14 +48,25 @@ New to the capstone? Read [`docs/STUDENT_BRIEFING.md`](docs/STUDENT_BRIEFING.md)
 3. Read your scenario's `README.md` and customer brief in its `docs/` folder.
 4. Look at the open issues for your scenario. Claim one. Branch. Build. Open a PR. Review a teammate's.
 
-## Repository layout
+## Where you commit your code
+
+You work inside **your team's scenario folder** and commit there. You may also improve the shared `core/` library. You do **not** edit the provided `data/`, and you never push to `main`.
 
 ```
-ngenuity-fde-capstone/
-├── core/          # Shared utilities — use them, improve them
-├── scenarios/     # One folder per team
-└── docs/          # Shared design docs and brand assets
+sctp-fde-capstone/                 # this repository
+├── core/                          # shared library — use it, and improve it via PRs
+├── docs/                          # shared guides (briefing, data strategy, architecture, presentation)
+└── scenarios/
+    └── NN-yourteam/               # ← your team works here
+        ├── README.md              # your engagement, at a glance
+        ├── docs/customer_brief.md # the full brief (read it)
+        ├── data/                  # provided datasets — read them, don't "fix" them
+        ├── src/                   # ← your system code goes here
+        ├── tests/                 # ← your tests
+        └── evals/                 # ← your evaluation scripts
 ```
+
+So, concretely: **your code lands in `scenarios/NN-yourteam/src/` (with `tests/` and `evals/`)**, plus any shared improvements in `core/` — always on a branch, merged via a reviewed pull request into this repo. Never commit into another team's folder, into `data/`, or directly to `main`.
 
 ## The rules that matter
 
@@ -74,5 +96,5 @@ And before you design anything, read [`docs/ARCHITECTURE_CONSTRAINTS.md`](docs/A
 ---
 
 <div align="center">
-  <sub>Built by the NGenuity Lab teaching team · NTU School of Materials Science & Engineering · NTU PaCE</sub>
+  <sub>Built by the teaching team · NTU PaCE</sub>
 </div>

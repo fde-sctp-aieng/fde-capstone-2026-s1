@@ -1,4 +1,4 @@
-# Contributing to the NGenuity FDE Capstone
+# Contributing to the SCTP Capstone
 
 Welcome. This repository is how we work together as forward deployed engineers. Everything you build for your scenario lives here, and everything you do here is visible to your team, your instructors, and your future self looking back at what you shipped. Read this once, fully, before you write any code.
 
